@@ -46,8 +46,6 @@ theme:
     - toc.follow
   icon:
     repo: fontawesome/brands/github
-    logo: material/robot
-  favicon: assets/images/favicon.png
 
 plugins:
   - search:
