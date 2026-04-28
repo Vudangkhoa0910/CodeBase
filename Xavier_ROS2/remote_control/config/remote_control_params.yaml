@@ -1,0 +1,5 @@
+remote_cmd_node:
+  ros__parameters:
+    enable_rc_fallback: true     # Enable fallback when no RC hardware
+    default_operation_mode: 2     # 0=DEACTIVATE, 1=DELIVERY, 2=DEVELOPER
+    rc_timeout: 1.0              # Timeout (seconds) before switching to fallback

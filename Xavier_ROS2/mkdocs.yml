@@ -1,0 +1,120 @@
+site_name: Bulldog01 ROS2 Docs
+site_description: Autonomous delivery robot — Jetson Xavier NX | ROS2 Humble
+site_author: Bulldog01 Team
+site_url: https://Vudangkhoa0910.github.io/CodeBase/
+
+repo_name: Vudangkhoa0910/CodeBase
+repo_url: https://github.com/Vudangkhoa0910/CodeBase
+edit_uri: edit/main/Xavier_ROS2/docs/
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: vi
+  palette:
+    - scheme: default
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - scheme: slate
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/robot
+  favicon: assets/images/favicon.png
+
+plugins:
+  - search:
+      lang: en
+  - mermaid2:
+      arguments:
+        theme: default
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid_custom
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      title: Mục lục
+
+nav:
+  - Home: index.md
+  - Architecture:
+    - System Overview: architecture.md
+    - Topics Map: topics-map.md
+  - Packages:
+    - Overview: packages/index.md
+    - Safety Manager: packages/safety_manager.md
+    - Drive Source Manager: packages/drive_source_manager.md
+    - AI Navigation: packages/behaviour_cloning.md
+    - Route Planning: packages/route_planning.md
+    - Sensor Fusion: packages/sensor_fusion.md
+    - LiDAR Driver: packages/ldlidar.md
+    - IMU Driver: packages/imu.md
+    - GPS & NTRIP: packages/gps.md
+    - Camera (gscam): packages/gscam.md
+    - MQTT Bridge: packages/mqtt_bridge.md
+    - Lane Keep Assist: packages/lane_keep_assist.md
+    - Robot Base (x_scout): packages/x_scout.md
+  - Operations:
+    - Quick Start: ops/quickstart.md
+    - Docker Setup: ops/docker.md
+    - Build Guide: ops/build.md
+    - Debug Commands: ops/debug.md
+  - Active Bugs: bugs.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Vudangkhoa0910/CodeBase
+  version:
+    provider: mike
+  generator: false
+
+extra_css:
+  - assets/extra.css

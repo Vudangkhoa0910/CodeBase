@@ -1,0 +1,162 @@
+<?xml version="1.0"?>
+<robot name="Bulldog04">
+  <!--Color define-->
+  <!--  -->
+  <material name="blue">
+    <color rgba="0 0.8 0.8 1"/>
+  </material>
+  <material name="white">
+    <color rgba="1 1 1 1"/>
+  </material>
+  <material name="black">
+    <color rgba="0.066 0.066 0.066 1"/>
+  </material>
+  
+  <!--Link define-->
+  <!--  -->
+  <link name="base_link">
+    <visual>
+      <origin rpy="0 0 0" xyz="0.275 0 0.058"/>
+      <geometry>
+        <mesh filename="package://cargobot_description/stl/bulldog_v1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="white"/>
+    </visual>
+  </link>
+  
+  <!-- Base footprint -->
+  <link name="base_footprint">
+  </link>
+  <joint name="base_to_footprint" type="fixed">
+    <parent link="base_link"/>
+    <child link="base_footprint"/>
+    <origin xyz="0 0 -0.14"/>
+  </joint>
+
+  <!-- camera_front -->
+  <link name="camera_front_link">
+  </link>
+  <joint name="base_to_camera_front" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_front_link"/>
+    <origin xyz="0.65 0 0.5" rpy="0 0 0"/>
+  </joint> 
+
+  <!-- camera_left -->
+  <link name="camera_left_link">
+  </link>
+  <joint name="base_to_camera_left" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_left_link"/>
+    <origin xyz="0.5 0.28 0.5" rpy="0 0.2 1.35"/>
+  </joint> 
+
+  <!-- camera_right -->
+  <link name="camera_right_link">
+  </link>
+  <joint name="base_to_camera_right" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_right_link"/>
+    <origin xyz="0.5 -0.28 0.5" rpy="0 0.2 -1.35"/>
+  </joint> 
+
+  <!-- camera_back -->
+  <link name="camera_back_link">
+  </link>
+  <joint name="base_to_camera_back" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_back_link"/>
+    <origin xyz="-0.1 0 0.5" rpy="0 0 3.14"/>
+  </joint>
+
+  <!-- camera_traffic -->
+  <link name="camera_traffic_link">
+  </link>
+  <joint name="base_to_camera_traffic" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_traffic_link"/>
+    <origin xyz="0.01 0 0.66" rpy="0 -0.6 0"/>
+  </joint>
+
+  <!-- lidar 2D front down -->
+  <link name="lidar2D_front_down_link">
+  </link>
+  <joint name="base_to_lidar2D_front_down" type="fixed">
+    <parent link="base_link"/>
+    <child link="lidar2D_front_down_link"/>
+    <origin xyz="0.65 0 0.01" rpy="3.14 0 0"/>
+  </joint>
+
+  <!-- sonar_front_down_link -->
+  <link name="sonar_front_down_link">
+  </link>
+  <joint name="base_to_sonar_front_center" type="fixed">
+    <parent link="base_link"/>
+    <child link="sonar_front_down_link"/>
+    <origin xyz="0.6 0 0.3" rpy="0 0 0"/>
+  </joint>
+
+  <!-- sonar_back -->
+  <link name="sonar_back_link">
+  </link>
+  <joint name="base_to_sonar_back" type="fixed">
+    <parent link="base_link"/>
+    <child link="sonar_back_link"/>
+    <origin xyz="-0.15 0 0.22" rpy="0 0 3.14"/>
+  </joint>
+
+  <!-- sonar_left -->
+  <link name="sonar_left_link">
+  </link>
+  <joint name="base_to_sonar_left" type="fixed">
+    <parent link="base_link"/>
+    <child link="sonar_left_link"/>
+    <origin xyz="0.25 0.33 0.2" rpy="0 0 1.57"/>
+  </joint>
+
+  <!-- sonar_right -->
+  <link name="sonar_right_link">
+  </link>
+  <joint name="base_to_sonar_right" type="fixed">
+    <parent link="base_link"/>
+    <child link="sonar_right_link"/>
+    <origin xyz="0.25 -0.33 0.2" rpy="0 0 -1.57"/>
+  </joint>
+
+  <!-- GPS -->
+  <link name="gps_link">
+  </link>
+  <joint name="base_to_gps" type="fixed">
+    <parent link="base_link"/>
+    <child link="gps_link"/>
+    <origin xyz="-0.4 -0.3 0.3" rpy="0 0 0"/>
+  </joint>
+
+  <!-- IMU -->
+  <link name="imu_link">
+  </link>
+  <joint name="base_to_imu" type="fixed">
+    <parent link="base_link"/>
+    <child link="imu_link"/>
+    <origin xyz="0 -0.3 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Safety margin -->
+  <link name="safety_margin_front_left_link">
+  </link>
+  <joint name="base_to_safety_margin_front_left_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="safety_margin_front_left_link"/>
+    <origin xyz="0.7 0.5 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Safety margin -->
+  <link name="safety_margin_front_right_link">
+  </link>
+  <joint name="base_to_safety_margin_front_right_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="safety_margin_front_right_link"/>
+    <origin xyz="0.7 -0.5 0" rpy="0 0 0"/>
+  </joint>
+  
+</robot>

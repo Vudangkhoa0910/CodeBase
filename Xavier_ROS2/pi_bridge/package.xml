@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>pi_bridge</name>
+  <version>1.0.0</version>
+  <description>TCP bridge: Pi ROS1 topics ↔ Xavier ROS2 topics</description>
+  <maintainer email="khoavd@robot.local">khoavd</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>cargobot_msgs</depend>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,24 @@
+# Sonar configuration for Bulldog01
+# Exact copy from ROS1: ldlidar_stl_ros/config/sonar.yaml
+
+sonar_params:
+  id_0:
+    name: 'back'
+    min_range: 0.28
+    max_range: 4.5
+    field_of_view: 0.67
+  id_1:
+    name: 'left'
+    min_range: 0.03
+    max_range: 4.5
+    field_of_view: 1.04
+  id_2:
+    name: 'right'
+    min_range: 0.03
+    max_range: 4.5
+    field_of_view: 1.04
+  id_3:
+    name: 'front_down'
+    min_range: 0.03
+    max_range: 4.5
+    field_of_view: 1.04

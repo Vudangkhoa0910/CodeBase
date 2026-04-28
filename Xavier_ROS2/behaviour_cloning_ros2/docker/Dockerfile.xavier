@@ -1,0 +1,56 @@
+# Dockerfile for Behaviour Cloning ROS2 on NVIDIA Jetson Xavier
+# Base: Use existing embed_cont_backup:ros2_ai_181125 image which has:
+# - JetPack 5.x (CUDA 11.4, cuDNN 8.6, TensorRT 8.5)
+# - ROS2 Humble
+# - ONNX Runtime GPU
+
+FROM embed_cont_backup:ros2_ai_181125
+
+# Prevent interactive prompts during installation
+ENV DEBIAN_FRONTEND=noninteractive
+ENV TZ=Asia/Ho_Chi_Minh
+
+# Set locale
+RUN apt-get update && apt-get install -y locales && \
+    locale-gen en_US en_US.UTF-8 && \
+    update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8 || true
+ENV LANG=en_US.UTF-8
+
+# Install additional dependencies if needed
+RUN apt-get update && apt-get install -y \
+    python3-pip \
+    vim \
+    nano \
+    && rm -rf /var/lib/apt/lists/*
+
+# Ensure numpy<2 for cv_bridge compatibility
+RUN pip3 install --no-cache-dir "numpy<2" || pip3 install "numpy<2"
+
+# Install pyyaml if not present
+RUN pip3 install --no-cache-dir pyyaml || true
+
+# Create workspace directory
+RUN mkdir -p /ros2_ws/src
+WORKDIR /ros2_ws
+
+# Setup environment in bashrc
+RUN echo "source /opt/ros/humble/setup.bash" >> /root/.bashrc && \
+    echo "if [ -f /ros2_ws/install/setup.bash ]; then source /ros2_ws/install/setup.bash; fi" >> /root/.bashrc
+
+# CRITICAL: Set CUDA/cuDNN/TensorRT library paths for Jetson Xavier
+# The CUDA libraries are mounted at runtime from host
+ENV LD_LIBRARY_PATH=/usr/local/cuda/lib64:/usr/local/cuda/targets/aarch64-linux/lib:/usr/lib/aarch64-linux-gnu/tegra:/usr/lib/aarch64-linux-gnu:${LD_LIBRARY_PATH}
+ENV PATH=/usr/local/cuda/bin:${PATH}
+ENV CUDA_HOME=/usr/local/cuda
+ENV CUDA_CACHE_PATH=/tmp/cuda_cache
+
+# Set environment variables for NVIDIA Container Runtime
+ENV NVIDIA_VISIBLE_DEVICES=all
+ENV NVIDIA_DRIVER_CAPABILITIES=all
+
+# Ensure proper CUDA memory allocation
+ENV CUDA_LAUNCH_BLOCKING=0
+ENV TF_FORCE_GPU_ALLOW_GROWTH=true
+
+# Default command
+CMD ["bash"]

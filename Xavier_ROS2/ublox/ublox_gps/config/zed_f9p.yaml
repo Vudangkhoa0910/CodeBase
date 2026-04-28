@@ -1,0 +1,37 @@
+
+# Configuration Settings for ZED-F9P
+# Updated: Jan 28, 2026 - Disabled config_on_startup to avoid baudrate issues
+
+ublox_gps_node:
+  ros__parameters:
+    debug: 0
+    device: /dev/ttyGNSS
+    frame_id: gps
+    
+    # UART1 settings - match the current GPS configuration
+    uart1:
+      baudrate: 115200
+      in_protocol: 7            # 7 = UBX + NMEA + RTCM3
+      out_protocol: 1           # 1 = UBX
+    
+    # TMODE3 Config - REQUIRED for ZED-F9P (High Precision GNSS)
+    tmode3: 0                   # 0=Disabled, 1=Survey-In, 2=Fixed Mode
+    sv_in:
+      reset: false
+      min_dur: 300
+      acc_lim: 3.0
+    
+    # Publishing options
+    publish:
+      nmea: true
+      nav:
+        all: true
+        status: true
+        posllh: true
+        velned: true
+    
+    # CRITICAL: Disable config on startup to prevent baudrate changes
+    config_on_startup: false
+
+
+ 

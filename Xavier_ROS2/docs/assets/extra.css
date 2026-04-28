@@ -1,0 +1,57 @@
+/* Bulldog01 ROS2 Docs — Custom styles */
+
+/* Hero banner on home page */
+.hero-banner {
+  background: linear-gradient(135deg, #bf360c 0%, #e64a19 50%, #ff7043 100%);
+  color: white;
+  padding: 3rem 2rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.hero-banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: white !important;
+  border: none !important;
+}
+
+.hero-banner p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Status badges */
+.status-ok    { background: #4caf50; color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; font-weight: bold; }
+.status-warn  { background: #ff9800; color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; font-weight: bold; }
+.status-error { background: #f44336; color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; font-weight: bold; }
+
+/* Topic direction tags */
+.pub { background: #1565c0; color: white; padding: 1px 6px; border-radius: 3px; font-size: 0.75em; font-family: monospace; }
+.sub { background: #2e7d32; color: white; padding: 1px 6px; border-radius: 3px; font-size: 0.75em; font-family: monospace; }
+
+/* Mermaid diagrams — center */
+.mermaid { text-align: center; margin: 1.5rem 0; }
+
+/* Code blocks */
+.md-typeset pre > code { font-size: 0.82em; }
+
+/* Package cards grid */
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.package-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  transition: box-shadow .2s;
+}
+
+.package-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+.package-card h3 { margin-top: 0; font-size: 1rem; }
+.package-card p { font-size: 0.85rem; margin: 0; opacity: 0.8; }

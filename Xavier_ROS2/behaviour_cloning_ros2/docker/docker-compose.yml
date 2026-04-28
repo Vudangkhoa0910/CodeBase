@@ -1,0 +1,80 @@
+version: '3.8'
+
+services:
+  ros2-behaviour-cloning:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: bulldog01/behaviour_cloning_ros2:humble
+    container_name: behaviour_cloning_ros2
+    
+    # NVIDIA GPU support
+    runtime: nvidia
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    
+    # Environment variables
+    environment:
+      - DISPLAY=${DISPLAY}
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=all
+      - QT_X11_NO_MITSHM=1
+      - ROS_DOMAIN_ID=0
+      - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+    
+    # Network mode for ROS2 communication
+    network_mode: host
+    
+    # Enable IPC for shared memory
+    ipc: host
+    
+    # Privileged mode for device access
+    privileged: true
+    
+    # Volumes
+    volumes:
+      # X11 socket for GUI
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ~/.Xauthority:/root/.Xauthority:rw
+      
+      # Mount source code
+      - ../:/ros2_ws/src/behaviour_cloning_ros2:rw
+      - ../../cargobot_msgs_ros2:/ros2_ws/src/cargobot_msgs_ros2:rw
+      
+      # Mount models (update path as needed)
+      - ../../behaviour_cloning/models:/ros2_ws/src/behaviour_cloning_ros2/models:ro
+      
+      # Mount shared data directory
+      - ./data:/ros2_ws/data:rw
+      
+      # Persistent TensorRT cache
+      - ./tensorrt_cache:/root/.cache/tensorrt:rw
+    
+    # Keep container running
+    stdin_open: true
+    tty: true
+    
+    # Restart policy
+    restart: unless-stopped
+
+  # Development container with additional tools
+  ros2-dev:
+    extends:
+      service: ros2-behaviour-cloning
+    container_name: behaviour_cloning_ros2_dev
+    command: bash
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ~/.Xauthority:/root/.Xauthority:rw
+      - ../:/ros2_ws/src/behaviour_cloning_ros2:rw
+      - ../../cargobot_msgs_ros2:/ros2_ws/src/cargobot_msgs_ros2:rw
+      - ../../behaviour_cloning/models:/ros2_ws/src/behaviour_cloning_ros2/models:ro
+      - ./data:/ros2_ws/data:rw
+      - ./tensorrt_cache:/root/.cache/tensorrt:rw
+      # Mount entire workspace for development
+      - ../../..:/ros2_ws/catkin_ws_backup:ro

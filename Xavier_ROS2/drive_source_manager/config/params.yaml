@@ -1,0 +1,13 @@
+drive_source_manager:
+  ros__parameters:
+    HOLD_AI_GRACE: 5.0
+    RC_TIMEOUT: 2.0
+    TELE_TIMEOUT: 1.0
+    AI_WATCHDOG: 0.2
+    LOOP_RATE: 10.0
+    # Disabled legacy topic - drive_mode_manager now publishes /drive_state
+    is_pub_legacy_topic: false
+    # Minimum required frequencies (Hz)
+    MIN_RC_FREQ: 15.0
+    MIN_TELE_FREQ: 15.0
+    MIN_AI_FREQ: 5.0

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>collect_map_gps</name>
+  <version>0.0.0</version>
+  <description>ROS2 package for collecting map using GPS</description>
+  <maintainer email="doanmanhtran1995@gmail.com">TranDoanManh</maintainer>
+  <license>Apache License 2.0</license>
+
+  <!-- Các phụ thuộc khi chạy và build -->
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+
+  <!-- Phụ thuộc hệ thống cho xử lý XML (nếu cần dùng các bản nâng cao, 
+       còn ElementTree mặc định đã có sẵn trong python3) -->
+  <exec_depend>python3-numpy</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

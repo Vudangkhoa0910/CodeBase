@@ -1,0 +1,71 @@
+# lane_keep_assist — runtime parameters
+#
+# Each node picks only its own declared keys. All keys below map 1:1 to a
+# `declare_parameter(...)` call in the matching node; do NOT add unknown keys
+# (ROS2 will refuse to launch).
+#
+# Validated baseline (fusion demo v4, 2026-02-10, corr(CTE,human) = -0.758):
+#   k_corr=0.18, max_correction=0.15, correction_ema=0.12
+# Do NOT raise max_correction above 0.20 without live re-validation.
+
+lateral_servo_node:
+  ros__parameters:
+    camera_url:          "rtsp://192.169.2.123:5005/routecam"
+    model_path:          ""                 # empty → node uses its built-in default
+    overlay_path:        ""                 # empty → node uses its built-in default
+    # kp retuned 2026-04-24 from 0.50 → 0.30.
+    # Bag analysis (full_20260423_101244) showed err_norm sitting ~1.0-1.1 in
+    # steady state; kp=0.50 → dw pinned at max_dw=0.40 (bang-bang, no info).
+    # kp=0.30 keeps steady-state dw in [0.30, 0.33] → linear range, the
+    # fusion EMA now actually varies with real error.
+    kp:                  0.30
+    max_dw:              0.40               # rad/s clip on servo's own output
+    linear_speed:        0.50               # m/s (only used if publish_lane_follow=true)
+    publish_hz:          15.0
+
+    # CRITICAL: must stay false under the correction-layer architecture.
+    # True → servo would publish /lane_follow_cmd directly and fight SUMTN.
+    publish_lane_follow: false
+    debug_print:         false
+
+    # Debug image: annotated JPEG @ ~5 Hz (every 3rd frame at 15 Hz).
+    # Enable ONLY for visibility runs — adds 5-10 ms/frame + bag size.
+    publish_debug_image: true
+    debug_image_every_n: 3
+    debug_jpeg_quality:  70
+
+lka_fusion_node:
+  ros__parameters:
+    max_correction:       0.15    # rad/s — HARD CLIP; never > 0.20
+    k_corr:               0.18
+    correction_ema:       0.12
+    slew_rate:            2.0     # rad/s² on fused angular output
+
+    # deadband retuned 2026-04-24 from 80 → 150.
+    # Field bag showed steady-state err_px median ≈ 176, p50 176, p95 236
+    # (never fell inside ±80 band → deadband never fired). 150 lets small
+    # residual drift (<~30cm off-nominal) pass without injecting correction.
+    deadband_err_px:      150.0   # |err_px| < this → correction muted
+    confidence_threshold: 0.6     # rows/TARGET_ROWS must exceed this
+    correction_timeout:   0.5     # s — stale servo msg → correction = 0
+
+    # Saturation guard (NEW 2026-04-24). Servo's own max_dw=0.40 → a raw
+    # correction with |angular| ≥ ~0.38 is a bang-bang rail carrying no
+    # residual info. Mute it so the EMA doesn't inherit a constant bias
+    # that leaks into AI (the dominant failure mode of 2026-04-23 test).
+    # Disable (0.0) only for controlled A/B runs.
+    saturation_threshold: 0.38
+
+    # Turn-handling: keep correction muted after the planner clears a turn
+    # so the AI can recover the straight line without LKA fighting it.
+    # Field trial showed immediate re-engage caused over-steer on turn exit.
+    post_turn_cooldown_s:   1.5   # full mute window after non-FWD → FWD
+    reengage_ramp_s:        0.5   # linear 0→1 scale after cooldown
+
+    # Fail-closed when /map_status (route_planner_v2 @ 5 Hz) goes silent.
+    # 0 = disabled. 1.0 s catches a 2-cycle dropout comfortably.
+    high_cmd_stale_timeout: 1.0
+
+    publish_hz:           30.0
+    enable_lka:           true    # /lka_enable Bool topic overrides at runtime
+    debug_print:          false

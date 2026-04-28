@@ -1,0 +1,22 @@
+services:
+  gscam_front:
+    container_name: gscam_front
+    image: gscam_ros2:humble
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    runtime: nvidia
+    network_mode: host
+    privileged: true
+    ipc: host
+    restart: unless-stopped
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=all
+      - ROS_DOMAIN_ID=0
+      - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+      - LD_PRELOAD=/usr/lib/aarch64-linux-gnu/libGLdispatch.so.0
+    command: >
+      bash -c "source /opt/ros/humble/setup.bash &&
+               source /gscam_ws/install/setup.bash &&
+               ros2 launch gscam front_camera.launch.py"

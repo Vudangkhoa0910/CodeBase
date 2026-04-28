@@ -1,0 +1,13 @@
+<launch>
+    <!-- <include file = "$(find mqtt_bridge)/launch/mqtt_alaska.launch" /> -->
+    <node name = "operation_mode_manager" pkg="robot_management" type="operation_mode_manager"  output="screen"/>
+    <node name = "cruise_state_manager" pkg="robot_management" type="cruise_state_manager" />
+    <node name = "delivery_state_manager" pkg="robot_management" type="delivery_state_manager" />
+    <node name="robot_status" pkg="robot_management" type="robot_status" output="screen">
+        <param name="robot_name" value="robot_sim"/>
+        <param name="version_name" value="v2.2"/>
+    </node>
+
+    <!-- <node name = "route_planner" pkg="robot_management" type="route_planner_sim.py" output="screen"/> -->
+    
+</launch>

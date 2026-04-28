@@ -1,0 +1,85 @@
+# Behaviour Cloning Configuration for ROS2
+# This file overrides default configuration values in config.py
+
+# Custom model paths
+model_paths:
+  # Override paths to specific model types
+  standard: "models/bulldog_sumtn_adaptive_full_ocp_pnk_v4_v1_256_e87_a100_bgr.onnx"
+  # standard: "/path/to/custom/standard_model.onnx"
+  # high_cmd: "/path/to/custom/high_cmd_model.onnx"
+  # You can comment out entries to use defaults for specific models
+
+# Image processing parameters
+image_processing:
+  resize_dim: [256, 256]  # Image dimensions after resizing
+  normalization_mean: [0.485, 0.456, 0.406]  # RGB normalization means
+  normalization_std: [0.229, 0.224, 0.225]  # RGB normalization standard deviations
+  crop_ratio: 1.0  # don't crop input image
+  use_bgr: true  # Set to false for RGB models
+
+# ONNX Runtime configuration
+onnx_config:
+  providers:
+    - "TensorrtExecutionProvider"
+    - "CUDAExecutionProvider"
+    - "CPUExecutionProvider"
+  tensorrt_options:
+    trt_fp16_enable: true  # Enable FP16 precision for faster inference
+    trt_max_workspace_size: 1073741824  # 1GB workspace size
+    trt_engine_cache_enable: true
+
+# System parameters
+system:
+  ai_rate: 40  # Processing rate in Hz
+  angular_offset: 0.005  # Default steering offset
+  default_model_type: "standard"  # Model type to use: standard, no_map, multi_cam, multi_cam_bgr, high_cmd
+  total_camera: 3  # Number of cameras to use
+
+# ROS2 topic configuration
+ros_topics:
+  camera:
+    front: "/camera_front/camera/image_raw/compressed"
+    left: "/camera_left/camera/image_raw/compressed"
+    right: "/camera_right/camera/image_raw/compressed"
+    back: "/camera_back/camera/image_raw/compressed"
+  lane_follow_cmd: "/lane_follow_cmd"
+  routed_map: "/routed_map"
+  map_status: "/map_status"
+  imu: "/imu/data"
+  odom: "/odom"
+  motion_status: "/motion_stt"
+  robot_status: "/robot_status"
+  robot_offset: "/robot_offset"
+  high_cmd_tele: "/high_cmd_tele"
+  drive_state: "/drive_state"
+
+# Drive control parameters
+drive_control:
+  lane_follow_vel_angular_z_max: 0.6
+  
+  # Speed adjustment polynomial coefficients (y = A*x^3 + B*x^2 + C*x + D)
+  polynomial_coeffs:
+    A: -15.0
+    B: 18.0
+    C: -6.0
+    D: 1.2
+  
+  # Obstacle avoidance parameters
+  backup_speed: -0.7
+  backup_angular: -0.08
+  escape_speed: 1.5
+  escape_angular: 0.03
+  move_back_distance: 0.0015  # km (15e-4)
+  stuck_wait_time: 2  # seconds
+
+# Log settings
+logging:
+  level: "info"  # Options: debug, info, warning, error
+  throttle_duration: 10.0  # Throttle log messages (seconds)
+
+# Drive modes
+drive_modes:
+  RC: 0       # Remote Control mode
+  TELE: 1     # Teleoperation mode
+  AI: 2       # AI autonomous mode
+  JOYSTICK: 3  # Joystick control mode

@@ -1,0 +1,32 @@
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore build artifacts
+build/
+install/
+log/
+devel/
+
+# Ignore TensorRT engine files (generated per device)
+*.engine
+*.profile
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore model files (too large for git)
+models/*.onnx
+models/*.engine
+
+# Ignore local config overrides
+config/local_config.yaml
+
+# Ignore temporary files
+*.tmp
+*.bak

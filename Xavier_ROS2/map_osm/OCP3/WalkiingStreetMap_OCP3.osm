@@ -1,0 +1,2730 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm generator="collect_map_gps" version="0.6">
+  <bounds maxlat="0" maxlon="0" minlat="0" minlon="0" />
+  <node deviation="0.0197989898732" id="1" lat="20.9566433" lon="105.981976" version="1" />
+  <node deviation="0.0197989898732" id="2" lat="20.9566396" lon="105.9819664" version="1" />
+  <node deviation="0.0212132034356" id="3" lat="20.9566298" lon="105.9819483" version="1" />
+  <node deviation="0.022627416998" id="4" lat="20.9566221" lon="105.9819287" version="1" />
+  <node deviation="0.0268700576851" id="5" lat="20.9566129" lon="105.9819099" version="1" />
+  <node deviation="0.0311126983722" id="6" lat="20.9566025" lon="105.9818908" version="1" />
+  <node deviation="0.0268700576851" id="7" lat="20.9565925" lon="105.9818717" version="1" />
+  <node deviation="0.0268700576851" id="8" lat="20.9565833" lon="105.9818529" version="1" />
+  <node deviation="0.0254558441227" id="9" lat="20.9565735" lon="105.9818332" version="1" />
+  <node deviation="0.0268700576851" id="10" lat="20.9565629" lon="105.9818144" version="1" />
+  <node deviation="0.0268700576851" id="11" lat="20.9565531" lon="105.9817956" version="1" />
+  <node deviation="0.0268700576851" id="12" lat="20.9565434" lon="105.9817763" version="1" />
+  <node deviation="0.0282842712475" id="13" lat="20.9565355" lon="105.9817563" version="1" />
+  <node deviation="0.0254558441227" id="14" lat="20.9565262" lon="105.9817369" version="1" />
+  <node deviation="0.0268700576851" id="15" lat="20.9565162" lon="105.981718" version="1" />
+  <node deviation="0.0268700576851" id="16" lat="20.9565068" lon="105.9816981" version="1" />
+  <node deviation="0.0268700576851" id="17" lat="20.9564966" lon="105.981679" version="1" />
+  <node deviation="0.0268700576851" id="18" lat="20.9564864" lon="105.9816587" version="1" />
+  <node deviation="0.0268700576851" id="19" lat="20.9564754" lon="105.9816391" version="1" />
+  <node deviation="0.0268700576851" id="20" lat="20.9564643" lon="105.981618" version="1" />
+  <node deviation="0.0268700576851" id="21" lat="20.9564534" lon="105.9815969" version="1" />
+  <node deviation="0.0282842712475" id="22" lat="20.9564432" lon="105.9815767" version="1" />
+  <node deviation="0.0282842712475" id="23" lat="20.9564334" lon="105.9815568" version="1" />
+  <node deviation="0.0268700576851" id="24" lat="20.9564229" lon="105.9815374" version="1" />
+  <node deviation="0.0212132034356" id="25" lat="20.9564125" lon="105.9815178" version="1" />
+  <node deviation="0.0240416305603" id="26" lat="20.9564018" lon="105.9814967" version="1" />
+  <node deviation="0.022627416998" id="27" lat="20.9563916" lon="105.9814768" version="1" />
+  <node deviation="0.0212132034356" id="28" lat="20.9563812" lon="105.9814562" version="1" />
+  <node deviation="0.0212132034356" id="29" lat="20.9563704" lon="105.9814365" version="1" />
+  <node deviation="0.0197989898732" id="30" lat="20.9563598" lon="105.9814165" version="1" />
+  <node deviation="0.0268700576851" id="31" lat="20.9563497" lon="105.9813956" version="1" />
+  <node deviation="0.0311126983722" id="32" lat="20.9563405" lon="105.981375" version="1" />
+  <node deviation="0.0311126983722" id="33" lat="20.9563302" lon="105.9813547" version="1" />
+  <node deviation="0.0325269119346" id="34" lat="20.9563194" lon="105.9813349" version="1" />
+  <node deviation="0.0537401153702" id="35" lat="20.9563086" lon="105.9813147" version="1" />
+  <node deviation="0.0537401153702" id="36" lat="20.9562992" lon="105.9812949" version="1" />
+  <node deviation="0.0424264068712" id="37" lat="20.9562888" lon="105.981274" version="1" />
+  <node deviation="0.0905096679919" id="38" lat="20.9562782" lon="105.981254" version="1" />
+  <node deviation="0.0523259018078" id="39" lat="20.9562676" lon="105.9812341" version="1" />
+  <node deviation="0.0424264068712" id="40" lat="20.9562574" lon="105.9812136" version="1" />
+  <node deviation="0.0395979797464" id="41" lat="20.9562486" lon="105.981193" version="1" />
+  <node deviation="0.0905096679919" id="42" lat="20.9562375" lon="105.981173" version="1" />
+  <node deviation="0.0509116882454" id="43" lat="20.9562271" lon="105.9811527" version="1" />
+  <node deviation="0.0452548339959" id="44" lat="20.956217" lon="105.9811333" version="1" />
+  <node deviation="0.0466690475583" id="45" lat="20.9562067" lon="105.9811138" version="1" />
+  <node deviation="0.0636396103068" id="46" lat="20.9561971" lon="105.9810928" version="1" />
+  <node deviation="0.0791959594929" id="47" lat="20.9561867" lon="105.9810726" version="1" />
+  <node deviation="0.0551543289326" id="48" lat="20.9561762" lon="105.9810525" version="1" />
+  <node deviation="0.0791959594929" id="49" lat="20.9561656" lon="105.9810322" version="1" />
+  <node deviation="0.0692964645563" id="50" lat="20.9561553" lon="105.9810114" version="1" />
+  <node deviation="0.0862670273048" id="51" lat="20.9561447" lon="105.980991" version="1" />
+  <node deviation="0.0622253967444" id="52" lat="20.9561345" lon="105.9809662" version="1" />
+  <node deviation="0.0395979797464" id="53" lat="20.9561242" lon="105.9809451" version="1" />
+  <node deviation="0.0395979797464" id="54" lat="20.9561139" lon="105.9809248" version="1" />
+  <node deviation="0.0353553390593" id="55" lat="20.9561033" lon="105.9809046" version="1" />
+  <node deviation="0.0282842712475" id="56" lat="20.9560933" lon="105.9808847" version="1" />
+  <node deviation="0.0212132034356" id="57" lat="20.9560824" lon="105.9808646" version="1" />
+  <node deviation="0.0197989898732" id="58" lat="20.9560721" lon="105.9808485" version="1" />
+  <node deviation="0.0212132034356" id="59" lat="20.9560669" lon="105.9808357" version="1" />
+  <node deviation="0.0212132034356" id="60" lat="20.9560586" lon="105.9808184" version="1" />
+  <node deviation="0.0240416305603" id="61" lat="20.9560491" lon="105.9807991" version="1" />
+  <node deviation="0.0240416305603" id="62" lat="20.9560398" lon="105.9807795" version="1" />
+  <node deviation="0.0212132034356" id="63" lat="20.956032" lon="105.9807623" version="1" />
+  <way id="1" version="1" visible="true">
+    <nd ref="1" />
+    <nd ref="2" />
+    <nd ref="3" />
+    <nd ref="4" />
+    <nd ref="5" />
+    <nd ref="6" />
+    <nd ref="7" />
+    <nd ref="8" />
+    <nd ref="9" />
+    <nd ref="10" />
+    <nd ref="11" />
+    <nd ref="12" />
+    <nd ref="13" />
+    <nd ref="14" />
+    <nd ref="15" />
+    <nd ref="16" />
+    <nd ref="17" />
+    <nd ref="18" />
+    <nd ref="19" />
+    <nd ref="20" />
+    <nd ref="21" />
+    <nd ref="22" />
+    <nd ref="23" />
+    <nd ref="24" />
+    <nd ref="25" />
+    <nd ref="26" />
+    <nd ref="27" />
+    <nd ref="28" />
+    <nd ref="29" />
+    <nd ref="30" />
+    <nd ref="31" />
+    <nd ref="32" />
+    <nd ref="33" />
+    <nd ref="34" />
+    <nd ref="35" />
+    <nd ref="36" />
+    <nd ref="37" />
+    <nd ref="38" />
+    <nd ref="39" />
+    <nd ref="40" />
+    <nd ref="41" />
+    <nd ref="42" />
+    <nd ref="43" />
+    <nd ref="44" />
+    <nd ref="45" />
+    <nd ref="46" />
+    <nd ref="47" />
+    <nd ref="48" />
+    <nd ref="49" />
+    <nd ref="50" />
+    <nd ref="51" />
+    <nd ref="52" />
+    <nd ref="53" />
+    <nd ref="54" />
+    <nd ref="55" />
+    <nd ref="56" />
+    <nd ref="57" />
+    <nd ref="58" />
+    <nd ref="59" />
+    <nd ref="60" />
+    <nd ref="61" />
+    <nd ref="62" />
+    <nd ref="63" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0197989898732" id="64" lat="20.9563156" lon="105.9806059" version="1" />
+  <node deviation="0.0197989898732" id="65" lat="20.9563098" lon="105.9806089" version="1" />
+  <node deviation="0.0197989898732" id="66" lat="20.9562912" lon="105.9806169" version="1" />
+  <node deviation="0.0240416305603" id="67" lat="20.9562724" lon="105.9806264" version="1" />
+  <node deviation="0.0268700576851" id="68" lat="20.9562531" lon="105.980635" version="1" />
+  <node deviation="0.0240416305603" id="69" lat="20.9562346" lon="105.980645" version="1" />
+  <node deviation="0.022627416998" id="70" lat="20.9562162" lon="105.9806543" version="1" />
+  <node deviation="0.022627416998" id="71" lat="20.956197" lon="105.980664" version="1" />
+  <node deviation="0.0212132034356" id="72" lat="20.9561768" lon="105.9806725" version="1" />
+  <node deviation="0.0268700576851" id="73" lat="20.9561564" lon="105.980682" version="1" />
+  <node deviation="0.0212132034356" id="74" lat="20.9561363" lon="105.9806922" version="1" />
+  <node deviation="0.0212132034356" id="75" lat="20.9561176" lon="105.9807025" version="1" />
+  <node deviation="0.022627416998" id="76" lat="20.9560969" lon="105.9807116" version="1" />
+  <node deviation="0.0212132034356" id="77" lat="20.9560767" lon="105.9807206" version="1" />
+  <node deviation="0.0212132034356" id="78" lat="20.9560573" lon="105.9807294" version="1" />
+  <node deviation="0.0197989898732" id="79" lat="20.9560382" lon="105.9807382" version="1" />
+  <way id="2" version="1" visible="true">
+    <nd ref="64" />
+    <nd ref="65" />
+    <nd ref="66" />
+    <nd ref="67" />
+    <nd ref="68" />
+    <nd ref="69" />
+    <nd ref="70" />
+    <nd ref="71" />
+    <nd ref="72" />
+    <nd ref="73" />
+    <nd ref="74" />
+    <nd ref="75" />
+    <nd ref="76" />
+    <nd ref="77" />
+    <nd ref="78" />
+    <nd ref="79" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0197989898732" id="80" lat="20.9560274" lon="105.9807338" version="1" />
+  <node deviation="0.0197989898732" id="81" lat="20.956024" lon="105.980726" version="1" />
+  <node deviation="0.0197989898732" id="82" lat="20.9560157" lon="105.9807057" version="1" />
+  <node deviation="0.0197989898732" id="83" lat="20.9560073" lon="105.9806847" version="1" />
+  <node deviation="0.0254558441227" id="84" lat="20.9559988" lon="105.9806641" version="1" />
+  <node deviation="0.0240416305603" id="85" lat="20.9559894" lon="105.9806443" version="1" />
+  <node deviation="0.0254558441227" id="86" lat="20.9559806" lon="105.9806249" version="1" />
+  <node deviation="0.0254558441227" id="87" lat="20.9559718" lon="105.9806047" version="1" />
+  <node deviation="1.68291413922" id="88" lat="20.9559619" lon="105.9805863" version="1" />
+  <node deviation="1.02954747341" id="89" lat="20.9559544" lon="105.9805659" version="1" />
+  <node deviation="0.77498903218" id="90" lat="20.9559455" lon="105.9805453" version="1" />
+  <node deviation="0.0791959594929" id="91" lat="20.9559363" lon="105.9805249" version="1" />
+  <node deviation="0.127279220614" id="92" lat="20.9559281" lon="105.9805045" version="1" />
+  <node deviation="1.49623794899" id="93" lat="20.9559182" lon="105.9804869" version="1" />
+  <node deviation="1.03096168697" id="94" lat="20.9559113" lon="105.9804653" version="1" />
+  <node deviation="0.857013418798" id="95" lat="20.9559019" lon="105.9804453" version="1" />
+  <node deviation="0.712763635436" id="96" lat="20.9558925" lon="105.9804233" version="1" />
+  <node deviation="0.618011326757" id="97" lat="20.9558852" lon="105.9804024" version="1" />
+  <node deviation="0.0848528137424" id="98" lat="20.9558753" lon="105.9803806" version="1" />
+  <node deviation="0.0806101730553" id="99" lat="20.9558663" lon="105.9803593" version="1" />
+  <node deviation="0.0650538238692" id="100" lat="20.9558566" lon="105.9803382" version="1" />
+  <node deviation="0.0622253967444" id="101" lat="20.9558471" lon="105.980317" version="1" />
+  <node deviation="5.78413347011" id="102" lat="20.9558323" lon="105.9803056" version="1" />
+  <node deviation="2.14819040124" id="103" lat="20.9558273" lon="105.9802792" version="1" />
+  <node deviation="1.22188051789" id="104" lat="20.9558227" lon="105.9802527" version="1" />
+  <node deviation="0.92348145623" id="105" lat="20.955814" lon="105.9802294" version="1" />
+  <node deviation="0.753775828745" id="106" lat="20.9558035" lon="105.980208" version="1" />
+  <node deviation="0.659023520066" id="107" lat="20.9557932" lon="105.9801864" version="1" />
+  <node deviation="0.596798123321" id="108" lat="20.9557856" lon="105.9801651" version="1" />
+  <node deviation="0.0791959594929" id="109" lat="20.9557734" lon="105.9801438" version="1" />
+  <node deviation="0.072124891681" id="110" lat="20.9557648" lon="105.9801222" version="1" />
+  <node deviation="0.0678822509939" id="111" lat="20.9557553" lon="105.9801015" version="1" />
+  <node deviation="0.072124891681" id="112" lat="20.955746" lon="105.9800796" version="1" />
+  <node deviation="0.072124891681" id="113" lat="20.9557366" lon="105.9800573" version="1" />
+  <node deviation="0.0636396103068" id="114" lat="20.9557283" lon="105.9800352" version="1" />
+  <node deviation="0.0565685424949" id="115" lat="20.955719" lon="105.9800136" version="1" />
+  <node deviation="0.0593969696197" id="116" lat="20.9557096" lon="105.9799908" version="1" />
+  <node deviation="0.0763675323681" id="117" lat="20.9556997" lon="105.9799696" version="1" />
+  <node deviation="0.0791959594929" id="118" lat="20.9556903" lon="105.9799476" version="1" />
+  <node deviation="0.0579827560573" id="119" lat="20.9556808" lon="105.9799255" version="1" />
+  <node deviation="0.0509116882454" id="120" lat="20.9556722" lon="105.9799038" version="1" />
+  <node deviation="0.0537401153702" id="121" lat="20.955663" lon="105.9798825" version="1" />
+  <node deviation="0.0353553390593" id="122" lat="20.9556538" lon="105.9798605" version="1" />
+  <node deviation="0.0311126983722" id="123" lat="20.9556442" lon="105.9798391" version="1" />
+  <node deviation="0.0296984848098" id="124" lat="20.9556352" lon="105.979817" version="1" />
+  <node deviation="0.0480832611207" id="125" lat="20.955625" lon="105.9797952" version="1" />
+  <node deviation="2.32355288298" id="126" lat="20.9556205" lon="105.979787" version="1" />
+  <node deviation="2.38860670685" id="127" lat="20.9556167" lon="105.979756" version="1" />
+  <node deviation="1.59664711192" id="128" lat="20.9556105" lon="105.9797275" version="1" />
+  <node deviation="3.58644559418" id="129" lat="20.9555987" lon="105.9797045" version="1" />
+  <node deviation="2.91045151136" id="130" lat="20.955584" lon="105.9796861" version="1" />
+  <node deviation="1.48916688118" id="131" lat="20.9555748" lon="105.9796614" version="1" />
+  <node deviation="2.88216724012" id="132" lat="20.9555621" lon="105.9796396" version="1" />
+  <node deviation="1.54149278299" id="133" lat="20.9555511" lon="105.9796221" version="1" />
+  <node deviation="1.03661854122" id="134" lat="20.9555385" lon="105.9796076" version="1" />
+  <node deviation="0.791959594929" id="135" lat="20.9555266" lon="105.9795902" version="1" />
+  <node deviation="0.664680374315" id="136" lat="20.9555163" lon="105.9795696" version="1" />
+  <node deviation="4.72630172545" id="137" lat="20.9555161" lon="105.9795263" version="1" />
+  <node deviation="2.29526861173" id="138" lat="20.9555026" lon="105.9795113" version="1" />
+  <node deviation="3.75615122166" id="139" lat="20.955491" lon="105.9794927" version="1" />
+  <node deviation="3.20036529165" id="140" lat="20.9554848" lon="105.979464" version="1" />
+  <node deviation="3.18198051534" id="141" lat="20.955483" lon="105.9794266" version="1" />
+  <node deviation="3.03631651842" id="142" lat="20.9554732" lon="105.9794055" version="1" />
+  <node deviation="3.03490230485" id="143" lat="20.9554638" lon="105.9793863" version="1" />
+  <node deviation="3.11834090503" id="144" lat="20.9554504" lon="105.9793751" version="1" />
+  <node deviation="5.07844090248" id="145" lat="20.9554419" lon="105.9793536" version="1" />
+  <node deviation="1.98131320088" id="146" lat="20.955434" lon="105.9793287" version="1" />
+  <node deviation="2.79731442637" id="147" lat="20.9554245" lon="105.9793025" version="1" />
+  <node deviation="2.40274884247" id="148" lat="20.9554158" lon="105.9792768" version="1" />
+  <node deviation="5.36694046921" id="149" lat="20.9553981" lon="105.9792419" version="1" />
+  <node deviation="5.03460028205" id="150" lat="20.9553843" lon="105.9792374" version="1" />
+  <node deviation="4.40386103323" id="151" lat="20.955385" lon="105.97919" version="1" />
+  <node deviation="4.36567726705" id="152" lat="20.955372" lon="105.9791801" version="1" />
+  <node deviation="3.40825468532" id="153" lat="20.9553636" lon="105.9791541" version="1" />
+  <node deviation="5.17743585185" id="154" lat="20.9553547" lon="105.9791304" version="1" />
+  <node deviation="3.480379577" id="155" lat="20.9553376" lon="105.9791211" version="1" />
+  <node deviation="2.84398347393" id="156" lat="20.9553309" lon="105.9790964" version="1" />
+  <node deviation="3.79857762853" id="157" lat="20.9553284" lon="105.9790727" version="1" />
+  <node deviation="4.27375338549" id="158" lat="20.9553189" lon="105.9790517" version="1" />
+  <node deviation="2.87226774518" id="159" lat="20.9553016" lon="105.9790417" version="1" />
+  <node deviation="1.17662568389" id="160" lat="20.9552972" lon="105.9790173" version="1" />
+  <node deviation="1.34067445713" id="161" lat="20.9552888" lon="105.9789937" version="1" />
+  <node deviation="1.0224764056" id="162" lat="20.9552761" lon="105.9789726" version="1" />
+  <node deviation="0.0523259018078" id="163" lat="20.9552666" lon="105.9789471" version="1" />
+  <node deviation="0.0395979797464" id="164" lat="20.9552577" lon="105.9789258" version="1" />
+  <node deviation="0.033941125497" id="165" lat="20.9552504" lon="105.9789054" version="1" />
+  <way id="3" version="1" visible="true">
+    <nd ref="80" />
+    <nd ref="81" />
+    <nd ref="82" />
+    <nd ref="83" />
+    <nd ref="84" />
+    <nd ref="85" />
+    <nd ref="86" />
+    <nd ref="87" />
+    <nd ref="88" />
+    <nd ref="89" />
+    <nd ref="90" />
+    <nd ref="91" />
+    <nd ref="92" />
+    <nd ref="93" />
+    <nd ref="94" />
+    <nd ref="95" />
+    <nd ref="96" />
+    <nd ref="97" />
+    <nd ref="98" />
+    <nd ref="99" />
+    <nd ref="100" />
+    <nd ref="101" />
+    <nd ref="102" />
+    <nd ref="103" />
+    <nd ref="104" />
+    <nd ref="105" />
+    <nd ref="106" />
+    <nd ref="107" />
+    <nd ref="108" />
+    <nd ref="109" />
+    <nd ref="110" />
+    <nd ref="111" />
+    <nd ref="112" />
+    <nd ref="113" />
+    <nd ref="114" />
+    <nd ref="115" />
+    <nd ref="116" />
+    <nd ref="117" />
+    <nd ref="118" />
+    <nd ref="119" />
+    <nd ref="120" />
+    <nd ref="121" />
+    <nd ref="122" />
+    <nd ref="123" />
+    <nd ref="124" />
+    <nd ref="125" />
+    <nd ref="126" />
+    <nd ref="127" />
+    <nd ref="128" />
+    <nd ref="129" />
+    <nd ref="130" />
+    <nd ref="131" />
+    <nd ref="132" />
+    <nd ref="133" />
+    <nd ref="134" />
+    <nd ref="135" />
+    <nd ref="136" />
+    <nd ref="137" />
+    <nd ref="138" />
+    <nd ref="139" />
+    <nd ref="140" />
+    <nd ref="141" />
+    <nd ref="142" />
+    <nd ref="143" />
+    <nd ref="144" />
+    <nd ref="145" />
+    <nd ref="146" />
+    <nd ref="147" />
+    <nd ref="148" />
+    <nd ref="149" />
+    <nd ref="150" />
+    <nd ref="151" />
+    <nd ref="152" />
+    <nd ref="153" />
+    <nd ref="154" />
+    <nd ref="155" />
+    <nd ref="156" />
+    <nd ref="157" />
+    <nd ref="158" />
+    <nd ref="159" />
+    <nd ref="160" />
+    <nd ref="161" />
+    <nd ref="162" />
+    <nd ref="163" />
+    <nd ref="164" />
+    <nd ref="165" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0579827560573" id="166" lat="20.9548796" lon="105.9772761" version="1" />
+  <node deviation="0.0579827560573" id="167" lat="20.9548794" lon="105.977276" version="1" />
+  <node deviation="0.0636396103068" id="168" lat="20.9548763" lon="105.9772753" version="1" />
+  <node deviation="0.0664680374315" id="169" lat="20.9548614" lon="105.977285" version="1" />
+  <node deviation="0.0735391052434" id="170" lat="20.9548441" lon="105.9772945" version="1" />
+  <node deviation="0.0820243866176" id="171" lat="20.9548255" lon="105.9773031" version="1" />
+  <node deviation="0.0777817459305" id="172" lat="20.9548062" lon="105.9773114" version="1" />
+  <node deviation="0.0806101730553" id="173" lat="20.9547859" lon="105.9773207" version="1" />
+  <node deviation="0.0735391052434" id="174" lat="20.9547662" lon="105.9773311" version="1" />
+  <node deviation="0.0678822509939" id="175" lat="20.9547467" lon="105.9773414" version="1" />
+  <node deviation="0.0636396103068" id="176" lat="20.9547264" lon="105.9773514" version="1" />
+  <node deviation="0.0791959594929" id="177" lat="20.9547062" lon="105.9773613" version="1" />
+  <node deviation="0.072124891681" id="178" lat="20.9546839" lon="105.9773708" version="1" />
+  <node deviation="0.0777817459305" id="179" lat="20.9546627" lon="105.9773807" version="1" />
+  <node deviation="0.0820243866176" id="180" lat="20.9546411" lon="105.9773903" version="1" />
+  <node deviation="0.0678822509939" id="181" lat="20.9546207" lon="105.9774013" version="1" />
+  <node deviation="0.0650538238692" id="182" lat="20.954602" lon="105.9774112" version="1" />
+  <node deviation="0.0622253967444" id="183" lat="20.9545924" lon="105.9774155" version="1" />
+  <node deviation="0.0565685424949" id="184" lat="20.9545925" lon="105.9774153" version="1" />
+  <way id="4" version="1" visible="true">
+    <nd ref="166" />
+    <nd ref="167" />
+    <nd ref="168" />
+    <nd ref="169" />
+    <nd ref="170" />
+    <nd ref="171" />
+    <nd ref="172" />
+    <nd ref="173" />
+    <nd ref="174" />
+    <nd ref="175" />
+    <nd ref="176" />
+    <nd ref="177" />
+    <nd ref="178" />
+    <nd ref="179" />
+    <nd ref="180" />
+    <nd ref="181" />
+    <nd ref="182" />
+    <nd ref="183" />
+    <nd ref="184" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0494974746831" id="185" lat="20.9545917" lon="105.9774234" version="1" />
+  <node deviation="0.0494974746831" id="186" lat="20.954592" lon="105.9774234" version="1" />
+  <node deviation="0.0494974746831" id="187" lat="20.9545904" lon="105.9774206" version="1" />
+  <node deviation="0.0523259018078" id="188" lat="20.9545841" lon="105.9774024" version="1" />
+  <node deviation="0.0579827560573" id="189" lat="20.9545746" lon="105.9773804" version="1" />
+  <node deviation="0.0622253967444" id="190" lat="20.9545659" lon="105.9773588" version="1" />
+  <node deviation="0.0565685424949" id="191" lat="20.9545564" lon="105.9773381" version="1" />
+  <node deviation="0.0664680374315" id="192" lat="20.9545471" lon="105.9773166" version="1" />
+  <node deviation="0.0650538238692" id="193" lat="20.9545382" lon="105.9772954" version="1" />
+  <node deviation="0.0664680374315" id="194" lat="20.9545298" lon="105.9772745" version="1" />
+  <node deviation="0.0806101730553" id="195" lat="20.9545212" lon="105.9772527" version="1" />
+  <node deviation="0.0777817459305" id="196" lat="20.9545117" lon="105.9772321" version="1" />
+  <node deviation="0.0961665222414" id="197" lat="20.9545025" lon="105.9772115" version="1" />
+  <node deviation="0.0735391052434" id="198" lat="20.9544938" lon="105.9771902" version="1" />
+  <node deviation="0.0664680374315" id="199" lat="20.9544856" lon="105.9771688" version="1" />
+  <node deviation="0.0763675323681" id="200" lat="20.9544767" lon="105.9771477" version="1" />
+  <node deviation="0.0749533188058" id="201" lat="20.9544674" lon="105.9771272" version="1" />
+  <node deviation="0.0650538238692" id="202" lat="20.9544577" lon="105.9771056" version="1" />
+  <node deviation="0.0678822509939" id="203" lat="20.9544488" lon="105.977084" version="1" />
+  <node deviation="0.0636396103068" id="204" lat="20.9544396" lon="105.977062" version="1" />
+  <node deviation="0.0636396103068" id="205" lat="20.9544307" lon="105.9770399" version="1" />
+  <node deviation="0.0650538238692" id="206" lat="20.9544208" lon="105.9770188" version="1" />
+  <node deviation="0.0692964645563" id="207" lat="20.954412" lon="105.9769968" version="1" />
+  <node deviation="0.0735391052434" id="208" lat="20.9544027" lon="105.976974" version="1" />
+  <node deviation="0.0763675323681" id="209" lat="20.9543932" lon="105.9769522" version="1" />
+  <node deviation="0.121622366364" id="210" lat="20.9543846" lon="105.9769315" version="1" />
+  <node deviation="0.118793939239" id="211" lat="20.9543763" lon="105.9769119" version="1" />
+  <node deviation="0.0919238815543" id="212" lat="20.9543666" lon="105.9768916" version="1" />
+  <node deviation="0.0806101730553" id="213" lat="20.9543588" lon="105.9768734" version="1" />
+  <node deviation="0.0735391052434" id="214" lat="20.9543573" lon="105.9768683" version="1" />
+  <node deviation="0.0735391052434" id="215" lat="20.9543519" lon="105.9768549" version="1" />
+  <node deviation="0.072124891681" id="216" lat="20.9543422" lon="105.9768351" version="1" />
+  <node deviation="0.0763675323681" id="217" lat="20.9543339" lon="105.9768144" version="1" />
+  <node deviation="0.0791959594929" id="218" lat="20.954326" lon="105.9767941" version="1" />
+  <node deviation="0.072124891681" id="219" lat="20.9543174" lon="105.9767724" version="1" />
+  <node deviation="0.0650538238692" id="220" lat="20.9543075" lon="105.9767514" version="1" />
+  <node deviation="0.0636396103068" id="221" lat="20.9542983" lon="105.9767299" version="1" />
+  <node deviation="0.0579827560573" id="222" lat="20.9542891" lon="105.9767081" version="1" />
+  <node deviation="0.0579827560573" id="223" lat="20.9542808" lon="105.9766871" version="1" />
+  <node deviation="0.060811183182" id="224" lat="20.9542716" lon="105.9766653" version="1" />
+  <node deviation="0.0551543289326" id="225" lat="20.9542624" lon="105.9766444" version="1" />
+  <node deviation="0.0523259018078" id="226" lat="20.9542531" lon="105.976623" version="1" />
+  <node deviation="0.0509116882454" id="227" lat="20.9542437" lon="105.9766013" version="1" />
+  <node deviation="0.0494974746831" id="228" lat="20.9542345" lon="105.9765798" version="1" />
+  <node deviation="0.0523259018078" id="229" lat="20.9542259" lon="105.9765581" version="1" />
+  <node deviation="0.0636396103068" id="230" lat="20.954217" lon="105.976536" version="1" />
+  <node deviation="0.060811183182" id="231" lat="20.9542075" lon="105.9765139" version="1" />
+  <node deviation="0.0551543289326" id="232" lat="20.9541979" lon="105.9764933" version="1" />
+  <node deviation="0.0707106781187" id="233" lat="20.9541885" lon="105.9764728" version="1" />
+  <node deviation="0.0692964645563" id="234" lat="20.9541819" lon="105.9764553" version="1" />
+  <node deviation="0.0707106781187" id="235" lat="20.9541735" lon="105.9764328" version="1" />
+  <node deviation="0.0664680374315" id="236" lat="20.9541641" lon="105.9764115" version="1" />
+  <node deviation="0.0707106781187" id="237" lat="20.9541544" lon="105.9763921" version="1" />
+  <node deviation="0.0848528137424" id="238" lat="20.9541456" lon="105.9763712" version="1" />
+  <node deviation="0.0820243866176" id="239" lat="20.9541376" lon="105.9763502" version="1" />
+  <node deviation="0.0763675323681" id="240" lat="20.9541292" lon="105.9763288" version="1" />
+  <node deviation="0.072124891681" id="241" lat="20.954115" lon="105.9762979" version="1" />
+  <node deviation="0.0692964645563" id="242" lat="20.9541059" lon="105.9762765" version="1" />
+  <node deviation="0.0692964645563" id="243" lat="20.9540978" lon="105.9762563" version="1" />
+  <node deviation="0.0763675323681" id="244" lat="20.9540887" lon="105.9762354" version="1" />
+  <node deviation="0.0735391052434" id="245" lat="20.9540797" lon="105.9762147" version="1" />
+  <node deviation="0.0763675323681" id="246" lat="20.9540702" lon="105.9761946" version="1" />
+  <node deviation="0.0707106781187" id="247" lat="20.954062" lon="105.976173" version="1" />
+  <node deviation="0.0777817459305" id="248" lat="20.9540534" lon="105.9761526" version="1" />
+  <node deviation="0.0692964645563" id="249" lat="20.9540445" lon="105.9761309" version="1" />
+  <node deviation="0.0551543289326" id="250" lat="20.9540354" lon="105.9761102" version="1" />
+  <node deviation="0.0622253967444" id="251" lat="20.9540261" lon="105.9760896" version="1" />
+  <node deviation="0.0650538238692" id="252" lat="20.9540167" lon="105.9760686" version="1" />
+  <node deviation="0.0622253967444" id="253" lat="20.9540088" lon="105.976047" version="1" />
+  <node deviation="0.0593969696197" id="254" lat="20.9539999" lon="105.9760256" version="1" />
+  <node deviation="0.0551543289326" id="255" lat="20.9539905" lon="105.9760039" version="1" />
+  <node deviation="0.0551543289326" id="256" lat="20.9539817" lon="105.9759833" version="1" />
+  <node deviation="0.0509116882454" id="257" lat="20.9539727" lon="105.9759643" version="1" />
+  <node deviation="0.0494974746831" id="258" lat="20.9539711" lon="105.9759589" version="1" />
+  <way id="5" version="1" visible="true">
+    <nd ref="185" />
+    <nd ref="186" />
+    <nd ref="187" />
+    <nd ref="188" />
+    <nd ref="189" />
+    <nd ref="190" />
+    <nd ref="191" />
+    <nd ref="192" />
+    <nd ref="193" />
+    <nd ref="194" />
+    <nd ref="195" />
+    <nd ref="196" />
+    <nd ref="197" />
+    <nd ref="198" />
+    <nd ref="199" />
+    <nd ref="200" />
+    <nd ref="201" />
+    <nd ref="202" />
+    <nd ref="203" />
+    <nd ref="204" />
+    <nd ref="205" />
+    <nd ref="206" />
+    <nd ref="207" />
+    <nd ref="208" />
+    <nd ref="209" />
+    <nd ref="210" />
+    <nd ref="211" />
+    <nd ref="212" />
+    <nd ref="213" />
+    <nd ref="214" />
+    <nd ref="215" />
+    <nd ref="216" />
+    <nd ref="217" />
+    <nd ref="218" />
+    <nd ref="219" />
+    <nd ref="220" />
+    <nd ref="221" />
+    <nd ref="222" />
+    <nd ref="223" />
+    <nd ref="224" />
+    <nd ref="225" />
+    <nd ref="226" />
+    <nd ref="227" />
+    <nd ref="228" />
+    <nd ref="229" />
+    <nd ref="230" />
+    <nd ref="231" />
+    <nd ref="232" />
+    <nd ref="233" />
+    <nd ref="234" />
+    <nd ref="235" />
+    <nd ref="236" />
+    <nd ref="237" />
+    <nd ref="238" />
+    <nd ref="239" />
+    <nd ref="240" />
+    <nd ref="241" />
+    <nd ref="242" />
+    <nd ref="243" />
+    <nd ref="244" />
+    <nd ref="245" />
+    <nd ref="246" />
+    <nd ref="247" />
+    <nd ref="248" />
+    <nd ref="249" />
+    <nd ref="250" />
+    <nd ref="251" />
+    <nd ref="252" />
+    <nd ref="253" />
+    <nd ref="254" />
+    <nd ref="255" />
+    <nd ref="256" />
+    <nd ref="257" />
+    <nd ref="258" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0480832611207" id="259" lat="20.9542758" lon="105.9758095" version="1" />
+  <node deviation="0.0466690475583" id="260" lat="20.9542757" lon="105.9758095" version="1" />
+  <node deviation="0.0537401153702" id="261" lat="20.9542654" lon="105.9758139" version="1" />
+  <node deviation="0.060811183182" id="262" lat="20.9542461" lon="105.9758229" version="1" />
+  <node deviation="0.0622253967444" id="263" lat="20.9542254" lon="105.9758342" version="1" />
+  <node deviation="0.0593969696197" id="264" lat="20.9542039" lon="105.9758445" version="1" />
+  <node deviation="0.060811183182" id="265" lat="20.9541835" lon="105.9758548" version="1" />
+  <node deviation="0.0622253967444" id="266" lat="20.9541643" lon="105.9758631" version="1" />
+  <node deviation="0.0579827560573" id="267" lat="20.9541456" lon="105.975872" version="1" />
+  <node deviation="0.0565685424949" id="268" lat="20.9541252" lon="105.9758814" version="1" />
+  <node deviation="0.0565685424949" id="269" lat="20.9541046" lon="105.9758923" version="1" />
+  <node deviation="0.0622253967444" id="270" lat="20.9540827" lon="105.9759033" version="1" />
+  <node deviation="0.060811183182" id="271" lat="20.9540612" lon="105.9759131" version="1" />
+  <node deviation="0.0664680374315" id="272" lat="20.9540397" lon="105.9759242" version="1" />
+  <node deviation="0.0622253967444" id="273" lat="20.9540176" lon="105.9759359" version="1" />
+  <node deviation="0.0565685424949" id="274" lat="20.9539962" lon="105.9759463" version="1" />
+  <node deviation="0.0494974746831" id="275" lat="20.9539739" lon="105.9759565" version="1" />
+  <node deviation="0.0494974746831" id="276" lat="20.9539519" lon="105.9759661" version="1" />
+  <node deviation="0.0452548339959" id="277" lat="20.9539303" lon="105.9759764" version="1" />
+  <node deviation="0.0452548339959" id="278" lat="20.953909" lon="105.9759859" version="1" />
+  <node deviation="0.0480832611207" id="279" lat="20.953889" lon="105.9759975" version="1" />
+  <node deviation="0.0480832611207" id="280" lat="20.953868" lon="105.9760081" version="1" />
+  <node deviation="0.0509116882454" id="281" lat="20.9538476" lon="105.9760182" version="1" />
+  <node deviation="0.0494974746831" id="282" lat="20.9538275" lon="105.976027" version="1" />
+  <node deviation="0.0509116882454" id="283" lat="20.9538075" lon="105.976036" version="1" />
+  <node deviation="0.0523259018078" id="284" lat="20.9537877" lon="105.9760458" version="1" />
+  <node deviation="0.0509116882454" id="285" lat="20.9537679" lon="105.9760565" version="1" />
+  <node deviation="0.0452548339959" id="286" lat="20.9537468" lon="105.9760665" version="1" />
+  <node deviation="0.0509116882454" id="287" lat="20.9537261" lon="105.9760763" version="1" />
+  <node deviation="0.0494974746831" id="288" lat="20.9537056" lon="105.9760856" version="1" />
+  <node deviation="0.0509116882454" id="289" lat="20.9536849" lon="105.9760951" version="1" />
+  <node deviation="0.0509116882454" id="290" lat="20.9536643" lon="105.9761053" version="1" />
+  <node deviation="0.0509116882454" id="291" lat="20.9536441" lon="105.9761145" version="1" />
+  <node deviation="0.0509116882454" id="292" lat="20.9536242" lon="105.9761251" version="1" />
+  <node deviation="0.0509116882454" id="293" lat="20.9536038" lon="105.9761348" version="1" />
+  <node deviation="0.0509116882454" id="294" lat="20.9535833" lon="105.9761436" version="1" />
+  <node deviation="0.0523259018078" id="295" lat="20.9535636" lon="105.9761538" version="1" />
+  <node deviation="0.0579827560573" id="296" lat="20.9535435" lon="105.9761636" version="1" />
+  <node deviation="0.0593969696197" id="297" lat="20.9535234" lon="105.976174" version="1" />
+  <node deviation="0.0636396103068" id="298" lat="20.9535033" lon="105.9761842" version="1" />
+  <node deviation="0.0636396103068" id="299" lat="20.953483" lon="105.9761943" version="1" />
+  <node deviation="0.0551543289326" id="300" lat="20.9534624" lon="105.9762033" version="1" />
+  <node deviation="0.060811183182" id="301" lat="20.9534422" lon="105.9762123" version="1" />
+  <node deviation="0.0551543289326" id="302" lat="20.9534242" lon="105.9762215" version="1" />
+  <node deviation="0.0523259018078" id="303" lat="20.9534064" lon="105.9762313" version="1" />
+  <node deviation="0.0480832611207" id="304" lat="20.9533969" lon="105.9762363" version="1" />
+  <way id="6" version="1" visible="true">
+    <nd ref="259" />
+    <nd ref="260" />
+    <nd ref="261" />
+    <nd ref="262" />
+    <nd ref="263" />
+    <nd ref="264" />
+    <nd ref="265" />
+    <nd ref="266" />
+    <nd ref="267" />
+    <nd ref="268" />
+    <nd ref="269" />
+    <nd ref="270" />
+    <nd ref="271" />
+    <nd ref="272" />
+    <nd ref="273" />
+    <nd ref="274" />
+    <nd ref="275" />
+    <nd ref="276" />
+    <nd ref="277" />
+    <nd ref="278" />
+    <nd ref="279" />
+    <nd ref="280" />
+    <nd ref="281" />
+    <nd ref="282" />
+    <nd ref="283" />
+    <nd ref="284" />
+    <nd ref="285" />
+    <nd ref="286" />
+    <nd ref="287" />
+    <nd ref="288" />
+    <nd ref="289" />
+    <nd ref="290" />
+    <nd ref="291" />
+    <nd ref="292" />
+    <nd ref="293" />
+    <nd ref="294" />
+    <nd ref="295" />
+    <nd ref="296" />
+    <nd ref="297" />
+    <nd ref="298" />
+    <nd ref="299" />
+    <nd ref="300" />
+    <nd ref="301" />
+    <nd ref="302" />
+    <nd ref="303" />
+    <nd ref="304" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0410121933088" id="305" lat="20.953798" lon="105.9760505" version="1" />
+  <node deviation="0.0395979797464" id="306" lat="20.9537982" lon="105.9760503" version="1" />
+  <node deviation="0.0452548339959" id="307" lat="20.9537953" lon="105.9760466" version="1" />
+  <node deviation="0.0438406204336" id="308" lat="20.9537872" lon="105.9760283" version="1" />
+  <node deviation="0.0438406204336" id="309" lat="20.953778" lon="105.9760053" version="1" />
+  <node deviation="0.0593969696197" id="310" lat="20.9537687" lon="105.9759829" version="1" />
+  <node deviation="0.0678822509939" id="311" lat="20.9537593" lon="105.9759604" version="1" />
+  <node deviation="0.0636396103068" id="312" lat="20.9537494" lon="105.975938" version="1" />
+  <node deviation="0.0735391052434" id="313" lat="20.9537396" lon="105.9759167" version="1" />
+  <node deviation="0.0749533188058" id="314" lat="20.9537305" lon="105.9758942" version="1" />
+  <node deviation="0.0692964645563" id="315" lat="20.9537215" lon="105.9758724" version="1" />
+  <node deviation="0.0509116882454" id="316" lat="20.9537132" lon="105.9758506" version="1" />
+  <node deviation="0.0480832611207" id="317" lat="20.9537045" lon="105.9758292" version="1" />
+  <node deviation="0.0480832611207" id="318" lat="20.9536941" lon="105.9758092" version="1" />
+  <node deviation="0.0636396103068" id="319" lat="20.9536843" lon="105.9757893" version="1" />
+  <node deviation="0.0565685424949" id="320" lat="20.9536761" lon="105.9757684" version="1" />
+  <node deviation="0.0636396103068" id="321" lat="20.9536676" lon="105.9757467" version="1" />
+  <node deviation="0.0636396103068" id="322" lat="20.9536594" lon="105.9757252" version="1" />
+  <node deviation="0.0678822509939" id="323" lat="20.9536507" lon="105.9757028" version="1" />
+  <node deviation="0.0650538238692" id="324" lat="20.9536422" lon="105.9756829" version="1" />
+  <node deviation="0.0735391052434" id="325" lat="20.9536343" lon="105.9756612" version="1" />
+  <node deviation="0.0494974746831" id="326" lat="20.9536297" lon="105.9756453" version="1" />
+  <node deviation="0.0438406204336" id="327" lat="20.9536287" lon="105.9756449" version="1" />
+  <way id="7" version="1" visible="true">
+    <nd ref="305" />
+    <nd ref="306" />
+    <nd ref="307" />
+    <nd ref="308" />
+    <nd ref="309" />
+    <nd ref="310" />
+    <nd ref="311" />
+    <nd ref="312" />
+    <nd ref="313" />
+    <nd ref="314" />
+    <nd ref="315" />
+    <nd ref="316" />
+    <nd ref="317" />
+    <nd ref="318" />
+    <nd ref="319" />
+    <nd ref="320" />
+    <nd ref="321" />
+    <nd ref="322" />
+    <nd ref="323" />
+    <nd ref="324" />
+    <nd ref="325" />
+    <nd ref="326" />
+    <nd ref="327" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0424264068712" id="328" lat="20.9537446" lon="105.9755838" version="1" />
+  <node deviation="0.0424264068712" id="329" lat="20.9537446" lon="105.9755839" version="1" />
+  <node deviation="0.0593969696197" id="330" lat="20.9537484" lon="105.9755932" version="1" />
+  <node deviation="0.094752308679" id="331" lat="20.9537564" lon="105.9756146" version="1" />
+  <node deviation="0.120208152802" id="332" lat="20.9537668" lon="105.9756366" version="1" />
+  <node deviation="0.0876812408671" id="333" lat="20.9537765" lon="105.9756599" version="1" />
+  <node deviation="0.0820243866176" id="334" lat="20.9537852" lon="105.9756817" version="1" />
+  <node deviation="0.0905096679919" id="335" lat="20.9537936" lon="105.9757032" version="1" />
+  <node deviation="0.0749533188058" id="336" lat="20.9538028" lon="105.9757259" version="1" />
+  <node deviation="0.0636396103068" id="337" lat="20.9538128" lon="105.9757477" version="1" />
+  <node deviation="0.0622253967444" id="338" lat="20.9538225" lon="105.97577" version="1" />
+  <node deviation="0.0551543289326" id="339" lat="20.9538319" lon="105.9757907" version="1" />
+  <node deviation="0.0537401153702" id="340" lat="20.953841" lon="105.9758121" version="1" />
+  <node deviation="0.0537401153702" id="341" lat="20.9538497" lon="105.9758343" version="1" />
+  <node deviation="0.0707106781187" id="342" lat="20.9538578" lon="105.9758556" version="1" />
+  <node deviation="0.0806101730553" id="343" lat="20.9538663" lon="105.9758772" version="1" />
+  <node deviation="0.0848528137424" id="344" lat="20.9538753" lon="105.9758973" version="1" />
+  <node deviation="0.0820243866176" id="345" lat="20.9538848" lon="105.9759167" version="1" />
+  <node deviation="0.0622253967444" id="346" lat="20.9538931" lon="105.9759366" version="1" />
+  <node deviation="0.0509116882454" id="347" lat="20.9539013" lon="105.9759589" version="1" />
+  <node deviation="0.0480832611207" id="348" lat="20.9539099" lon="105.9759791" version="1" />
+  <node deviation="0.0424264068712" id="349" lat="20.9539143" lon="105.9759891" version="1" />
+  <node deviation="0.0410121933088" id="350" lat="20.9539149" lon="105.9759902" version="1" />
+  <node deviation="0.0424264068712" id="351" lat="20.9539152" lon="105.9759901" version="1" />
+  <way id="8" version="1" visible="true">
+    <nd ref="328" />
+    <nd ref="329" />
+    <nd ref="330" />
+    <nd ref="331" />
+    <nd ref="332" />
+    <nd ref="333" />
+    <nd ref="334" />
+    <nd ref="335" />
+    <nd ref="336" />
+    <nd ref="337" />
+    <nd ref="338" />
+    <nd ref="339" />
+    <nd ref="340" />
+    <nd ref="341" />
+    <nd ref="342" />
+    <nd ref="343" />
+    <nd ref="344" />
+    <nd ref="345" />
+    <nd ref="346" />
+    <nd ref="347" />
+    <nd ref="348" />
+    <nd ref="349" />
+    <nd ref="350" />
+    <nd ref="351" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0424264068712" id="352" lat="20.9537066" lon="105.9760863" version="1" />
+  <node deviation="0.0424264068712" id="353" lat="20.9537067" lon="105.9760864" version="1" />
+  <node deviation="0.0438406204336" id="354" lat="20.9537073" lon="105.9760889" version="1" />
+  <node deviation="0.0452548339959" id="355" lat="20.9537124" lon="105.9761061" version="1" />
+  <node deviation="0.0452548339959" id="356" lat="20.9537197" lon="105.9761266" version="1" />
+  <node deviation="0.0438406204336" id="357" lat="20.9537289" lon="105.9761578" version="1" />
+  <node deviation="0.0438406204336" id="358" lat="20.9537338" lon="105.9761781" version="1" />
+  <node deviation="0.0424264068712" id="359" lat="20.9537404" lon="105.9761991" version="1" />
+  <node deviation="0.0452548339959" id="360" lat="20.9537473" lon="105.9762194" version="1" />
+  <node deviation="0.0452548339959" id="361" lat="20.9537532" lon="105.9762408" version="1" />
+  <node deviation="0.0452548339959" id="362" lat="20.953759" lon="105.9762619" version="1" />
+  <node deviation="0.0466690475583" id="363" lat="20.953765" lon="105.9762833" version="1" />
+  <node deviation="0.022627416998" id="364" lat="20.9537789" lon="105.9763027" version="1" />
+  <node deviation="0.022627416998" id="365" lat="20.9537852" lon="105.976324" version="1" />
+  <node deviation="0.0240416305603" id="366" lat="20.953791" lon="105.9763455" version="1" />
+  <node deviation="0.0240416305603" id="367" lat="20.9537964" lon="105.976367" version="1" />
+  <node deviation="0.022627416998" id="368" lat="20.9538022" lon="105.9763878" version="1" />
+  <node deviation="0.0240416305603" id="369" lat="20.9538087" lon="105.9764088" version="1" />
+  <node deviation="0.0240416305603" id="370" lat="20.9538154" lon="105.9764301" version="1" />
+  <node deviation="0.0268700576851" id="371" lat="20.9538209" lon="105.9764517" version="1" />
+  <node deviation="0.0268700576851" id="372" lat="20.9538275" lon="105.9764745" version="1" />
+  <node deviation="0.0240416305603" id="373" lat="20.9538339" lon="105.9764957" version="1" />
+  <node deviation="0.0268700576851" id="374" lat="20.9538407" lon="105.9765171" version="1" />
+  <node deviation="0.0268700576851" id="375" lat="20.953847" lon="105.9765388" version="1" />
+  <node deviation="0.0268700576851" id="376" lat="20.9538528" lon="105.9765604" version="1" />
+  <node deviation="0.0268700576851" id="377" lat="20.953859" lon="105.9765818" version="1" />
+  <node deviation="0.0268700576851" id="378" lat="20.953866" lon="105.9766028" version="1" />
+  <node deviation="0.0268700576851" id="379" lat="20.9538723" lon="105.9766246" version="1" />
+  <node deviation="0.0268700576851" id="380" lat="20.9538777" lon="105.9766455" version="1" />
+  <node deviation="0.0254558441227" id="381" lat="20.9538838" lon="105.9766668" version="1" />
+  <node deviation="0.0268700576851" id="382" lat="20.9538909" lon="105.9766881" version="1" />
+  <node deviation="0.0254558441227" id="383" lat="20.9538974" lon="105.9767097" version="1" />
+  <node deviation="0.0268700576851" id="384" lat="20.9539035" lon="105.9767318" version="1" />
+  <node deviation="0.0254558441227" id="385" lat="20.9539097" lon="105.9767541" version="1" />
+  <node deviation="0.0254558441227" id="386" lat="20.9539168" lon="105.9767767" version="1" />
+  <node deviation="0.022627416998" id="387" lat="20.953924" lon="105.9767997" version="1" />
+  <node deviation="0.022627416998" id="388" lat="20.953931" lon="105.9768228" version="1" />
+  <node deviation="0.022627416998" id="389" lat="20.9539376" lon="105.976846" version="1" />
+  <node deviation="0.022627416998" id="390" lat="20.9539438" lon="105.9768692" version="1" />
+  <node deviation="0.0240416305603" id="391" lat="20.9539503" lon="105.9768928" version="1" />
+  <node deviation="0.022627416998" id="392" lat="20.953957" lon="105.9769159" version="1" />
+  <node deviation="0.0240416305603" id="393" lat="20.9539646" lon="105.9769387" version="1" />
+  <node deviation="0.0254558441227" id="394" lat="20.9539718" lon="105.9769626" version="1" />
+  <node deviation="0.0240416305603" id="395" lat="20.953978" lon="105.9769852" version="1" />
+  <node deviation="0.0254558441227" id="396" lat="20.9539845" lon="105.9770088" version="1" />
+  <node deviation="0.022627416998" id="397" lat="20.9539915" lon="105.9770324" version="1" />
+  <node deviation="0.0240416305603" id="398" lat="20.9539988" lon="105.9770561" version="1" />
+  <node deviation="0.0240416305603" id="399" lat="20.954006" lon="105.9770794" version="1" />
+  <node deviation="0.0240416305603" id="400" lat="20.9540131" lon="105.9771028" version="1" />
+  <node deviation="0.0240416305603" id="401" lat="20.9540206" lon="105.9771262" version="1" />
+  <node deviation="0.0254558441227" id="402" lat="20.9540263" lon="105.9771493" version="1" />
+  <node deviation="0.0254558441227" id="403" lat="20.9540331" lon="105.9771724" version="1" />
+  <node deviation="0.022627416998" id="404" lat="20.9540402" lon="105.9771959" version="1" />
+  <node deviation="0.0240416305603" id="405" lat="20.9540471" lon="105.9772191" version="1" />
+  <node deviation="0.0311126983722" id="406" lat="20.9540545" lon="105.977242" version="1" />
+  <node deviation="0.0254558441227" id="407" lat="20.9540616" lon="105.9772659" version="1" />
+  <node deviation="0.0254558441227" id="408" lat="20.9540681" lon="105.9772897" version="1" />
+  <node deviation="0.0240416305603" id="409" lat="20.9540742" lon="105.9773128" version="1" />
+  <node deviation="0.0254558441227" id="410" lat="20.9540814" lon="105.9773359" version="1" />
+  <node deviation="0.0268700576851" id="411" lat="20.9540884" lon="105.977359" version="1" />
+  <node deviation="0.0254558441227" id="412" lat="20.9540957" lon="105.977382" version="1" />
+  <node deviation="0.0254558441227" id="413" lat="20.954103" lon="105.9774049" version="1" />
+  <node deviation="0.0240416305603" id="414" lat="20.9541097" lon="105.9774282" version="1" />
+  <node deviation="0.0325269119346" id="415" lat="20.9541152" lon="105.9774512" version="1" />
+  <node deviation="0.0254558441227" id="416" lat="20.9541223" lon="105.9774749" version="1" />
+  <node deviation="0.0311126983722" id="417" lat="20.9541293" lon="105.9774984" version="1" />
+  <node deviation="0.0296984848098" id="418" lat="20.9541368" lon="105.9775207" version="1" />
+  <node deviation="0.0240416305603" id="419" lat="20.9541438" lon="105.9775434" version="1" />
+  <node deviation="0.0254558441227" id="420" lat="20.9541486" lon="105.9775608" version="1" />
+  <node deviation="0.0254558441227" id="421" lat="20.954149" lon="105.9775615" version="1" />
+  <way id="9" version="1" visible="true">
+    <nd ref="352" />
+    <nd ref="353" />
+    <nd ref="354" />
+    <nd ref="355" />
+    <nd ref="356" />
+    <nd ref="357" />
+    <nd ref="358" />
+    <nd ref="359" />
+    <nd ref="360" />
+    <nd ref="361" />
+    <nd ref="362" />
+    <nd ref="363" />
+    <nd ref="364" />
+    <nd ref="365" />
+    <nd ref="366" />
+    <nd ref="367" />
+    <nd ref="368" />
+    <nd ref="369" />
+    <nd ref="370" />
+    <nd ref="371" />
+    <nd ref="372" />
+    <nd ref="373" />
+    <nd ref="374" />
+    <nd ref="375" />
+    <nd ref="376" />
+    <nd ref="377" />
+    <nd ref="378" />
+    <nd ref="379" />
+    <nd ref="380" />
+    <nd ref="381" />
+    <nd ref="382" />
+    <nd ref="383" />
+    <nd ref="384" />
+    <nd ref="385" />
+    <nd ref="386" />
+    <nd ref="387" />
+    <nd ref="388" />
+    <nd ref="389" />
+    <nd ref="390" />
+    <nd ref="391" />
+    <nd ref="392" />
+    <nd ref="393" />
+    <nd ref="394" />
+    <nd ref="395" />
+    <nd ref="396" />
+    <nd ref="397" />
+    <nd ref="398" />
+    <nd ref="399" />
+    <nd ref="400" />
+    <nd ref="401" />
+    <nd ref="402" />
+    <nd ref="403" />
+    <nd ref="404" />
+    <nd ref="405" />
+    <nd ref="406" />
+    <nd ref="407" />
+    <nd ref="408" />
+    <nd ref="409" />
+    <nd ref="410" />
+    <nd ref="411" />
+    <nd ref="412" />
+    <nd ref="413" />
+    <nd ref="414" />
+    <nd ref="415" />
+    <nd ref="416" />
+    <nd ref="417" />
+    <nd ref="418" />
+    <nd ref="419" />
+    <nd ref="420" />
+    <nd ref="421" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0254558441227" id="422" lat="20.9541957" lon="105.9775472" version="1" />
+  <node deviation="0.0254558441227" id="423" lat="20.9541956" lon="105.9775471" version="1" />
+  <node deviation="0.0254558441227" id="424" lat="20.9541957" lon="105.9775471" version="1" />
+  <node deviation="0.0268700576851" id="425" lat="20.9541877" lon="105.9775502" version="1" />
+  <node deviation="0.0240416305603" id="426" lat="20.9541687" lon="105.9775577" version="1" />
+  <node deviation="0.0268700576851" id="427" lat="20.954148" lon="105.9775657" version="1" />
+  <node deviation="0.0282842712475" id="428" lat="20.9541279" lon="105.9775721" version="1" />
+  <node deviation="0.0254558441227" id="429" lat="20.954108" lon="105.9775793" version="1" />
+  <node deviation="0.0268700576851" id="430" lat="20.9540879" lon="105.9775871" version="1" />
+  <node deviation="0.0268700576851" id="431" lat="20.9540682" lon="105.9775945" version="1" />
+  <node deviation="0.0240416305603" id="432" lat="20.9540477" lon="105.9776015" version="1" />
+  <node deviation="0.022627416998" id="433" lat="20.9540267" lon="105.977609" version="1" />
+  <node deviation="0.0240416305603" id="434" lat="20.9540049" lon="105.9776167" version="1" />
+  <node deviation="0.0254558441227" id="435" lat="20.9539844" lon="105.9776245" version="1" />
+  <node deviation="0.0282842712475" id="436" lat="20.9539642" lon="105.9776328" version="1" />
+  <node deviation="0.0367695526217" id="437" lat="20.9539434" lon="105.9776399" version="1" />
+  <node deviation="0.0311126983722" id="438" lat="20.9539224" lon="105.9776469" version="1" />
+  <node deviation="0.0268700576851" id="439" lat="20.9539014" lon="105.9776549" version="1" />
+  <node deviation="0.0268700576851" id="440" lat="20.9538815" lon="105.9776628" version="1" />
+  <node deviation="0.0296984848098" id="441" lat="20.9538614" lon="105.9776698" version="1" />
+  <node deviation="0.0254558441227" id="442" lat="20.9538485" lon="105.9776736" version="1" />
+  <node deviation="0.0212132034356" id="443" lat="20.9538481" lon="105.9776745" version="1" />
+  <way id="10" version="1" visible="true">
+    <nd ref="422" />
+    <nd ref="423" />
+    <nd ref="424" />
+    <nd ref="425" />
+    <nd ref="426" />
+    <nd ref="427" />
+    <nd ref="428" />
+    <nd ref="429" />
+    <nd ref="430" />
+    <nd ref="431" />
+    <nd ref="432" />
+    <nd ref="433" />
+    <nd ref="434" />
+    <nd ref="435" />
+    <nd ref="436" />
+    <nd ref="437" />
+    <nd ref="438" />
+    <nd ref="439" />
+    <nd ref="440" />
+    <nd ref="441" />
+    <nd ref="442" />
+    <nd ref="443" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0212132034356" id="444" lat="20.9537673" lon="105.9774313" version="1" />
+  <node deviation="0.022627416998" id="445" lat="20.9537677" lon="105.9774312" version="1" />
+  <node deviation="0.0212132034356" id="446" lat="20.9537696" lon="105.9774354" version="1" />
+  <node deviation="0.022627416998" id="447" lat="20.9537747" lon="105.977454" version="1" />
+  <node deviation="0.0254558441227" id="448" lat="20.9537813" lon="105.9774754" version="1" />
+  <node deviation="0.0240416305603" id="449" lat="20.9537884" lon="105.9774981" version="1" />
+  <node deviation="0.022627416998" id="450" lat="20.9537965" lon="105.9775206" version="1" />
+  <node deviation="0.022627416998" id="451" lat="20.9538042" lon="105.9775448" version="1" />
+  <node deviation="0.0240416305603" id="452" lat="20.9538114" lon="105.9775682" version="1" />
+  <node deviation="0.022627416998" id="453" lat="20.9538187" lon="105.9775918" version="1" />
+  <node deviation="0.022627416998" id="454" lat="20.9538263" lon="105.977616" version="1" />
+  <node deviation="0.0240416305603" id="455" lat="20.9538341" lon="105.9776409" version="1" />
+  <node deviation="0.022627416998" id="456" lat="20.9538421" lon="105.9776644" version="1" />
+  <node deviation="0.0240416305603" id="457" lat="20.9538503" lon="105.9776879" version="1" />
+  <node deviation="0.022627416998" id="458" lat="20.9538579" lon="105.9777114" version="1" />
+  <node deviation="0.0240416305603" id="459" lat="20.9538654" lon="105.9777347" version="1" />
+  <node deviation="0.0367695526217" id="460" lat="20.9538723" lon="105.9777581" version="1" />
+  <node deviation="0.0325269119346" id="461" lat="20.9538794" lon="105.977781" version="1" />
+  <node deviation="0.0311126983722" id="462" lat="20.9538865" lon="105.9778034" version="1" />
+  <node deviation="0.0325269119346" id="463" lat="20.9538945" lon="105.9778261" version="1" />
+  <node deviation="0.0240416305603" id="464" lat="20.9539016" lon="105.9778491" version="1" />
+  <node deviation="0.0240416305603" id="465" lat="20.9539078" lon="105.9778723" version="1" />
+  <node deviation="0.0268700576851" id="466" lat="20.9539149" lon="105.977895" version="1" />
+  <node deviation="0.0268700576851" id="467" lat="20.9539227" lon="105.977918" version="1" />
+  <node deviation="0.0240416305603" id="468" lat="20.9539302" lon="105.9779411" version="1" />
+  <node deviation="0.022627416998" id="469" lat="20.9539382" lon="105.9779648" version="1" />
+  <node deviation="0.0212132034356" id="470" lat="20.9539455" lon="105.9779884" version="1" />
+  <node deviation="0.022627416998" id="471" lat="20.9539522" lon="105.9780098" version="1" />
+  <node deviation="0.0212132034356" id="472" lat="20.9539548" lon="105.9780199" version="1" />
+  <node deviation="0.0212132034356" id="473" lat="20.9539546" lon="105.9780198" version="1" />
+  <way id="11" version="1" visible="true">
+    <nd ref="444" />
+    <nd ref="445" />
+    <nd ref="446" />
+    <nd ref="447" />
+    <nd ref="448" />
+    <nd ref="449" />
+    <nd ref="450" />
+    <nd ref="451" />
+    <nd ref="452" />
+    <nd ref="453" />
+    <nd ref="454" />
+    <nd ref="455" />
+    <nd ref="456" />
+    <nd ref="457" />
+    <nd ref="458" />
+    <nd ref="459" />
+    <nd ref="460" />
+    <nd ref="461" />
+    <nd ref="462" />
+    <nd ref="463" />
+    <nd ref="464" />
+    <nd ref="465" />
+    <nd ref="466" />
+    <nd ref="467" />
+    <nd ref="468" />
+    <nd ref="469" />
+    <nd ref="470" />
+    <nd ref="471" />
+    <nd ref="472" />
+    <nd ref="473" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0254558441227" id="474" lat="20.9538778" lon="105.9777925" version="1" />
+  <node deviation="0.022627416998" id="475" lat="20.9538779" lon="105.9777925" version="1" />
+  <node deviation="0.022627416998" id="476" lat="20.9538788" lon="105.9777928" version="1" />
+  <node deviation="0.0438406204336" id="477" lat="20.953893" lon="105.977786" version="1" />
+  <node deviation="0.0537401153702" id="478" lat="20.9539136" lon="105.9777774" version="1" />
+  <node deviation="0.0424264068712" id="479" lat="20.9539371" lon="105.9777698" version="1" />
+  <node deviation="0.0381837661841" id="480" lat="20.9539597" lon="105.9777616" version="1" />
+  <node deviation="0.0311126983722" id="481" lat="20.9539919" lon="105.9777503" version="1" />
+  <node deviation="0.0325269119346" id="482" lat="20.9540142" lon="105.9777429" version="1" />
+  <node deviation="0.0311126983722" id="483" lat="20.954036" lon="105.9777349" version="1" />
+  <node deviation="0.0254558441227" id="484" lat="20.9540573" lon="105.9777267" version="1" />
+  <node deviation="0.0254558441227" id="485" lat="20.9540791" lon="105.9777183" version="1" />
+  <node deviation="0.022627416998" id="486" lat="20.9541013" lon="105.97771" version="1" />
+  <node deviation="0.0212132034356" id="487" lat="20.9541241" lon="105.9777026" version="1" />
+  <node deviation="0.0212132034356" id="488" lat="20.9541455" lon="105.9776944" version="1" />
+  <node deviation="0.0212132034356" id="489" lat="20.9541661" lon="105.9776866" version="1" />
+  <node deviation="0.022627416998" id="490" lat="20.954187" lon="105.9776804" version="1" />
+  <node deviation="0.022627416998" id="491" lat="20.9542037" lon="105.9776733" version="1" />
+  <node deviation="0.0212132034356" id="492" lat="20.9542217" lon="105.9776669" version="1" />
+  <node deviation="0.0212132034356" id="493" lat="20.9542252" lon="105.977666" version="1" />
+  <node deviation="0.0197989898732" id="494" lat="20.9542252" lon="105.977666" version="1" />
+  <way id="12" version="1" visible="true">
+    <nd ref="474" />
+    <nd ref="475" />
+    <nd ref="476" />
+    <nd ref="477" />
+    <nd ref="478" />
+    <nd ref="479" />
+    <nd ref="480" />
+    <nd ref="481" />
+    <nd ref="482" />
+    <nd ref="483" />
+    <nd ref="484" />
+    <nd ref="485" />
+    <nd ref="486" />
+    <nd ref="487" />
+    <nd ref="488" />
+    <nd ref="489" />
+    <nd ref="490" />
+    <nd ref="491" />
+    <nd ref="492" />
+    <nd ref="493" />
+    <nd ref="494" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0212132034356" id="495" lat="20.9541377" lon="105.9775222" version="1" />
+  <node deviation="0.0212132034356" id="496" lat="20.9541377" lon="105.9775222" version="1" />
+  <node deviation="0.0212132034356" id="497" lat="20.9541377" lon="105.9775243" version="1" />
+  <node deviation="0.0296984848098" id="498" lat="20.9541448" lon="105.9775442" version="1" />
+  <node deviation="0.0311126983722" id="499" lat="20.9541528" lon="105.9775696" version="1" />
+  <node deviation="0.0296984848098" id="500" lat="20.9541612" lon="105.9775945" version="1" />
+  <node deviation="0.0282842712475" id="501" lat="20.9541689" lon="105.9776182" version="1" />
+  <node deviation="0.0268700576851" id="502" lat="20.9541768" lon="105.9776429" version="1" />
+  <node deviation="0.0268700576851" id="503" lat="20.9541853" lon="105.9776679" version="1" />
+  <node deviation="0.0268700576851" id="504" lat="20.9541926" lon="105.9776921" version="1" />
+  <node deviation="0.0282842712475" id="505" lat="20.9541994" lon="105.9777142" version="1" />
+  <node deviation="0.0268700576851" id="506" lat="20.9542054" lon="105.9777363" version="1" />
+  <node deviation="0.0268700576851" id="507" lat="20.9542158" lon="105.9777712" version="1" />
+  <node deviation="0.022627416998" id="508" lat="20.9542239" lon="105.977794" version="1" />
+  <node deviation="0.022627416998" id="509" lat="20.9542319" lon="105.977817" version="1" />
+  <node deviation="0.022627416998" id="510" lat="20.9542396" lon="105.97784" version="1" />
+  <node deviation="0.022627416998" id="511" lat="20.9542463" lon="105.9778632" version="1" />
+  <node deviation="0.022627416998" id="512" lat="20.9542533" lon="105.9778855" version="1" />
+  <node deviation="0.0240416305603" id="513" lat="20.954261" lon="105.9779083" version="1" />
+  <node deviation="0.0254558441227" id="514" lat="20.9542679" lon="105.9779313" version="1" />
+  <node deviation="0.022627416998" id="515" lat="20.9542758" lon="105.9779541" version="1" />
+  <node deviation="0.0268700576851" id="516" lat="20.954284" lon="105.9779761" version="1" />
+  <node deviation="0.0240416305603" id="517" lat="20.954292" lon="105.9779994" version="1" />
+  <node deviation="0.033941125497" id="518" lat="20.9542996" lon="105.9780223" version="1" />
+  <node deviation="0.033941125497" id="519" lat="20.954307" lon="105.9780447" version="1" />
+  <node deviation="0.0296984848098" id="520" lat="20.9543152" lon="105.9780676" version="1" />
+  <node deviation="0.0311126983722" id="521" lat="20.9543227" lon="105.9780899" version="1" />
+  <node deviation="0.0268700576851" id="522" lat="20.9543309" lon="105.9781122" version="1" />
+  <node deviation="0.0254558441227" id="523" lat="20.9543387" lon="105.9781344" version="1" />
+  <node deviation="0.0311126983722" id="524" lat="20.9543464" lon="105.9781564" version="1" />
+  <node deviation="0.0367695526217" id="525" lat="20.9543532" lon="105.9781786" version="1" />
+  <node deviation="0.0325269119346" id="526" lat="20.9543607" lon="105.9782009" version="1" />
+  <node deviation="0.0311126983722" id="527" lat="20.9543688" lon="105.9782235" version="1" />
+  <node deviation="0.0311126983722" id="528" lat="20.9543774" lon="105.9782456" version="1" />
+  <node deviation="0.0268700576851" id="529" lat="20.954385" lon="105.9782674" version="1" />
+  <node deviation="0.0296984848098" id="530" lat="20.9543928" lon="105.9782897" version="1" />
+  <node deviation="0.0353553390593" id="531" lat="20.9543998" lon="105.9783125" version="1" />
+  <node deviation="0.033941125497" id="532" lat="20.9544074" lon="105.9783348" version="1" />
+  <node deviation="0.0296984848098" id="533" lat="20.954415" lon="105.9783576" version="1" />
+  <node deviation="0.0282842712475" id="534" lat="20.9544235" lon="105.9783792" version="1" />
+  <node deviation="0.0325269119346" id="535" lat="20.9544314" lon="105.9784006" version="1" />
+  <node deviation="0.0296984848098" id="536" lat="20.9544387" lon="105.9784234" version="1" />
+  <node deviation="0.0311126983722" id="537" lat="20.9544462" lon="105.9784461" version="1" />
+  <node deviation="0.0268700576851" id="538" lat="20.954454" lon="105.9784686" version="1" />
+  <node deviation="0.033941125497" id="539" lat="20.9544619" lon="105.9784913" version="1" />
+  <node deviation="0.0353553390593" id="540" lat="20.9544698" lon="105.9785143" version="1" />
+  <node deviation="0.0296984848098" id="541" lat="20.9544784" lon="105.9785363" version="1" />
+  <node deviation="0.0268700576851" id="542" lat="20.9544861" lon="105.9785588" version="1" />
+  <node deviation="0.0282842712475" id="543" lat="20.9544942" lon="105.9785817" version="1" />
+  <node deviation="0.0282842712475" id="544" lat="20.9545018" lon="105.978605" version="1" />
+  <node deviation="0.0311126983722" id="545" lat="20.9545094" lon="105.9786286" version="1" />
+  <node deviation="0.0353553390593" id="546" lat="20.9545175" lon="105.9786517" version="1" />
+  <node deviation="0.0353553390593" id="547" lat="20.9545256" lon="105.9786748" version="1" />
+  <node deviation="0.0311126983722" id="548" lat="20.9545343" lon="105.9786975" version="1" />
+  <node deviation="0.033941125497" id="549" lat="20.9545425" lon="105.9787212" version="1" />
+  <node deviation="0.0311126983722" id="550" lat="20.9545506" lon="105.9787442" version="1" />
+  <node deviation="0.0311126983722" id="551" lat="20.9545584" lon="105.9787677" version="1" />
+  <node deviation="0.033941125497" id="552" lat="20.9545661" lon="105.9787906" version="1" />
+  <node deviation="0.0353553390593" id="553" lat="20.9545739" lon="105.9788135" version="1" />
+  <node deviation="0.0367695526217" id="554" lat="20.9545819" lon="105.978837" version="1" />
+  <node deviation="0.0296984848098" id="555" lat="20.9545914" lon="105.9788594" version="1" />
+  <node deviation="0.033941125497" id="556" lat="20.9546001" lon="105.9788822" version="1" />
+  <node deviation="0.0381837661841" id="557" lat="20.9546083" lon="105.978906" version="1" />
+  <node deviation="0.0311126983722" id="558" lat="20.9546163" lon="105.9789292" version="1" />
+  <node deviation="0.0325269119346" id="559" lat="20.9546241" lon="105.9789519" version="1" />
+  <node deviation="0.033941125497" id="560" lat="20.9546333" lon="105.9789715" version="1" />
+  <node deviation="0.0311126983722" id="561" lat="20.9546429" lon="105.9789905" version="1" />
+  <node deviation="0.0311126983722" id="562" lat="20.9546523" lon="105.9790133" version="1" />
+  <node deviation="0.033941125497" id="563" lat="20.9546619" lon="105.9790354" version="1" />
+  <node deviation="0.0268700576851" id="564" lat="20.9546708" lon="105.9790569" version="1" />
+  <node deviation="0.0254558441227" id="565" lat="20.9546801" lon="105.9790782" version="1" />
+  <node deviation="0.0268700576851" id="566" lat="20.9546898" lon="105.9791" version="1" />
+  <node deviation="0.0240416305603" id="567" lat="20.9546995" lon="105.9791215" version="1" />
+  <node deviation="0.022627416998" id="568" lat="20.9547135" lon="105.9791507" version="1" />
+  <node deviation="0.0268700576851" id="569" lat="20.9547175" lon="105.9791578" version="1" />
+  <node deviation="0.0240416305603" id="570" lat="20.9547175" lon="105.9791578" version="1" />
+  <node deviation="0.022627416998" id="571" lat="20.9547173" lon="105.9791577" version="1" />
+  <way id="13" version="1" visible="true">
+    <nd ref="495" />
+    <nd ref="496" />
+    <nd ref="497" />
+    <nd ref="498" />
+    <nd ref="499" />
+    <nd ref="500" />
+    <nd ref="501" />
+    <nd ref="502" />
+    <nd ref="503" />
+    <nd ref="504" />
+    <nd ref="505" />
+    <nd ref="506" />
+    <nd ref="507" />
+    <nd ref="508" />
+    <nd ref="509" />
+    <nd ref="510" />
+    <nd ref="511" />
+    <nd ref="512" />
+    <nd ref="513" />
+    <nd ref="514" />
+    <nd ref="515" />
+    <nd ref="516" />
+    <nd ref="517" />
+    <nd ref="518" />
+    <nd ref="519" />
+    <nd ref="520" />
+    <nd ref="521" />
+    <nd ref="522" />
+    <nd ref="523" />
+    <nd ref="524" />
+    <nd ref="525" />
+    <nd ref="526" />
+    <nd ref="527" />
+    <nd ref="528" />
+    <nd ref="529" />
+    <nd ref="530" />
+    <nd ref="531" />
+    <nd ref="532" />
+    <nd ref="533" />
+    <nd ref="534" />
+    <nd ref="535" />
+    <nd ref="536" />
+    <nd ref="537" />
+    <nd ref="538" />
+    <nd ref="539" />
+    <nd ref="540" />
+    <nd ref="541" />
+    <nd ref="542" />
+    <nd ref="543" />
+    <nd ref="544" />
+    <nd ref="545" />
+    <nd ref="546" />
+    <nd ref="547" />
+    <nd ref="548" />
+    <nd ref="549" />
+    <nd ref="550" />
+    <nd ref="551" />
+    <nd ref="552" />
+    <nd ref="553" />
+    <nd ref="554" />
+    <nd ref="555" />
+    <nd ref="556" />
+    <nd ref="557" />
+    <nd ref="558" />
+    <nd ref="559" />
+    <nd ref="560" />
+    <nd ref="561" />
+    <nd ref="562" />
+    <nd ref="563" />
+    <nd ref="564" />
+    <nd ref="565" />
+    <nd ref="566" />
+    <nd ref="567" />
+    <nd ref="568" />
+    <nd ref="569" />
+    <nd ref="570" />
+    <nd ref="571" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.022627416998" id="572" lat="20.9547486" lon="105.9791322" version="1" />
+  <node deviation="0.0240416305603" id="573" lat="20.9547486" lon="105.9791322" version="1" />
+  <node deviation="0.0282842712475" id="574" lat="20.9547444" lon="105.9791351" version="1" />
+  <node deviation="0.0296984848098" id="575" lat="20.9547289" lon="105.9791424" version="1" />
+  <node deviation="0.0268700576851" id="576" lat="20.9547089" lon="105.9791514" version="1" />
+  <node deviation="0.0254558441227" id="577" lat="20.9546885" lon="105.9791612" version="1" />
+  <node deviation="0.0282842712475" id="578" lat="20.9546682" lon="105.9791712" version="1" />
+  <node deviation="0.0268700576851" id="579" lat="20.954648" lon="105.9791819" version="1" />
+  <node deviation="0.0240416305603" id="580" lat="20.9546274" lon="105.9791919" version="1" />
+  <node deviation="0.0254558441227" id="581" lat="20.9546066" lon="105.9792016" version="1" />
+  <node deviation="0.0254558441227" id="582" lat="20.9545858" lon="105.9792112" version="1" />
+  <node deviation="0.0268700576851" id="583" lat="20.9545646" lon="105.9792213" version="1" />
+  <node deviation="0.0325269119346" id="584" lat="20.9545438" lon="105.9792313" version="1" />
+  <node deviation="0.033941125497" id="585" lat="20.9545227" lon="105.9792413" version="1" />
+  <node deviation="0.0353553390593" id="586" lat="20.9545025" lon="105.9792515" version="1" />
+  <node deviation="0.0452548339959" id="587" lat="20.9544821" lon="105.9792622" version="1" />
+  <node deviation="0.0452548339959" id="588" lat="20.9544617" lon="105.9792724" version="1" />
+  <node deviation="0.0395979797464" id="589" lat="20.9544407" lon="105.9792802" version="1" />
+  <node deviation="0.0282842712475" id="590" lat="20.9544196" lon="105.9792904" version="1" />
+  <node deviation="0.0282842712475" id="591" lat="20.9543894" lon="105.9793047" version="1" />
+  <node deviation="0.0282842712475" id="592" lat="20.9543807" lon="105.9793089" version="1" />
+  <node deviation="0.022627416998" id="593" lat="20.9543806" lon="105.979309" version="1" />
+  <node deviation="0.022627416998" id="594" lat="20.9543807" lon="105.979309" version="1" />
+  <way id="14" version="1" visible="true">
+    <nd ref="572" />
+    <nd ref="573" />
+    <nd ref="574" />
+    <nd ref="575" />
+    <nd ref="576" />
+    <nd ref="577" />
+    <nd ref="578" />
+    <nd ref="579" />
+    <nd ref="580" />
+    <nd ref="581" />
+    <nd ref="582" />
+    <nd ref="583" />
+    <nd ref="584" />
+    <nd ref="585" />
+    <nd ref="586" />
+    <nd ref="587" />
+    <nd ref="588" />
+    <nd ref="589" />
+    <nd ref="590" />
+    <nd ref="591" />
+    <nd ref="592" />
+    <nd ref="593" />
+    <nd ref="594" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0197989898732" id="595" lat="20.9546653" lon="105.9791666" version="1" />
+  <node deviation="0.0212132034356" id="596" lat="20.9546654" lon="105.9791666" version="1" />
+  <node deviation="0.0197989898732" id="597" lat="20.9546666" lon="105.9791677" version="1" />
+  <node deviation="0.0197989898732" id="598" lat="20.9546739" lon="105.9791848" version="1" />
+  <node deviation="0.0212132034356" id="599" lat="20.9546834" lon="105.9792064" version="1" />
+  <node deviation="0.0197989898732" id="600" lat="20.9546932" lon="105.9792279" version="1" />
+  <node deviation="0.0212132034356" id="601" lat="20.9547031" lon="105.9792495" version="1" />
+  <node deviation="0.022627416998" id="602" lat="20.9547134" lon="105.9792716" version="1" />
+  <node deviation="0.022627416998" id="603" lat="20.9547233" lon="105.9792942" version="1" />
+  <node deviation="0.0212132034356" id="604" lat="20.954738" lon="105.9793282" version="1" />
+  <node deviation="0.022627416998" id="605" lat="20.9547464" lon="105.979352" version="1" />
+  <node deviation="0.0268700576851" id="606" lat="20.9547563" lon="105.9793751" version="1" />
+  <node deviation="0.022627416998" id="607" lat="20.9547668" lon="105.9793975" version="1" />
+  <node deviation="0.0212132034356" id="608" lat="20.954777" lon="105.9794195" version="1" />
+  <node deviation="0.0212132034356" id="609" lat="20.9547869" lon="105.9794409" version="1" />
+  <node deviation="0.0240416305603" id="610" lat="20.9547966" lon="105.9794631" version="1" />
+  <node deviation="0.0254558441227" id="611" lat="20.9548061" lon="105.9794855" version="1" />
+  <node deviation="0.0240416305603" id="612" lat="20.9548159" lon="105.9795075" version="1" />
+  <node deviation="0.022627416998" id="613" lat="20.954826" lon="105.9795291" version="1" />
+  <node deviation="0.022627416998" id="614" lat="20.9548363" lon="105.9795518" version="1" />
+  <node deviation="0.0212132034356" id="615" lat="20.9548468" lon="105.9795735" version="1" />
+  <node deviation="0.022627416998" id="616" lat="20.9548564" lon="105.9795957" version="1" />
+  <node deviation="0.0240416305603" id="617" lat="20.9548661" lon="105.9796182" version="1" />
+  <node deviation="0.0240416305603" id="618" lat="20.9548758" lon="105.9796401" version="1" />
+  <node deviation="0.022627416998" id="619" lat="20.9548853" lon="105.979662" version="1" />
+  <node deviation="0.022627416998" id="620" lat="20.9548957" lon="105.9796826" version="1" />
+  <node deviation="0.0212132034356" id="621" lat="20.954906" lon="105.9797042" version="1" />
+  <node deviation="0.0254558441227" id="622" lat="20.9549156" lon="105.9797268" version="1" />
+  <node deviation="0.0282842712475" id="623" lat="20.9549248" lon="105.9797485" version="1" />
+  <node deviation="0.0254558441227" id="624" lat="20.9549349" lon="105.9797705" version="1" />
+  <node deviation="0.0268700576851" id="625" lat="20.9549453" lon="105.9797913" version="1" />
+  <node deviation="0.0254558441227" id="626" lat="20.9549552" lon="105.9798127" version="1" />
+  <node deviation="0.0240416305603" id="627" lat="20.954965" lon="105.9798344" version="1" />
+  <node deviation="0.0254558441227" id="628" lat="20.9549743" lon="105.9798562" version="1" />
+  <node deviation="0.0240416305603" id="629" lat="20.9549841" lon="105.9798768" version="1" />
+  <node deviation="0.0254558441227" id="630" lat="20.9549946" lon="105.9798974" version="1" />
+  <node deviation="0.0240416305603" id="631" lat="20.9550047" lon="105.9799185" version="1" />
+  <node deviation="0.022627416998" id="632" lat="20.9550141" lon="105.9799403" version="1" />
+  <node deviation="0.0212132034356" id="633" lat="20.9550242" lon="105.9799624" version="1" />
+  <node deviation="0.022627416998" id="634" lat="20.9550344" lon="105.9799839" version="1" />
+  <node deviation="0.0282842712475" id="635" lat="20.9550456" lon="105.980005" version="1" />
+  <node deviation="0.0268700576851" id="636" lat="20.9550561" lon="105.9800263" version="1" />
+  <node deviation="0.0240416305603" id="637" lat="20.955067" lon="105.9800476" version="1" />
+  <node deviation="0.0212132034356" id="638" lat="20.9550776" lon="105.9800691" version="1" />
+  <node deviation="0.022627416998" id="639" lat="20.9550889" lon="105.9800902" version="1" />
+  <node deviation="0.0212132034356" id="640" lat="20.955101" lon="105.9801103" version="1" />
+  <node deviation="0.0197989898732" id="641" lat="20.9551117" lon="105.9801315" version="1" />
+  <node deviation="0.022627416998" id="642" lat="20.9551222" lon="105.9801522" version="1" />
+  <node deviation="0.022627416998" id="643" lat="20.9551337" lon="105.9801731" version="1" />
+  <node deviation="0.0197989898732" id="644" lat="20.955145" lon="105.9801935" version="1" />
+  <node deviation="0.0212132034356" id="645" lat="20.955156" lon="105.9802132" version="1" />
+  <node deviation="0.0240416305603" id="646" lat="20.9551667" lon="105.9802345" version="1" />
+  <node deviation="0.0254558441227" id="647" lat="20.9551756" lon="105.9802515" version="1" />
+  <node deviation="0.0282842712475" id="648" lat="20.9551861" lon="105.9802716" version="1" />
+  <node deviation="0.022627416998" id="649" lat="20.9551971" lon="105.9802913" version="1" />
+  <node deviation="0.022627416998" id="650" lat="20.9552096" lon="105.9803119" version="1" />
+  <node deviation="0.022627416998" id="651" lat="20.9552175" lon="105.9803319" version="1" />
+  <node deviation="0.0240416305603" id="652" lat="20.9552289" lon="105.9803527" version="1" />
+  <node deviation="0.0240416305603" id="653" lat="20.9552402" lon="105.9803731" version="1" />
+  <node deviation="0.0240416305603" id="654" lat="20.9552514" lon="105.980393" version="1" />
+  <node deviation="0.0212132034356" id="655" lat="20.9552619" lon="105.9804132" version="1" />
+  <node deviation="0.0268700576851" id="656" lat="20.955272" lon="105.9804328" version="1" />
+  <node deviation="0.0268700576851" id="657" lat="20.955283" lon="105.9804533" version="1" />
+  <node deviation="0.0240416305603" id="658" lat="20.9552949" lon="105.9804733" version="1" />
+  <node deviation="0.0240416305603" id="659" lat="20.9553067" lon="105.9804943" version="1" />
+  <node deviation="0.0254558441227" id="660" lat="20.9553169" lon="105.9805152" version="1" />
+  <node deviation="0.0254558441227" id="661" lat="20.9553281" lon="105.9805358" version="1" />
+  <node deviation="0.022627416998" id="662" lat="20.9553393" lon="105.9805559" version="1" />
+  <node deviation="0.0282842712475" id="663" lat="20.9553509" lon="105.9805762" version="1" />
+  <node deviation="0.0254558441227" id="664" lat="20.9553682" lon="105.9806069" version="1" />
+  <node deviation="0.0254558441227" id="665" lat="20.9553793" lon="105.9806265" version="1" />
+  <node deviation="0.0240416305603" id="666" lat="20.9553899" lon="105.9806478" version="1" />
+  <node deviation="0.0268700576851" id="667" lat="20.9554013" lon="105.9806694" version="1" />
+  <node deviation="0.0254558441227" id="668" lat="20.9554134" lon="105.9806906" version="1" />
+  <node deviation="0.0240416305603" id="669" lat="20.9554252" lon="105.9807113" version="1" />
+  <node deviation="0.0282842712475" id="670" lat="20.9554366" lon="105.9807324" version="1" />
+  <node deviation="0.0240416305603" id="671" lat="20.9554476" lon="105.9807536" version="1" />
+  <node deviation="0.0268700576851" id="672" lat="20.9554586" lon="105.9807742" version="1" />
+  <node deviation="0.0254558441227" id="673" lat="20.9554708" lon="105.9807952" version="1" />
+  <node deviation="0.022627416998" id="674" lat="20.9554832" lon="105.9808158" version="1" />
+  <node deviation="0.022627416998" id="675" lat="20.9554937" lon="105.9808367" version="1" />
+  <node deviation="0.0254558441227" id="676" lat="20.9555049" lon="105.9808578" version="1" />
+  <node deviation="0.0240416305603" id="677" lat="20.9555159" lon="105.9808789" version="1" />
+  <node deviation="0.0254558441227" id="678" lat="20.9555272" lon="105.9809001" version="1" />
+  <node deviation="0.0254558441227" id="679" lat="20.9555372" lon="105.9809209" version="1" />
+  <node deviation="0.022627416998" id="680" lat="20.9555456" lon="105.9809426" version="1" />
+  <node deviation="0.0212132034356" id="681" lat="20.9555513" lon="105.9809576" version="1" />
+  <node deviation="0.0197989898732" id="682" lat="20.955553" lon="105.9809576" version="1" />
+  <node deviation="0.0197989898732" id="683" lat="20.9555527" lon="105.9809575" version="1" />
+  <way id="15" version="1" visible="true">
+    <nd ref="595" />
+    <nd ref="596" />
+    <nd ref="597" />
+    <nd ref="598" />
+    <nd ref="599" />
+    <nd ref="600" />
+    <nd ref="601" />
+    <nd ref="602" />
+    <nd ref="603" />
+    <nd ref="604" />
+    <nd ref="605" />
+    <nd ref="606" />
+    <nd ref="607" />
+    <nd ref="608" />
+    <nd ref="609" />
+    <nd ref="610" />
+    <nd ref="611" />
+    <nd ref="612" />
+    <nd ref="613" />
+    <nd ref="614" />
+    <nd ref="615" />
+    <nd ref="616" />
+    <nd ref="617" />
+    <nd ref="618" />
+    <nd ref="619" />
+    <nd ref="620" />
+    <nd ref="621" />
+    <nd ref="622" />
+    <nd ref="623" />
+    <nd ref="624" />
+    <nd ref="625" />
+    <nd ref="626" />
+    <nd ref="627" />
+    <nd ref="628" />
+    <nd ref="629" />
+    <nd ref="630" />
+    <nd ref="631" />
+    <nd ref="632" />
+    <nd ref="633" />
+    <nd ref="634" />
+    <nd ref="635" />
+    <nd ref="636" />
+    <nd ref="637" />
+    <nd ref="638" />
+    <nd ref="639" />
+    <nd ref="640" />
+    <nd ref="641" />
+    <nd ref="642" />
+    <nd ref="643" />
+    <nd ref="644" />
+    <nd ref="645" />
+    <nd ref="646" />
+    <nd ref="647" />
+    <nd ref="648" />
+    <nd ref="649" />
+    <nd ref="650" />
+    <nd ref="651" />
+    <nd ref="652" />
+    <nd ref="653" />
+    <nd ref="654" />
+    <nd ref="655" />
+    <nd ref="656" />
+    <nd ref="657" />
+    <nd ref="658" />
+    <nd ref="659" />
+    <nd ref="660" />
+    <nd ref="661" />
+    <nd ref="662" />
+    <nd ref="663" />
+    <nd ref="664" />
+    <nd ref="665" />
+    <nd ref="666" />
+    <nd ref="667" />
+    <nd ref="668" />
+    <nd ref="669" />
+    <nd ref="670" />
+    <nd ref="671" />
+    <nd ref="672" />
+    <nd ref="673" />
+    <nd ref="674" />
+    <nd ref="675" />
+    <nd ref="676" />
+    <nd ref="677" />
+    <nd ref="678" />
+    <nd ref="679" />
+    <nd ref="680" />
+    <nd ref="681" />
+    <nd ref="682" />
+    <nd ref="683" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0197989898732" id="684" lat="20.9555571" lon="105.9809574" version="1" />
+  <node deviation="0.0197989898732" id="685" lat="20.955557" lon="105.9809574" version="1" />
+  <node deviation="0.0197989898732" id="686" lat="20.9555528" lon="105.9809629" version="1" />
+  <node deviation="0.0197989898732" id="687" lat="20.9555344" lon="105.9809749" version="1" />
+  <node deviation="0.022627416998" id="688" lat="20.9555143" lon="105.9809869" version="1" />
+  <node deviation="0.0268700576851" id="689" lat="20.9554943" lon="105.9809991" version="1" />
+  <node deviation="0.0282842712475" id="690" lat="20.9554742" lon="105.9810117" version="1" />
+  <node deviation="0.0282842712475" id="691" lat="20.9554542" lon="105.9810253" version="1" />
+  <node deviation="0.0268700576851" id="692" lat="20.9554346" lon="105.9810381" version="1" />
+  <node deviation="0.0268700576851" id="693" lat="20.9554154" lon="105.9810511" version="1" />
+  <node deviation="0.0296984848098" id="694" lat="20.9553957" lon="105.9810638" version="1" />
+  <node deviation="0.022627416998" id="695" lat="20.9553756" lon="105.981077" version="1" />
+  <node deviation="0.0240416305603" id="696" lat="20.9553553" lon="105.9810891" version="1" />
+  <node deviation="0.0212132034356" id="697" lat="20.9553356" lon="105.9811016" version="1" />
+  <node deviation="0.022627416998" id="698" lat="20.9553169" lon="105.9811136" version="1" />
+  <node deviation="0.0240416305603" id="699" lat="20.9552995" lon="105.9811249" version="1" />
+  <node deviation="0.0240416305603" id="700" lat="20.9552928" lon="105.981129" version="1" />
+  <node deviation="0.022627416998" id="701" lat="20.9552929" lon="105.981129" version="1" />
+  <way id="16" version="1" visible="true">
+    <nd ref="684" />
+    <nd ref="685" />
+    <nd ref="686" />
+    <nd ref="687" />
+    <nd ref="688" />
+    <nd ref="689" />
+    <nd ref="690" />
+    <nd ref="691" />
+    <nd ref="692" />
+    <nd ref="693" />
+    <nd ref="694" />
+    <nd ref="695" />
+    <nd ref="696" />
+    <nd ref="697" />
+    <nd ref="698" />
+    <nd ref="699" />
+    <nd ref="700" />
+    <nd ref="701" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0197989898732" id="702" lat="20.9555528" lon="105.980957" version="1" />
+  <node deviation="0.0197989898732" id="703" lat="20.9555528" lon="105.9809571" version="1" />
+  <node deviation="0.0197989898732" id="704" lat="20.9555557" lon="105.9809613" version="1" />
+  <node deviation="0.0197989898732" id="705" lat="20.9555683" lon="105.9809812" version="1" />
+  <node deviation="0.0197989898732" id="706" lat="20.9555814" lon="105.981002" version="1" />
+  <node deviation="0.0197989898732" id="707" lat="20.9555942" lon="105.9810226" version="1" />
+  <node deviation="0.0197989898732" id="708" lat="20.9556075" lon="105.9810428" version="1" />
+  <node deviation="0.0212132034356" id="709" lat="20.9556214" lon="105.9810627" version="1" />
+  <node deviation="0.0212132034356" id="710" lat="20.9556348" lon="105.9810831" version="1" />
+  <node deviation="0.0197989898732" id="711" lat="20.955648" lon="105.9811032" version="1" />
+  <node deviation="0.0212132034356" id="712" lat="20.9556609" lon="105.9811235" version="1" />
+  <node deviation="0.0212132034356" id="713" lat="20.9556738" lon="105.981144" version="1" />
+  <node deviation="0.0212132034356" id="714" lat="20.9556876" lon="105.9811642" version="1" />
+  <node deviation="0.0212132034356" id="715" lat="20.9557008" lon="105.981184" version="1" />
+  <node deviation="0.0212132034356" id="716" lat="20.9557139" lon="105.9812036" version="1" />
+  <node deviation="0.0212132034356" id="717" lat="20.9557336" lon="105.9812342" version="1" />
+  <node deviation="0.0212132034356" id="718" lat="20.9557465" lon="105.9812545" version="1" />
+  <node deviation="0.0212132034356" id="719" lat="20.9557599" lon="105.9812749" version="1" />
+  <node deviation="0.0212132034356" id="720" lat="20.9557736" lon="105.9812955" version="1" />
+  <node deviation="0.0212132034356" id="721" lat="20.955787" lon="105.9813159" version="1" />
+  <node deviation="0.0197989898732" id="722" lat="20.9557999" lon="105.9813365" version="1" />
+  <node deviation="0.0212132034356" id="723" lat="20.9558133" lon="105.9813567" version="1" />
+  <node deviation="0.0212132034356" id="724" lat="20.9558265" lon="105.981377" version="1" />
+  <node deviation="0.0254558441227" id="725" lat="20.9558396" lon="105.9813981" version="1" />
+  <node deviation="0.022627416998" id="726" lat="20.9558533" lon="105.9814175" version="1" />
+  <node deviation="0.0240416305603" id="727" lat="20.9558668" lon="105.9814376" version="1" />
+  <node deviation="0.0240416305603" id="728" lat="20.9558801" lon="105.9814582" version="1" />
+  <node deviation="0.022627416998" id="729" lat="20.9558931" lon="105.9814785" version="1" />
+  <node deviation="0.022627416998" id="730" lat="20.955906" lon="105.9814988" version="1" />
+  <node deviation="0.0212132034356" id="731" lat="20.9559185" lon="105.9815187" version="1" />
+  <node deviation="0.022627416998" id="732" lat="20.9559318" lon="105.9815388" version="1" />
+  <node deviation="0.0212132034356" id="733" lat="20.9559463" lon="105.9815588" version="1" />
+  <node deviation="0.0212132034356" id="734" lat="20.9559603" lon="105.9815783" version="1" />
+  <node deviation="0.022627416998" id="735" lat="20.9559734" lon="105.9815989" version="1" />
+  <node deviation="0.022627416998" id="736" lat="20.9559869" lon="105.981619" version="1" />
+  <node deviation="0.0212132034356" id="737" lat="20.9559998" lon="105.9816394" version="1" />
+  <node deviation="0.0212132034356" id="738" lat="20.956013" lon="105.9816593" version="1" />
+  <node deviation="0.0197989898732" id="739" lat="20.9560259" lon="105.9816783" version="1" />
+  <node deviation="0.0212132034356" id="740" lat="20.9560404" lon="105.9816979" version="1" />
+  <node deviation="0.022627416998" id="741" lat="20.956055" lon="105.9817175" version="1" />
+  <node deviation="0.0240416305603" id="742" lat="20.9560692" lon="105.9817371" version="1" />
+  <node deviation="0.022627416998" id="743" lat="20.9560839" lon="105.981757" version="1" />
+  <node deviation="0.0212132034356" id="744" lat="20.9560978" lon="105.9817765" version="1" />
+  <node deviation="0.022627416998" id="745" lat="20.956112" lon="105.9817957" version="1" />
+  <node deviation="0.0212132034356" id="746" lat="20.9561262" lon="105.9818153" version="1" />
+  <node deviation="0.0212132034356" id="747" lat="20.9561406" lon="105.9818336" version="1" />
+  <node deviation="0.022627416998" id="748" lat="20.9561548" lon="105.9818528" version="1" />
+  <node deviation="0.022627416998" id="749" lat="20.9561688" lon="105.9818721" version="1" />
+  <node deviation="0.0197989898732" id="750" lat="20.9561829" lon="105.9818922" version="1" />
+  <node deviation="0.0197989898732" id="751" lat="20.9561967" lon="105.9819113" version="1" />
+  <node deviation="0.022627416998" id="752" lat="20.9562112" lon="105.981931" version="1" />
+  <node deviation="0.0197989898732" id="753" lat="20.956226" lon="105.9819505" version="1" />
+  <node deviation="0.0212132034356" id="754" lat="20.956241" lon="105.9819708" version="1" />
+  <node deviation="0.0212132034356" id="755" lat="20.9562554" lon="105.9819909" version="1" />
+  <node deviation="0.0197989898732" id="756" lat="20.9562701" lon="105.9820113" version="1" />
+  <node deviation="0.022627416998" id="757" lat="20.9562839" lon="105.9820316" version="1" />
+  <node deviation="0.0240416305603" id="758" lat="20.9562975" lon="105.9820521" version="1" />
+  <node deviation="0.0240416305603" id="759" lat="20.9563121" lon="105.9820718" version="1" />
+  <node deviation="0.0212132034356" id="760" lat="20.9563261" lon="105.9820921" version="1" />
+  <node deviation="0.0212132034356" id="761" lat="20.9563407" lon="105.9821129" version="1" />
+  <node deviation="0.0197989898732" id="762" lat="20.9563548" lon="105.9821337" version="1" />
+  <node deviation="0.0240416305603" id="763" lat="20.9563687" lon="105.982155" version="1" />
+  <node deviation="0.022627416998" id="764" lat="20.9563825" lon="105.9821758" version="1" />
+  <node deviation="0.022627416998" id="765" lat="20.9563956" lon="105.9821962" version="1" />
+  <node deviation="0.0282842712475" id="766" lat="20.9564091" lon="105.9822165" version="1" />
+  <node deviation="0.0268700576851" id="767" lat="20.956423" lon="105.9822371" version="1" />
+  <node deviation="0.0240416305603" id="768" lat="20.9564366" lon="105.9822575" version="1" />
+  <node deviation="0.022627416998" id="769" lat="20.9564494" lon="105.982278" version="1" />
+  <node deviation="0.0282842712475" id="770" lat="20.9564628" lon="105.9822981" version="1" />
+  <node deviation="0.0268700576851" id="771" lat="20.9564759" lon="105.9823183" version="1" />
+  <node deviation="0.0268700576851" id="772" lat="20.9564887" lon="105.9823388" version="1" />
+  <node deviation="0.0268700576851" id="773" lat="20.9565026" lon="105.9823596" version="1" />
+  <node deviation="0.0282842712475" id="774" lat="20.956523" lon="105.982392" version="1" />
+  <node deviation="0.0240416305603" id="775" lat="20.9565366" lon="105.9824127" version="1" />
+  <node deviation="0.0254558441227" id="776" lat="20.9565503" lon="105.9824337" version="1" />
+  <node deviation="0.0268700576851" id="777" lat="20.9565628" lon="105.9824526" version="1" />
+  <node deviation="0.0282842712475" id="778" lat="20.9565759" lon="105.9824697" version="1" />
+  <node deviation="0.0296984848098" id="779" lat="20.9565817" lon="105.9824761" version="1" />
+  <node deviation="0.0296984848098" id="780" lat="20.9565816" lon="105.9824763" version="1" />
+  <way id="17" version="1" visible="true">
+    <nd ref="702" />
+    <nd ref="703" />
+    <nd ref="704" />
+    <nd ref="705" />
+    <nd ref="706" />
+    <nd ref="707" />
+    <nd ref="708" />
+    <nd ref="709" />
+    <nd ref="710" />
+    <nd ref="711" />
+    <nd ref="712" />
+    <nd ref="713" />
+    <nd ref="714" />
+    <nd ref="715" />
+    <nd ref="716" />
+    <nd ref="717" />
+    <nd ref="718" />
+    <nd ref="719" />
+    <nd ref="720" />
+    <nd ref="721" />
+    <nd ref="722" />
+    <nd ref="723" />
+    <nd ref="724" />
+    <nd ref="725" />
+    <nd ref="726" />
+    <nd ref="727" />
+    <nd ref="728" />
+    <nd ref="729" />
+    <nd ref="730" />
+    <nd ref="731" />
+    <nd ref="732" />
+    <nd ref="733" />
+    <nd ref="734" />
+    <nd ref="735" />
+    <nd ref="736" />
+    <nd ref="737" />
+    <nd ref="738" />
+    <nd ref="739" />
+    <nd ref="740" />
+    <nd ref="741" />
+    <nd ref="742" />
+    <nd ref="743" />
+    <nd ref="744" />
+    <nd ref="745" />
+    <nd ref="746" />
+    <nd ref="747" />
+    <nd ref="748" />
+    <nd ref="749" />
+    <nd ref="750" />
+    <nd ref="751" />
+    <nd ref="752" />
+    <nd ref="753" />
+    <nd ref="754" />
+    <nd ref="755" />
+    <nd ref="756" />
+    <nd ref="757" />
+    <nd ref="758" />
+    <nd ref="759" />
+    <nd ref="760" />
+    <nd ref="761" />
+    <nd ref="762" />
+    <nd ref="763" />
+    <nd ref="764" />
+    <nd ref="765" />
+    <nd ref="766" />
+    <nd ref="767" />
+    <nd ref="768" />
+    <nd ref="769" />
+    <nd ref="770" />
+    <nd ref="771" />
+    <nd ref="772" />
+    <nd ref="773" />
+    <nd ref="774" />
+    <nd ref="775" />
+    <nd ref="776" />
+    <nd ref="777" />
+    <nd ref="778" />
+    <nd ref="779" />
+    <nd ref="780" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0282842712475" id="781" lat="20.9565842" lon="105.982475" version="1" />
+  <node deviation="0.0296984848098" id="782" lat="20.956584" lon="105.9824752" version="1" />
+  <node deviation="0.0367695526217" id="783" lat="20.9565742" lon="105.982485" version="1" />
+  <node deviation="0.0296984848098" id="784" lat="20.9565561" lon="105.9824994" version="1" />
+  <node deviation="0.0311126983722" id="785" lat="20.9565383" lon="105.9825142" version="1" />
+  <node deviation="0.0367695526217" id="786" lat="20.9565196" lon="105.9825303" version="1" />
+  <node deviation="0.0367695526217" id="787" lat="20.9565005" lon="105.9825453" version="1" />
+  <node deviation="0.0325269119346" id="788" lat="20.9564816" lon="105.9825614" version="1" />
+  <node deviation="0.0381837661841" id="789" lat="20.9564629" lon="105.9825765" version="1" />
+  <node deviation="0.0410121933088" id="790" lat="20.9564448" lon="105.982592" version="1" />
+  <node deviation="0.0311126983722" id="791" lat="20.9564267" lon="105.982607" version="1" />
+  <node deviation="0.0311126983722" id="792" lat="20.9564087" lon="105.9826228" version="1" />
+  <node deviation="0.0395979797464" id="793" lat="20.9563899" lon="105.9826381" version="1" />
+  <node deviation="0.0551543289326" id="794" lat="20.9563716" lon="105.982653" version="1" />
+  <node deviation="0.0424264068712" id="795" lat="20.9563606" lon="105.9826618" version="1" />
+  <node deviation="0.033941125497" id="796" lat="20.9563607" lon="105.9826623" version="1" />
+  <way id="18" version="1" visible="true">
+    <nd ref="781" />
+    <nd ref="782" />
+    <nd ref="783" />
+    <nd ref="784" />
+    <nd ref="785" />
+    <nd ref="786" />
+    <nd ref="787" />
+    <nd ref="788" />
+    <nd ref="789" />
+    <nd ref="790" />
+    <nd ref="791" />
+    <nd ref="792" />
+    <nd ref="793" />
+    <nd ref="794" />
+    <nd ref="795" />
+    <nd ref="796" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0240416305603" id="797" lat="20.9565811" lon="105.9824745" version="1" />
+  <node deviation="0.022627416998" id="798" lat="20.956581" lon="105.9824748" version="1" />
+  <node deviation="0.022627416998" id="799" lat="20.9565852" lon="105.9824807" version="1" />
+  <node deviation="0.022627416998" id="800" lat="20.9565975" lon="105.9825022" version="1" />
+  <node deviation="0.0254558441227" id="801" lat="20.9566105" lon="105.9825253" version="1" />
+  <node deviation="0.0254558441227" id="802" lat="20.9566241" lon="105.9825479" version="1" />
+  <node deviation="0.0212132034356" id="803" lat="20.9566354" lon="105.9825705" version="1" />
+  <node deviation="0.0268700576851" id="804" lat="20.9566475" lon="105.9825916" version="1" />
+  <node deviation="0.0254558441227" id="805" lat="20.9566594" lon="105.9826142" version="1" />
+  <node deviation="0.0268700576851" id="806" lat="20.9566728" lon="105.9826354" version="1" />
+  <node deviation="0.033941125497" id="807" lat="20.9566851" lon="105.982658" version="1" />
+  <node deviation="0.0325269119346" id="808" lat="20.9566974" lon="105.9826793" version="1" />
+  <node deviation="0.0282842712475" id="809" lat="20.9567101" lon="105.9827007" version="1" />
+  <node deviation="0.0254558441227" id="810" lat="20.9567228" lon="105.9827228" version="1" />
+  <node deviation="0.0268700576851" id="811" lat="20.9567351" lon="105.982745" version="1" />
+  <node deviation="0.0240416305603" id="812" lat="20.9567472" lon="105.9827675" version="1" />
+  <node deviation="0.0254558441227" id="813" lat="20.9567592" lon="105.982789" version="1" />
+  <node deviation="0.0282842712475" id="814" lat="20.9567717" lon="105.9828107" version="1" />
+  <node deviation="0.0282842712475" id="815" lat="20.956784" lon="105.982832" version="1" />
+  <node deviation="0.0296984848098" id="816" lat="20.9567962" lon="105.9828529" version="1" />
+  <node deviation="0.0296984848098" id="817" lat="20.9568086" lon="105.9828731" version="1" />
+  <node deviation="0.0296984848098" id="818" lat="20.9568188" lon="105.9828944" version="1" />
+  <node deviation="0.022627416998" id="819" lat="20.9568309" lon="105.9829149" version="1" />
+  <node deviation="0.0240416305603" id="820" lat="20.9568423" lon="105.9829354" version="1" />
+  <node deviation="0.0240416305603" id="821" lat="20.9568541" lon="105.9829562" version="1" />
+  <node deviation="0.022627416998" id="822" lat="20.956866" lon="105.9829766" version="1" />
+  <node deviation="0.022627416998" id="823" lat="20.9568778" lon="105.9829969" version="1" />
+  <node deviation="0.0212132034356" id="824" lat="20.9568882" lon="105.983018" version="1" />
+  <node deviation="0.0240416305603" id="825" lat="20.9569" lon="105.9830377" version="1" />
+  <node deviation="0.0268700576851" id="826" lat="20.9569116" lon="105.983058" version="1" />
+  <node deviation="0.0311126983722" id="827" lat="20.9569235" lon="105.9830794" version="1" />
+  <node deviation="0.0282842712475" id="828" lat="20.9569356" lon="105.9830999" version="1" />
+  <node deviation="0.022627416998" id="829" lat="20.9569477" lon="105.9831211" version="1" />
+  <node deviation="0.0254558441227" id="830" lat="20.9569606" lon="105.9831417" version="1" />
+  <node deviation="0.0296984848098" id="831" lat="20.9569779" lon="105.9831574" version="1" />
+  <node deviation="0.0367695526217" id="832" lat="20.9569992" lon="105.983158" version="1" />
+  <node deviation="0.0282842712475" id="833" lat="20.9570187" lon="105.983147" version="1" />
+  <node deviation="0.0240416305603" id="834" lat="20.9570383" lon="105.9831346" version="1" />
+  <node deviation="0.022627416998" id="835" lat="20.9570573" lon="105.9831222" version="1" />
+  <node deviation="0.0212132034356" id="836" lat="20.957076" lon="105.9831097" version="1" />
+  <node deviation="0.0212132034356" id="837" lat="20.957095" lon="105.983097" version="1" />
+  <node deviation="0.0212132034356" id="838" lat="20.9571145" lon="105.9830843" version="1" />
+  <node deviation="0.022627416998" id="839" lat="20.9571343" lon="105.9830716" version="1" />
+  <node deviation="0.0212132034356" id="840" lat="20.9571534" lon="105.9830614" version="1" />
+  <node deviation="0.0212132034356" id="841" lat="20.957173" lon="105.9830494" version="1" />
+  <node deviation="0.0240416305603" id="842" lat="20.9571918" lon="105.9830365" version="1" />
+  <node deviation="0.0282842712475" id="843" lat="20.9572088" lon="105.9830247" version="1" />
+  <node deviation="0.0395979797464" id="844" lat="20.9572214" lon="105.9830079" version="1" />
+  <node deviation="0.0296984848098" id="845" lat="20.9572144" lon="105.9829748" version="1" />
+  <node deviation="0.0311126983722" id="846" lat="20.9572036" lon="105.9829542" version="1" />
+  <node deviation="0.0438406204336" id="847" lat="20.9571917" lon="105.9829341" version="1" />
+  <node deviation="0.0466690475583" id="848" lat="20.9571801" lon="105.9829139" version="1" />
+  <node deviation="0.0523259018078" id="849" lat="20.9571694" lon="105.9828927" version="1" />
+  <node deviation="0.0395979797464" id="850" lat="20.9571577" lon="105.9828723" version="1" />
+  <node deviation="0.0551543289326" id="851" lat="20.9571464" lon="105.9828519" version="1" />
+  <node deviation="0.0494974746831" id="852" lat="20.9571346" lon="105.9828303" version="1" />
+  <node deviation="0.0410121933088" id="853" lat="20.9571224" lon="105.9828088" version="1" />
+  <node deviation="0.0410121933088" id="854" lat="20.9571106" lon="105.9827891" version="1" />
+  <node deviation="0.0381837661841" id="855" lat="20.9570987" lon="105.982768" version="1" />
+  <node deviation="0.0466690475583" id="856" lat="20.9570859" lon="105.9827472" version="1" />
+  <node deviation="0.0381837661841" id="857" lat="20.9570752" lon="105.9827264" version="1" />
+  <node deviation="0.0480832611207" id="858" lat="20.9570637" lon="105.9827053" version="1" />
+  <node deviation="0.0395979797464" id="859" lat="20.9570521" lon="105.9826841" version="1" />
+  <node deviation="0.0353553390593" id="860" lat="20.9570399" lon="105.9826646" version="1" />
+  <node deviation="0.0325269119346" id="861" lat="20.9570279" lon="105.9826445" version="1" />
+  <node deviation="0.0381837661841" id="862" lat="20.9570162" lon="105.9826237" version="1" />
+  <node deviation="0.0296984848098" id="863" lat="20.9570054" lon="105.9826032" version="1" />
+  <node deviation="0.033941125497" id="864" lat="20.9569939" lon="105.9825822" version="1" />
+  <node deviation="0.0325269119346" id="865" lat="20.9569828" lon="105.982561" version="1" />
+  <node deviation="0.0353553390593" id="866" lat="20.9569707" lon="105.9825404" version="1" />
+  <node deviation="0.0367695526217" id="867" lat="20.9569583" lon="105.98252" version="1" />
+  <node deviation="0.0480832611207" id="868" lat="20.9569459" lon="105.982499" version="1" />
+  <node deviation="0.0381837661841" id="869" lat="20.9569348" lon="105.9824774" version="1" />
+  <node deviation="0.0381837661841" id="870" lat="20.9569235" lon="105.9824564" version="1" />
+  <node deviation="0.0410121933088" id="871" lat="20.9569114" lon="105.9824359" version="1" />
+  <node deviation="0.0438406204336" id="872" lat="20.956899" lon="105.9824156" version="1" />
+  <node deviation="0.0381837661841" id="873" lat="20.9568871" lon="105.9823948" version="1" />
+  <node deviation="0.0325269119346" id="874" lat="20.9568749" lon="105.9823737" version="1" />
+  <node deviation="0.0268700576851" id="875" lat="20.9568634" lon="105.9823524" version="1" />
+  <node deviation="0.0254558441227" id="876" lat="20.9568507" lon="105.9823317" version="1" />
+  <node deviation="0.0268700576851" id="877" lat="20.9568377" lon="105.9823115" version="1" />
+  <node deviation="0.0240416305603" id="878" lat="20.9568245" lon="105.982291" version="1" />
+  <node deviation="0.022627416998" id="879" lat="20.9568114" lon="105.9822715" version="1" />
+  <node deviation="0.022627416998" id="880" lat="20.9567989" lon="105.9822511" version="1" />
+  <node deviation="0.0240416305603" id="881" lat="20.9567884" lon="105.9822285" version="1" />
+  <node deviation="0.0240416305603" id="882" lat="20.9567778" lon="105.9822071" version="1" />
+  <node deviation="0.0296984848098" id="883" lat="20.9567669" lon="105.9821852" version="1" />
+  <node deviation="0.0325269119346" id="884" lat="20.9567562" lon="105.9821637" version="1" />
+  <node deviation="0.033941125497" id="885" lat="20.9567447" lon="105.9821421" version="1" />
+  <node deviation="0.0367695526217" id="886" lat="20.9567332" lon="105.9821216" version="1" />
+  <node deviation="0.0438406204336" id="887" lat="20.956722" lon="105.9821002" version="1" />
+  <node deviation="0.0438406204336" id="888" lat="20.9567107" lon="105.9820783" version="1" />
+  <node deviation="0.0381837661841" id="889" lat="20.9567007" lon="105.9820572" version="1" />
+  <node deviation="0.0452548339959" id="890" lat="20.9566896" lon="105.9820357" version="1" />
+  <node deviation="0.0452548339959" id="891" lat="20.9566783" lon="105.9820138" version="1" />
+  <node deviation="0.0353553390593" id="892" lat="20.9566668" lon="105.9819924" version="1" />
+  <node deviation="0.033941125497" id="893" lat="20.95665" lon="105.9819614" version="1" />
+  <node deviation="0.0282842712475" id="894" lat="20.9566392" lon="105.9819399" version="1" />
+  <node deviation="0.0282842712475" id="895" lat="20.9566283" lon="105.9819184" version="1" />
+  <node deviation="0.0282842712475" id="896" lat="20.9566175" lon="105.9818968" version="1" />
+  <node deviation="0.0509116882454" id="897" lat="20.9566063" lon="105.9818756" version="1" />
+  <node deviation="0.0579827560573" id="898" lat="20.9565951" lon="105.9818546" version="1" />
+  <node deviation="0.0466690475583" id="899" lat="20.956586" lon="105.9818364" version="1" />
+  <node deviation="0.0452548339959" id="900" lat="20.9565801" lon="105.9818201" version="1" />
+  <node deviation="0.0452548339959" id="901" lat="20.956572" lon="105.9818046" version="1" />
+  <node deviation="0.0353553390593" id="902" lat="20.9565718" lon="105.9818025" version="1" />
+  <node deviation="0.0296984848098" id="903" lat="20.9565719" lon="105.9818025" version="1" />
+  <way id="19" version="1" visible="true">
+    <nd ref="797" />
+    <nd ref="798" />
+    <nd ref="799" />
+    <nd ref="800" />
+    <nd ref="801" />
+    <nd ref="802" />
+    <nd ref="803" />
+    <nd ref="804" />
+    <nd ref="805" />
+    <nd ref="806" />
+    <nd ref="807" />
+    <nd ref="808" />
+    <nd ref="809" />
+    <nd ref="810" />
+    <nd ref="811" />
+    <nd ref="812" />
+    <nd ref="813" />
+    <nd ref="814" />
+    <nd ref="815" />
+    <nd ref="816" />
+    <nd ref="817" />
+    <nd ref="818" />
+    <nd ref="819" />
+    <nd ref="820" />
+    <nd ref="821" />
+    <nd ref="822" />
+    <nd ref="823" />
+    <nd ref="824" />
+    <nd ref="825" />
+    <nd ref="826" />
+    <nd ref="827" />
+    <nd ref="828" />
+    <nd ref="829" />
+    <nd ref="830" />
+    <nd ref="831" />
+    <nd ref="832" />
+    <nd ref="833" />
+    <nd ref="834" />
+    <nd ref="835" />
+    <nd ref="836" />
+    <nd ref="837" />
+    <nd ref="838" />
+    <nd ref="839" />
+    <nd ref="840" />
+    <nd ref="841" />
+    <nd ref="842" />
+    <nd ref="843" />
+    <nd ref="844" />
+    <nd ref="845" />
+    <nd ref="846" />
+    <nd ref="847" />
+    <nd ref="848" />
+    <nd ref="849" />
+    <nd ref="850" />
+    <nd ref="851" />
+    <nd ref="852" />
+    <nd ref="853" />
+    <nd ref="854" />
+    <nd ref="855" />
+    <nd ref="856" />
+    <nd ref="857" />
+    <nd ref="858" />
+    <nd ref="859" />
+    <nd ref="860" />
+    <nd ref="861" />
+    <nd ref="862" />
+    <nd ref="863" />
+    <nd ref="864" />
+    <nd ref="865" />
+    <nd ref="866" />
+    <nd ref="867" />
+    <nd ref="868" />
+    <nd ref="869" />
+    <nd ref="870" />
+    <nd ref="871" />
+    <nd ref="872" />
+    <nd ref="873" />
+    <nd ref="874" />
+    <nd ref="875" />
+    <nd ref="876" />
+    <nd ref="877" />
+    <nd ref="878" />
+    <nd ref="879" />
+    <nd ref="880" />
+    <nd ref="881" />
+    <nd ref="882" />
+    <nd ref="883" />
+    <nd ref="884" />
+    <nd ref="885" />
+    <nd ref="886" />
+    <nd ref="887" />
+    <nd ref="888" />
+    <nd ref="889" />
+    <nd ref="890" />
+    <nd ref="891" />
+    <nd ref="892" />
+    <nd ref="893" />
+    <nd ref="894" />
+    <nd ref="895" />
+    <nd ref="896" />
+    <nd ref="897" />
+    <nd ref="898" />
+    <nd ref="899" />
+    <nd ref="900" />
+    <nd ref="901" />
+    <nd ref="902" />
+    <nd ref="903" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.022627416998" id="904" lat="20.9568104" lon="105.9822788" version="1" />
+  <node deviation="0.022627416998" id="905" lat="20.9568105" lon="105.9822789" version="1" />
+  <node deviation="0.022627416998" id="906" lat="20.9568119" lon="105.9822788" version="1" />
+  <node deviation="0.022627416998" id="907" lat="20.9568286" lon="105.9822703" version="1" />
+  <node deviation="0.022627416998" id="908" lat="20.9568487" lon="105.9822606" version="1" />
+  <node deviation="0.022627416998" id="909" lat="20.9568693" lon="105.9822508" version="1" />
+  <node deviation="0.022627416998" id="910" lat="20.95689" lon="105.9822408" version="1" />
+  <node deviation="0.0268700576851" id="911" lat="20.9569116" lon="105.982231" version="1" />
+  <node deviation="0.0296984848098" id="912" lat="20.9569335" lon="105.9822205" version="1" />
+  <node deviation="0.0296984848098" id="913" lat="20.956954" lon="105.9822104" version="1" />
+  <node deviation="0.0311126983722" id="914" lat="20.9569849" lon="105.9821959" version="1" />
+  <node deviation="0.0381837661841" id="915" lat="20.9569982" lon="105.9821892" version="1" />
+  <node deviation="0.0268700576851" id="916" lat="20.9569985" lon="105.9821896" version="1" />
+  <way id="20" version="1" visible="true">
+    <nd ref="904" />
+    <nd ref="905" />
+    <nd ref="906" />
+    <nd ref="907" />
+    <nd ref="908" />
+    <nd ref="909" />
+    <nd ref="910" />
+    <nd ref="911" />
+    <nd ref="912" />
+    <nd ref="913" />
+    <nd ref="914" />
+    <nd ref="915" />
+    <nd ref="916" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0197989898732" id="917" lat="20.9560258" lon="105.980756" version="1" />
+  <node deviation="0.0197989898732" id="918" lat="20.9560259" lon="105.9807559" version="1" />
+  <node deviation="0.0197989898732" id="919" lat="20.9560234" lon="105.9807507" version="1" />
+  <node deviation="0.0197989898732" id="920" lat="20.9560162" lon="105.9807316" version="1" />
+  <node deviation="0.0197989898732" id="921" lat="20.956007" lon="105.9807101" version="1" />
+  <node deviation="0.0197989898732" id="922" lat="20.9559982" lon="105.9806881" version="1" />
+  <node deviation="0.0197989898732" id="923" lat="20.955989" lon="105.9806668" version="1" />
+  <node deviation="0.0212132034356" id="924" lat="20.9559796" lon="105.9806451" version="1" />
+  <node deviation="0.0212132034356" id="925" lat="20.9559701" lon="105.9806252" version="1" />
+  <node deviation="0.022627416998" id="926" lat="20.955962" lon="105.9806035" version="1" />
+  <node deviation="0.022627416998" id="927" lat="20.9559535" lon="105.9805826" version="1" />
+  <node deviation="0.0254558441227" id="928" lat="20.9559456" lon="105.9805611" version="1" />
+  <node deviation="0.0268700576851" id="929" lat="20.9559365" lon="105.9805388" version="1" />
+  <node deviation="0.0240416305603" id="930" lat="20.9559274" lon="105.9805174" version="1" />
+  <node deviation="0.0268700576851" id="931" lat="20.9559177" lon="105.9804949" version="1" />
+  <node deviation="0.0268700576851" id="932" lat="20.9559029" lon="105.980461" version="1" />
+  <node deviation="0.0240416305603" id="933" lat="20.9558937" lon="105.9804387" version="1" />
+  <node deviation="0.0325269119346" id="934" lat="20.9558837" lon="105.9804168" version="1" />
+  <node deviation="0.033941125497" id="935" lat="20.9558748" lon="105.9803951" version="1" />
+  <node deviation="0.0325269119346" id="936" lat="20.9558647" lon="105.9803742" version="1" />
+  <node deviation="0.033941125497" id="937" lat="20.9558546" lon="105.9803522" version="1" />
+  <node deviation="0.0325269119346" id="938" lat="20.9558465" lon="105.9803304" version="1" />
+  <node deviation="0.0296984848098" id="939" lat="20.9558377" lon="105.9803085" version="1" />
+  <node deviation="0.0311126983722" id="940" lat="20.9558281" lon="105.9802867" version="1" />
+  <node deviation="0.0325269119346" id="941" lat="20.9558178" lon="105.9802647" version="1" />
+  <node deviation="0.0353553390593" id="942" lat="20.955808" lon="105.980243" version="1" />
+  <node deviation="0.0395979797464" id="943" lat="20.9557995" lon="105.9802202" version="1" />
+  <node deviation="0.0410121933088" id="944" lat="20.9557901" lon="105.980198" version="1" />
+  <node deviation="0.0410121933088" id="945" lat="20.955781" lon="105.9801757" version="1" />
+  <node deviation="0.0452548339959" id="946" lat="20.9557711" lon="105.9801533" version="1" />
+  <node deviation="0.0452548339959" id="947" lat="20.9557614" lon="105.9801308" version="1" />
+  <node deviation="0.0438406204336" id="948" lat="20.9557523" lon="105.9801083" version="1" />
+  <node deviation="0.0466690475583" id="949" lat="20.9557425" lon="105.9800863" version="1" />
+  <node deviation="0.0466690475583" id="950" lat="20.955733" lon="105.9800641" version="1" />
+  <node deviation="0.0452548339959" id="951" lat="20.9557237" lon="105.9800416" version="1" />
+  <node deviation="0.0395979797464" id="952" lat="20.9557145" lon="105.9800196" version="1" />
+  <node deviation="0.0325269119346" id="953" lat="20.9557046" lon="105.9799975" version="1" />
+  <node deviation="0.0381837661841" id="954" lat="20.9556945" lon="105.9799755" version="1" />
+  <node deviation="0.0424264068712" id="955" lat="20.9556854" lon="105.9799536" version="1" />
+  <node deviation="0.0424264068712" id="956" lat="20.9556762" lon="105.9799318" version="1" />
+  <node deviation="0.0395979797464" id="957" lat="20.9556667" lon="105.9799094" version="1" />
+  <node deviation="0.0367695526217" id="958" lat="20.9556574" lon="105.9798863" version="1" />
+  <node deviation="0.033941125497" id="959" lat="20.9556486" lon="105.9798634" version="1" />
+  <node deviation="0.0268700576851" id="960" lat="20.9556392" lon="105.9798408" version="1" />
+  <node deviation="0.0240416305603" id="961" lat="20.9556294" lon="105.9798187" version="1" />
+  <node deviation="0.0240416305603" id="962" lat="20.9556196" lon="105.9797964" version="1" />
+  <node deviation="0.0212132034356" id="963" lat="20.9556106" lon="105.9797744" version="1" />
+  <node deviation="0.0268700576851" id="964" lat="20.955602" lon="105.9797526" version="1" />
+  <node deviation="0.0296984848098" id="965" lat="20.9555929" lon="105.9797298" version="1" />
+  <node deviation="0.0353553390593" id="966" lat="20.9555824" lon="105.9797074" version="1" />
+  <node deviation="0.0325269119346" id="967" lat="20.9555725" lon="105.979685" version="1" />
+  <node deviation="0.0311126983722" id="968" lat="20.9555625" lon="105.9796625" version="1" />
+  <node deviation="0.033941125497" id="969" lat="20.9555535" lon="105.9796394" version="1" />
+  <node deviation="0.033941125497" id="970" lat="20.9555452" lon="105.9796163" version="1" />
+  <node deviation="0.0311126983722" id="971" lat="20.955536" lon="105.9795931" version="1" />
+  <node deviation="0.0353553390593" id="972" lat="20.9555269" lon="105.9795697" version="1" />
+  <node deviation="0.0296984848098" id="973" lat="20.9555169" lon="105.9795473" version="1" />
+  <node deviation="0.033941125497" id="974" lat="20.9555075" lon="105.979525" version="1" />
+  <node deviation="0.033941125497" id="975" lat="20.955499" lon="105.9795021" version="1" />
+  <node deviation="0.033941125497" id="976" lat="20.9554897" lon="105.9794792" version="1" />
+  <node deviation="0.0353553390593" id="977" lat="20.9554817" lon="105.9794566" version="1" />
+  <node deviation="0.0325269119346" id="978" lat="20.9554723" lon="105.9794338" version="1" />
+  <node deviation="0.0325269119346" id="979" lat="20.9554626" lon="105.979412" version="1" />
+  <node deviation="0.0311126983722" id="980" lat="20.955448" lon="105.97938" version="1" />
+  <node deviation="0.0325269119346" id="981" lat="20.9554374" lon="105.9793564" version="1" />
+  <node deviation="0.0311126983722" id="982" lat="20.9554271" lon="105.9793333" version="1" />
+  <node deviation="0.0296984848098" id="983" lat="20.9554167" lon="105.9793097" version="1" />
+  <node deviation="0.0296984848098" id="984" lat="20.9554062" lon="105.9792865" version="1" />
+  <node deviation="0.0282842712475" id="985" lat="20.9553965" lon="105.9792637" version="1" />
+  <node deviation="0.0325269119346" id="986" lat="20.9553863" lon="105.9792414" version="1" />
+  <node deviation="0.0325269119346" id="987" lat="20.9553768" lon="105.9792189" version="1" />
+  <node deviation="0.0325269119346" id="988" lat="20.9553668" lon="105.9791976" version="1" />
+  <node deviation="0.0282842712475" id="989" lat="20.9553581" lon="105.9791748" version="1" />
+  <node deviation="0.0282842712475" id="990" lat="20.9553485" lon="105.9791529" version="1" />
+  <node deviation="0.0311126983722" id="991" lat="20.9553394" lon="105.9791311" version="1" />
+  <node deviation="0.0282842712475" id="992" lat="20.955329" lon="105.9791102" version="1" />
+  <node deviation="0.0282842712475" id="993" lat="20.9553198" lon="105.9790884" version="1" />
+  <node deviation="0.0268700576851" id="994" lat="20.9553105" lon="105.9790667" version="1" />
+  <node deviation="0.0282842712475" id="995" lat="20.9553017" lon="105.9790455" version="1" />
+  <node deviation="0.0240416305603" id="996" lat="20.9552924" lon="105.9790235" version="1" />
+  <node deviation="0.022627416998" id="997" lat="20.9552823" lon="105.9790028" version="1" />
+  <node deviation="0.0197989898732" id="998" lat="20.955273" lon="105.9789821" version="1" />
+  <node deviation="0.0197989898732" id="999" lat="20.9552634" lon="105.9789597" version="1" />
+  <node deviation="0.0197989898732" id="1000" lat="20.9552546" lon="105.9789371" version="1" />
+  <node deviation="0.0197989898732" id="1001" lat="20.9552454" lon="105.9789156" version="1" />
+  <node deviation="0.0197989898732" id="1002" lat="20.9552377" lon="105.9789004" version="1" />
+  <node deviation="0.0197989898732" id="1003" lat="20.9552368" lon="105.9789" version="1" />
+  <way id="21" version="1" visible="true">
+    <nd ref="917" />
+    <nd ref="918" />
+    <nd ref="919" />
+    <nd ref="920" />
+    <nd ref="921" />
+    <nd ref="922" />
+    <nd ref="923" />
+    <nd ref="924" />
+    <nd ref="925" />
+    <nd ref="926" />
+    <nd ref="927" />
+    <nd ref="928" />
+    <nd ref="929" />
+    <nd ref="930" />
+    <nd ref="931" />
+    <nd ref="932" />
+    <nd ref="933" />
+    <nd ref="934" />
+    <nd ref="935" />
+    <nd ref="936" />
+    <nd ref="937" />
+    <nd ref="938" />
+    <nd ref="939" />
+    <nd ref="940" />
+    <nd ref="941" />
+    <nd ref="942" />
+    <nd ref="943" />
+    <nd ref="944" />
+    <nd ref="945" />
+    <nd ref="946" />
+    <nd ref="947" />
+    <nd ref="948" />
+    <nd ref="949" />
+    <nd ref="950" />
+    <nd ref="951" />
+    <nd ref="952" />
+    <nd ref="953" />
+    <nd ref="954" />
+    <nd ref="955" />
+    <nd ref="956" />
+    <nd ref="957" />
+    <nd ref="958" />
+    <nd ref="959" />
+    <nd ref="960" />
+    <nd ref="961" />
+    <nd ref="962" />
+    <nd ref="963" />
+    <nd ref="964" />
+    <nd ref="965" />
+    <nd ref="966" />
+    <nd ref="967" />
+    <nd ref="968" />
+    <nd ref="969" />
+    <nd ref="970" />
+    <nd ref="971" />
+    <nd ref="972" />
+    <nd ref="973" />
+    <nd ref="974" />
+    <nd ref="975" />
+    <nd ref="976" />
+    <nd ref="977" />
+    <nd ref="978" />
+    <nd ref="979" />
+    <nd ref="980" />
+    <nd ref="981" />
+    <nd ref="982" />
+    <nd ref="983" />
+    <nd ref="984" />
+    <nd ref="985" />
+    <nd ref="986" />
+    <nd ref="987" />
+    <nd ref="988" />
+    <nd ref="989" />
+    <nd ref="990" />
+    <nd ref="991" />
+    <nd ref="992" />
+    <nd ref="993" />
+    <nd ref="994" />
+    <nd ref="995" />
+    <nd ref="996" />
+    <nd ref="997" />
+    <nd ref="998" />
+    <nd ref="999" />
+    <nd ref="1000" />
+    <nd ref="1001" />
+    <nd ref="1002" />
+    <nd ref="1003" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0197989898732" id="1004" lat="20.9552476" lon="105.978892" version="1" />
+  <node deviation="0.0197989898732" id="1005" lat="20.9552476" lon="105.9788919" version="1" />
+  <node deviation="0.0197989898732" id="1006" lat="20.9552488" lon="105.9788921" version="1" />
+  <node deviation="0.0197989898732" id="1007" lat="20.9552721" lon="105.9788795" version="1" />
+  <node deviation="0.0197989898732" id="1008" lat="20.9552938" lon="105.9788692" version="1" />
+  <node deviation="0.0197989898732" id="1009" lat="20.955316" lon="105.9788583" version="1" />
+  <node deviation="0.0197989898732" id="1010" lat="20.9553389" lon="105.978848" version="1" />
+  <node deviation="0.0240416305603" id="1011" lat="20.955361" lon="105.9788376" version="1" />
+  <node deviation="0.022627416998" id="1012" lat="20.9553836" lon="105.978827" version="1" />
+  <node deviation="0.022627416998" id="1013" lat="20.9554055" lon="105.9788161" version="1" />
+  <node deviation="0.0268700576851" id="1014" lat="20.9554277" lon="105.9788058" version="1" />
+  <node deviation="0.0254558441227" id="1015" lat="20.9554495" lon="105.9787951" version="1" />
+  <node deviation="0.022627416998" id="1016" lat="20.9554713" lon="105.9787844" version="1" />
+  <node deviation="0.0212132034356" id="1017" lat="20.9554933" lon="105.9787738" version="1" />
+  <node deviation="0.0212132034356" id="1018" lat="20.9555139" lon="105.978763" version="1" />
+  <node deviation="0.0254558441227" id="1019" lat="20.9555259" lon="105.9787581" version="1" />
+  <node deviation="0.0212132034356" id="1020" lat="20.9555261" lon="105.9787582" version="1" />
+  <way id="22" version="1" visible="true">
+    <nd ref="1004" />
+    <nd ref="1005" />
+    <nd ref="1006" />
+    <nd ref="1007" />
+    <nd ref="1008" />
+    <nd ref="1009" />
+    <nd ref="1010" />
+    <nd ref="1011" />
+    <nd ref="1012" />
+    <nd ref="1013" />
+    <nd ref="1014" />
+    <nd ref="1015" />
+    <nd ref="1016" />
+    <nd ref="1017" />
+    <nd ref="1018" />
+    <nd ref="1019" />
+    <nd ref="1020" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0197989898732" id="1021" lat="20.955237" lon="105.9789008" version="1" />
+  <node deviation="0.0197989898732" id="1022" lat="20.955237" lon="105.9789007" version="1" />
+  <node deviation="0.0197989898732" id="1023" lat="20.9552356" lon="105.9788974" version="1" />
+  <node deviation="0.0197989898732" id="1024" lat="20.9552274" lon="105.9788766" version="1" />
+  <node deviation="0.0197989898732" id="1025" lat="20.9552177" lon="105.978854" version="1" />
+  <node deviation="0.0197989898732" id="1026" lat="20.955208" lon="105.9788306" version="1" />
+  <node deviation="0.0197989898732" id="1027" lat="20.9551975" lon="105.9788079" version="1" />
+  <node deviation="0.022627416998" id="1028" lat="20.9551878" lon="105.978785" version="1" />
+  <node deviation="0.0212132034356" id="1029" lat="20.9551782" lon="105.9787618" version="1" />
+  <node deviation="0.0212132034356" id="1030" lat="20.9551681" lon="105.9787399" version="1" />
+  <node deviation="0.0212132034356" id="1031" lat="20.9551583" lon="105.9787178" version="1" />
+  <node deviation="0.0268700576851" id="1032" lat="20.9551493" lon="105.9786947" version="1" />
+  <node deviation="0.0282842712475" id="1033" lat="20.9551395" lon="105.9786716" version="1" />
+  <node deviation="0.0268700576851" id="1034" lat="20.9551299" lon="105.9786489" version="1" />
+  <node deviation="0.0282842712475" id="1035" lat="20.9551205" lon="105.9786267" version="1" />
+  <node deviation="0.0494974746831" id="1036" lat="20.9551116" lon="105.9786043" version="1" />
+  <node deviation="0.0424264068712" id="1037" lat="20.9551016" lon="105.9785805" version="1" />
+  <node deviation="0.0367695526217" id="1038" lat="20.9550912" lon="105.9785571" version="1" />
+  <node deviation="0.0353553390593" id="1039" lat="20.9550817" lon="105.9785337" version="1" />
+  <node deviation="0.0353553390593" id="1040" lat="20.9550715" lon="105.9785102" version="1" />
+  <node deviation="0.033941125497" id="1041" lat="20.9550613" lon="105.9784872" version="1" />
+  <node deviation="0.0311126983722" id="1042" lat="20.9550513" lon="105.9784642" version="1" />
+  <node deviation="0.0311126983722" id="1043" lat="20.9550413" lon="105.9784415" version="1" />
+  <node deviation="0.0282842712475" id="1044" lat="20.9550319" lon="105.9784185" version="1" />
+  <node deviation="0.0325269119346" id="1045" lat="20.9550228" lon="105.9783957" version="1" />
+  <node deviation="0.0311126983722" id="1046" lat="20.9550133" lon="105.9783728" version="1" />
+  <node deviation="0.0296984848098" id="1047" lat="20.9550031" lon="105.9783493" version="1" />
+  <node deviation="0.0282842712475" id="1048" lat="20.9549932" lon="105.9783256" version="1" />
+  <node deviation="0.0296984848098" id="1049" lat="20.9549829" lon="105.9783021" version="1" />
+  <node deviation="0.0311126983722" id="1050" lat="20.9549728" lon="105.9782789" version="1" />
+  <node deviation="0.0311126983722" id="1051" lat="20.9549624" lon="105.9782553" version="1" />
+  <node deviation="0.0311126983722" id="1052" lat="20.9549527" lon="105.9782311" version="1" />
+  <node deviation="0.022627416998" id="1053" lat="20.9549428" lon="105.9782083" version="1" />
+  <node deviation="0.0197989898732" id="1054" lat="20.9549336" lon="105.9781858" version="1" />
+  <node deviation="0.0197989898732" id="1055" lat="20.9549242" lon="105.9781629" version="1" />
+  <node deviation="0.0197989898732" id="1056" lat="20.9549143" lon="105.9781397" version="1" />
+  <node deviation="0.0212132034356" id="1057" lat="20.9549037" lon="105.9781162" version="1" />
+  <node deviation="0.0311126983722" id="1058" lat="20.9548941" lon="105.9780932" version="1" />
+  <node deviation="0.0311126983722" id="1059" lat="20.9548839" lon="105.9780703" version="1" />
+  <node deviation="0.0296984848098" id="1060" lat="20.9548739" lon="105.978047" version="1" />
+  <node deviation="0.0282842712475" id="1061" lat="20.9548642" lon="105.9780236" version="1" />
+  <node deviation="0.033941125497" id="1062" lat="20.9548496" lon="105.9779884" version="1" />
+  <node deviation="0.033941125497" id="1063" lat="20.9548403" lon="105.9779651" version="1" />
+  <node deviation="0.0325269119346" id="1064" lat="20.9548307" lon="105.9779419" version="1" />
+  <node deviation="0.0311126983722" id="1065" lat="20.9548206" lon="105.9779191" version="1" />
+  <node deviation="0.0311126983722" id="1066" lat="20.9548106" lon="105.9778963" version="1" />
+  <node deviation="0.0296984848098" id="1067" lat="20.9548008" lon="105.9778732" version="1" />
+  <node deviation="0.0311126983722" id="1068" lat="20.9547906" lon="105.9778501" version="1" />
+  <node deviation="0.0367695526217" id="1069" lat="20.9547804" lon="105.9778266" version="1" />
+  <node deviation="0.033941125497" id="1070" lat="20.9547703" lon="105.9778031" version="1" />
+  <node deviation="0.0325269119346" id="1071" lat="20.9547612" lon="105.9777804" version="1" />
+  <node deviation="0.0353553390593" id="1072" lat="20.9547516" lon="105.9777582" version="1" />
+  <node deviation="0.0395979797464" id="1073" lat="20.9547427" lon="105.9777358" version="1" />
+  <node deviation="0.0438406204336" id="1074" lat="20.9547334" lon="105.9777136" version="1" />
+  <node deviation="0.0452548339959" id="1075" lat="20.9547235" lon="105.9776909" version="1" />
+  <node deviation="0.0395979797464" id="1076" lat="20.9547136" lon="105.9776681" version="1" />
+  <node deviation="0.0353553390593" id="1077" lat="20.9547036" lon="105.9776447" version="1" />
+  <node deviation="0.033941125497" id="1078" lat="20.9546941" lon="105.9776219" version="1" />
+  <node deviation="0.0311126983722" id="1079" lat="20.9546845" lon="105.977599" version="1" />
+  <node deviation="0.033941125497" id="1080" lat="20.9546746" lon="105.9775754" version="1" />
+  <node deviation="0.0296984848098" id="1081" lat="20.9546648" lon="105.9775522" version="1" />
+  <node deviation="0.0325269119346" id="1082" lat="20.9546556" lon="105.9775297" version="1" />
+  <node deviation="0.0254558441227" id="1083" lat="20.954646" lon="105.977507" version="1" />
+  <node deviation="0.0197989898732" id="1084" lat="20.954636" lon="105.9774833" version="1" />
+  <node deviation="0.0212132034356" id="1085" lat="20.9546254" lon="105.9774595" version="1" />
+  <node deviation="0.0197989898732" id="1086" lat="20.9546158" lon="105.9774375" version="1" />
+  <node deviation="0.0197989898732" id="1087" lat="20.9546133" lon="105.9774319" version="1" />
+  <node deviation="0.0197989898732" id="1088" lat="20.9546132" lon="105.977432" version="1" />
+  <node deviation="0.0197989898732" id="1089" lat="20.9546132" lon="105.9774319" version="1" />
+  <way id="23" version="1" visible="true">
+    <nd ref="1021" />
+    <nd ref="1022" />
+    <nd ref="1023" />
+    <nd ref="1024" />
+    <nd ref="1025" />
+    <nd ref="1026" />
+    <nd ref="1027" />
+    <nd ref="1028" />
+    <nd ref="1029" />
+    <nd ref="1030" />
+    <nd ref="1031" />
+    <nd ref="1032" />
+    <nd ref="1033" />
+    <nd ref="1034" />
+    <nd ref="1035" />
+    <nd ref="1036" />
+    <nd ref="1037" />
+    <nd ref="1038" />
+    <nd ref="1039" />
+    <nd ref="1040" />
+    <nd ref="1041" />
+    <nd ref="1042" />
+    <nd ref="1043" />
+    <nd ref="1044" />
+    <nd ref="1045" />
+    <nd ref="1046" />
+    <nd ref="1047" />
+    <nd ref="1048" />
+    <nd ref="1049" />
+    <nd ref="1050" />
+    <nd ref="1051" />
+    <nd ref="1052" />
+    <nd ref="1053" />
+    <nd ref="1054" />
+    <nd ref="1055" />
+    <nd ref="1056" />
+    <nd ref="1057" />
+    <nd ref="1058" />
+    <nd ref="1059" />
+    <nd ref="1060" />
+    <nd ref="1061" />
+    <nd ref="1062" />
+    <nd ref="1063" />
+    <nd ref="1064" />
+    <nd ref="1065" />
+    <nd ref="1066" />
+    <nd ref="1067" />
+    <nd ref="1068" />
+    <nd ref="1069" />
+    <nd ref="1070" />
+    <nd ref="1071" />
+    <nd ref="1072" />
+    <nd ref="1073" />
+    <nd ref="1074" />
+    <nd ref="1075" />
+    <nd ref="1076" />
+    <nd ref="1077" />
+    <nd ref="1078" />
+    <nd ref="1079" />
+    <nd ref="1080" />
+    <nd ref="1081" />
+    <nd ref="1082" />
+    <nd ref="1083" />
+    <nd ref="1084" />
+    <nd ref="1085" />
+    <nd ref="1086" />
+    <nd ref="1087" />
+    <nd ref="1088" />
+    <nd ref="1089" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0254558441227" id="1090" lat="20.9542148" lon="105.9723645" version="1" />
+  <node deviation="0.0254558441227" id="1091" lat="20.9542148" lon="105.9723649" version="1" />
+  <node deviation="0.0240416305603" id="1092" lat="20.9542149" lon="105.9723649" version="1" />
+  <node deviation="0.0240416305603" id="1093" lat="20.9542152" lon="105.9723647" version="1" />
+  <node deviation="0.0240416305603" id="1094" lat="20.9542147" lon="105.9723648" version="1" />
+  <node deviation="0.0240416305603" id="1095" lat="20.9542148" lon="105.972365" version="1" />
+  <node deviation="0.0240416305603" id="1096" lat="20.9542148" lon="105.9723651" version="1" />
+  <node deviation="0.0240416305603" id="1097" lat="20.9542147" lon="105.9723649" version="1" />
+  <node deviation="0.022627416998" id="1098" lat="20.9542147" lon="105.9723648" version="1" />
+  <node deviation="0.022627416998" id="1099" lat="20.9542147" lon="105.9723644" version="1" />
+  <node deviation="0.022627416998" id="1100" lat="20.9542147" lon="105.9723651" version="1" />
+  <node deviation="0.022627416998" id="1101" lat="20.9542148" lon="105.9723652" version="1" />
+  <node deviation="0.022627416998" id="1102" lat="20.9542148" lon="105.9723653" version="1" />
+  <node deviation="0.022627416998" id="1103" lat="20.9542148" lon="105.9723654" version="1" />
+  <node deviation="0.0212132034356" id="1104" lat="20.9542147" lon="105.972365" version="1" />
+  <node deviation="0.0240416305603" id="1105" lat="20.9542237" lon="105.9723612" version="1" />
+  <node deviation="0.0212132034356" id="1106" lat="20.9542522" lon="105.9723473" version="1" />
+  <node deviation="0.0212132034356" id="1107" lat="20.9542982" lon="105.9723255" version="1" />
+  <node deviation="0.0197989898732" id="1108" lat="20.9543602" lon="105.9722956" version="1" />
+  <node deviation="0.0212132034356" id="1109" lat="20.9544299" lon="105.9722616" version="1" />
+  <node deviation="0.0212132034356" id="1110" lat="20.9545407" lon="105.9722095" version="1" />
+  <node deviation="0.0212132034356" id="1111" lat="20.9546141" lon="105.9721724" version="1" />
+  <node deviation="0.0212132034356" id="1112" lat="20.9546887" lon="105.972138" version="1" />
+  <node deviation="0.0212132034356" id="1113" lat="20.9547654" lon="105.9721025" version="1" />
+  <node deviation="0.0212132034356" id="1114" lat="20.954844" lon="105.9720652" version="1" />
+  <node deviation="0.0197989898732" id="1115" lat="20.9549235" lon="105.9720263" version="1" />
+  <node deviation="0.0197989898732" id="1116" lat="20.9550019" lon="105.9719875" version="1" />
+  <node deviation="0.0197989898732" id="1117" lat="20.955079" lon="105.9719508" version="1" />
+  <node deviation="0.022627416998" id="1118" lat="20.9551594" lon="105.971913" version="1" />
+  <node deviation="0.0240416305603" id="1119" lat="20.9552398" lon="105.9718734" version="1" />
+  <node deviation="0.0254558441227" id="1120" lat="20.9553198" lon="105.9718342" version="1" />
+  <node deviation="0.0254558441227" id="1121" lat="20.9554008" lon="105.9717956" version="1" />
+  <node deviation="0.0240416305603" id="1122" lat="20.9554827" lon="105.9717574" version="1" />
+  <node deviation="0.0240416305603" id="1123" lat="20.9555618" lon="105.9717211" version="1" />
+  <node deviation="0.0240416305603" id="1124" lat="20.95564" lon="105.9716855" version="1" />
+  <node deviation="0.022627416998" id="1125" lat="20.9557111" lon="105.9716534" version="1" />
+  <node deviation="0.0240416305603" id="1126" lat="20.9557792" lon="105.971621" version="1" />
+  <node deviation="0.022627416998" id="1127" lat="20.9558512" lon="105.9715866" version="1" />
+  <node deviation="0.0212132034356" id="1128" lat="20.9559246" lon="105.9715525" version="1" />
+  <node deviation="0.0240416305603" id="1129" lat="20.9560001" lon="105.9715144" version="1" />
+  <node deviation="0.0212132034356" id="1130" lat="20.9560826" lon="105.971472" version="1" />
+  <node deviation="0.022627416998" id="1131" lat="20.9561691" lon="105.9714304" version="1" />
+  <node deviation="0.0212132034356" id="1132" lat="20.9562563" lon="105.9713901" version="1" />
+  <node deviation="0.022627416998" id="1133" lat="20.9563422" lon="105.9713504" version="1" />
+  <node deviation="0.022627416998" id="1134" lat="20.9564276" lon="105.9713074" version="1" />
+  <node deviation="0.022627416998" id="1135" lat="20.9565136" lon="105.9712643" version="1" />
+  <node deviation="0.022627416998" id="1136" lat="20.9566021" lon="105.9712231" version="1" />
+  <node deviation="0.022627416998" id="1137" lat="20.9566934" lon="105.9711808" version="1" />
+  <node deviation="0.0212132034356" id="1138" lat="20.9567854" lon="105.9711354" version="1" />
+  <node deviation="0.0212132034356" id="1139" lat="20.9568779" lon="105.9710883" version="1" />
+  <node deviation="0.0212132034356" id="1140" lat="20.9569735" lon="105.9710423" version="1" />
+  <node deviation="0.0212132034356" id="1141" lat="20.9570708" lon="105.9709959" version="1" />
+  <node deviation="0.0212132034356" id="1142" lat="20.9571689" lon="105.9709479" version="1" />
+  <node deviation="0.0212132034356" id="1143" lat="20.9572661" lon="105.9709012" version="1" />
+  <node deviation="0.0197989898732" id="1144" lat="20.9573627" lon="105.9708538" version="1" />
+  <node deviation="0.0212132034356" id="1145" lat="20.9574593" lon="105.970807" version="1" />
+  <node deviation="0.0212132034356" id="1146" lat="20.9575558" lon="105.9707595" version="1" />
+  <node deviation="0.0197989898732" id="1147" lat="20.9576534" lon="105.970711" version="1" />
+  <node deviation="0.0212132034356" id="1148" lat="20.9577527" lon="105.9706636" version="1" />
+  <node deviation="0.0212132034356" id="1149" lat="20.9578524" lon="105.9706171" version="1" />
+  <node deviation="0.0197989898732" id="1150" lat="20.9579529" lon="105.97057" version="1" />
+  <node deviation="0.0197989898732" id="1151" lat="20.9580539" lon="105.9705201" version="1" />
+  <node deviation="0.0212132034356" id="1152" lat="20.9581543" lon="105.9704715" version="1" />
+  <node deviation="0.0212132034356" id="1153" lat="20.9582483" lon="105.9704243" version="1" />
+  <node deviation="0.0212132034356" id="1154" lat="20.9583216" lon="105.9703887" version="1" />
+  <node deviation="0.0197989898732" id="1155" lat="20.9583767" lon="105.9703621" version="1" />
+  <node deviation="0.0197989898732" id="1156" lat="20.9584295" lon="105.9703335" version="1" />
+  <node deviation="0.0212132034356" id="1157" lat="20.9584844" lon="105.9703083" version="1" />
+  <node deviation="0.0197989898732" id="1158" lat="20.9585298" lon="105.9702815" version="1" />
+  <node deviation="0.0197989898732" id="1159" lat="20.9585587" lon="105.9702504" version="1" />
+  <node deviation="0.0197989898732" id="1160" lat="20.9585743" lon="105.9702251" version="1" />
+  <node deviation="0.0197989898732" id="1161" lat="20.9585759" lon="105.9701907" version="1" />
+  <node deviation="0.0197989898732" id="1162" lat="20.9585561" lon="105.9701428" version="1" />
+  <node deviation="0.0197989898732" id="1163" lat="20.9585168" lon="105.9700533" version="1" />
+  <node deviation="0.0197989898732" id="1164" lat="20.9584862" lon="105.9699826" version="1" />
+  <node deviation="0.0197989898732" id="1165" lat="20.9584515" lon="105.9699068" version="1" />
+  <node deviation="0.0197989898732" id="1166" lat="20.9584154" lon="105.9698272" version="1" />
+  <node deviation="0.0197989898732" id="1167" lat="20.9583806" lon="105.9697443" version="1" />
+  <node deviation="0.0197989898732" id="1168" lat="20.958346" lon="105.969658" version="1" />
+  <node deviation="0.0197989898732" id="1169" lat="20.958308" lon="105.9695692" version="1" />
+  <node deviation="0.0197989898732" id="1170" lat="20.958269" lon="105.9694776" version="1" />
+  <node deviation="0.0197989898732" id="1171" lat="20.9582319" lon="105.9693834" version="1" />
+  <node deviation="0.0197989898732" id="1172" lat="20.9581936" lon="105.9692889" version="1" />
+  <node deviation="0.0197989898732" id="1173" lat="20.9581552" lon="105.9691945" version="1" />
+  <node deviation="0.0197989898732" id="1174" lat="20.9581151" lon="105.9690998" version="1" />
+  <node deviation="0.0197989898732" id="1175" lat="20.9580784" lon="105.969008" version="1" />
+  <node deviation="0.0212132034356" id="1176" lat="20.958045" lon="105.9689235" version="1" />
+  <node deviation="0.0212132034356" id="1177" lat="20.9580109" lon="105.9688378" version="1" />
+  <node deviation="0.0212132034356" id="1178" lat="20.957971" lon="105.9687475" version="1" />
+  <node deviation="0.0212132034356" id="1179" lat="20.9579318" lon="105.968652" version="1" />
+  <node deviation="0.0212132034356" id="1180" lat="20.9578911" lon="105.9685539" version="1" />
+  <node deviation="0.0212132034356" id="1181" lat="20.9578497" lon="105.9684579" version="1" />
+  <node deviation="0.0212132034356" id="1182" lat="20.9578104" lon="105.9683704" version="1" />
+  <node deviation="0.0212132034356" id="1183" lat="20.9577793" lon="105.9683009" version="1" />
+  <node deviation="0.0197989898732" id="1184" lat="20.9577527" lon="105.9682543" version="1" />
+  <node deviation="0.0197989898732" id="1185" lat="20.9577223" lon="105.9682239" version="1" />
+  <node deviation="0.0197989898732" id="1186" lat="20.957673" lon="105.9682173" version="1" />
+  <node deviation="0.0197989898732" id="1187" lat="20.9576087" lon="105.9682434" version="1" />
+  <node deviation="0.0197989898732" id="1188" lat="20.9575334" lon="105.9682789" version="1" />
+  <node deviation="0.0197989898732" id="1189" lat="20.9574483" lon="105.9683187" version="1" />
+  <node deviation="0.0197989898732" id="1190" lat="20.9573573" lon="105.968362" version="1" />
+  <node deviation="0.0197989898732" id="1191" lat="20.9572615" lon="105.9684077" version="1" />
+  <node deviation="0.0197989898732" id="1192" lat="20.9571645" lon="105.9684559" version="1" />
+  <node deviation="0.0197989898732" id="1193" lat="20.9570663" lon="105.9685034" version="1" />
+  <node deviation="0.0197989898732" id="1194" lat="20.9569671" lon="105.96855" version="1" />
+  <node deviation="0.0197989898732" id="1195" lat="20.9568683" lon="105.968601" version="1" />
+  <node deviation="0.0197989898732" id="1196" lat="20.9567676" lon="105.9686507" version="1" />
+  <node deviation="0.0197989898732" id="1197" lat="20.9566652" lon="105.9686991" version="1" />
+  <node deviation="0.0197989898732" id="1198" lat="20.9565661" lon="105.9687466" version="1" />
+  <node deviation="0.0197989898732" id="1199" lat="20.9564729" lon="105.9687921" version="1" />
+  <node deviation="0.0197989898732" id="1200" lat="20.9563873" lon="105.9688327" version="1" />
+  <node deviation="0.0197989898732" id="1201" lat="20.9563182" lon="105.9688633" version="1" />
+  <node deviation="0.0197989898732" id="1202" lat="20.9562502" lon="105.9688895" version="1" />
+  <node deviation="0.0197989898732" id="1203" lat="20.9561711" lon="105.9689188" version="1" />
+  <node deviation="0.022627416998" id="1204" lat="20.9560818" lon="105.9689522" version="1" />
+  <node deviation="0.022627416998" id="1205" lat="20.9559878" lon="105.9689879" version="1" />
+  <node deviation="0.0268700576851" id="1206" lat="20.9558924" lon="105.9690245" version="1" />
+  <node deviation="0.022627416998" id="1207" lat="20.9557991" lon="105.9690602" version="1" />
+  <node deviation="0.022627416998" id="1208" lat="20.9557086" lon="105.9690939" version="1" />
+  <node deviation="0.022627416998" id="1209" lat="20.9556226" lon="105.9691273" version="1" />
+  <node deviation="0.022627416998" id="1210" lat="20.9555363" lon="105.9691601" version="1" />
+  <node deviation="0.0240416305603" id="1211" lat="20.955447" lon="105.9691934" version="1" />
+  <node deviation="0.0282842712475" id="1212" lat="20.9553558" lon="105.969228" version="1" />
+  <node deviation="0.033941125497" id="1213" lat="20.9552147" lon="105.9692812" version="1" />
+  <node deviation="0.033941125497" id="1214" lat="20.9551175" lon="105.9693178" version="1" />
+  <node deviation="0.0311126983722" id="1215" lat="20.9550183" lon="105.9693555" version="1" />
+  <node deviation="0.0509116882454" id="1216" lat="20.9549192" lon="105.969393" version="1" />
+  <node deviation="0.0424264068712" id="1217" lat="20.9548202" lon="105.9694308" version="1" />
+  <node deviation="0.0551543289326" id="1218" lat="20.954721" lon="105.9694688" version="1" />
+  <node deviation="0.0438406204336" id="1219" lat="20.9546219" lon="105.9695056" version="1" />
+  <node deviation="0.0523259018078" id="1220" lat="20.9545245" lon="105.9695432" version="1" />
+  <node deviation="0.0438406204336" id="1221" lat="20.954428" lon="105.9695797" version="1" />
+  <node deviation="0.0395979797464" id="1222" lat="20.9543323" lon="105.9696152" version="1" />
+  <node deviation="0.0509116882454" id="1223" lat="20.9542385" lon="105.9696512" version="1" />
+  <node deviation="0.0367695526217" id="1224" lat="20.9541445" lon="105.9696868" version="1" />
+  <node deviation="0.0494974746831" id="1225" lat="20.9540504" lon="105.969721" version="1" />
+  <node deviation="0.0494974746831" id="1226" lat="20.9539576" lon="105.9697566" version="1" />
+  <node deviation="0.0395979797464" id="1227" lat="20.9538645" lon="105.9697914" version="1" />
+  <node deviation="0.0410121933088" id="1228" lat="20.9537725" lon="105.9698277" version="1" />
+  <node deviation="0.060811183182" id="1229" lat="20.9536835" lon="105.9698613" version="1" />
+  <node deviation="0.0395979797464" id="1230" lat="20.9535962" lon="105.9698947" version="1" />
+  <node deviation="0.0395979797464" id="1231" lat="20.9535142" lon="105.9699257" version="1" />
+  <node deviation="0.0480832611207" id="1232" lat="20.9534429" lon="105.9699599" version="1" />
+  <node deviation="0.0311126983722" id="1233" lat="20.9533951" lon="105.970016" version="1" />
+  <node deviation="0.0268700576851" id="1234" lat="20.9533933" lon="105.9700806" version="1" />
+  <node deviation="0.0254558441227" id="1235" lat="20.9534225" lon="105.9701517" version="1" />
+  <node deviation="0.022627416998" id="1236" lat="20.9534594" lon="105.9702357" version="1" />
+  <node deviation="0.0212132034356" id="1237" lat="20.9534998" lon="105.9703292" version="1" />
+  <node deviation="0.022627416998" id="1238" lat="20.9535419" lon="105.970428" version="1" />
+  <node deviation="0.0622253967444" id="1239" lat="20.9535839" lon="105.9705279" version="1" />
+  <node deviation="0.0466690475583" id="1240" lat="20.9536268" lon="105.9706267" version="1" />
+  <node deviation="0.0438406204336" id="1241" lat="20.9536684" lon="105.970725" version="1" />
+  <node deviation="0.0622253967444" id="1242" lat="20.9537118" lon="105.9708245" version="1" />
+  <node deviation="0.0424264068712" id="1243" lat="20.9537545" lon="105.970926" version="1" />
+  <node deviation="0.0282842712475" id="1244" lat="20.9537966" lon="105.9710251" version="1" />
+  <node deviation="0.0311126983722" id="1245" lat="20.9538373" lon="105.9711235" version="1" />
+  <node deviation="0.0296984848098" id="1246" lat="20.9538811" lon="105.9712232" version="1" />
+  <node deviation="0.0254558441227" id="1247" lat="20.9539249" lon="105.9713266" version="1" />
+  <node deviation="0.0268700576851" id="1248" lat="20.95397" lon="105.9714329" version="1" />
+  <node deviation="0.0296984848098" id="1249" lat="20.954016" lon="105.9715405" version="1" />
+  <node deviation="0.0268700576851" id="1250" lat="20.9540618" lon="105.97165" version="1" />
+  <node deviation="0.0268700576851" id="1251" lat="20.9541086" lon="105.9717607" version="1" />
+  <node deviation="0.0311126983722" id="1252" lat="20.9541538" lon="105.9718707" version="1" />
+  <node deviation="0.0296984848098" id="1253" lat="20.9541999" lon="105.9719793" version="1" />
+  <node deviation="0.0296984848098" id="1254" lat="20.9542448" lon="105.9720829" version="1" />
+  <node deviation="0.0240416305603" id="1255" lat="20.9542823" lon="105.9721722" version="1" />
+  <node deviation="0.0197989898732" id="1256" lat="20.9543158" lon="105.9722524" version="1" />
+  <node deviation="0.0197989898732" id="1257" lat="20.9543479" lon="105.9723273" version="1" />
+  <way id="24" version="1" visible="true">
+    <nd ref="1090" />
+    <nd ref="1091" />
+    <nd ref="1092" />
+    <nd ref="1093" />
+    <nd ref="1094" />
+    <nd ref="1095" />
+    <nd ref="1096" />
+    <nd ref="1097" />
+    <nd ref="1098" />
+    <nd ref="1099" />
+    <nd ref="1100" />
+    <nd ref="1101" />
+    <nd ref="1102" />
+    <nd ref="1103" />
+    <nd ref="1104" />
+    <nd ref="1105" />
+    <nd ref="1106" />
+    <nd ref="1107" />
+    <nd ref="1108" />
+    <nd ref="1109" />
+    <nd ref="1110" />
+    <nd ref="1111" />
+    <nd ref="1112" />
+    <nd ref="1113" />
+    <nd ref="1114" />
+    <nd ref="1115" />
+    <nd ref="1116" />
+    <nd ref="1117" />
+    <nd ref="1118" />
+    <nd ref="1119" />
+    <nd ref="1120" />
+    <nd ref="1121" />
+    <nd ref="1122" />
+    <nd ref="1123" />
+    <nd ref="1124" />
+    <nd ref="1125" />
+    <nd ref="1126" />
+    <nd ref="1127" />
+    <nd ref="1128" />
+    <nd ref="1129" />
+    <nd ref="1130" />
+    <nd ref="1131" />
+    <nd ref="1132" />
+    <nd ref="1133" />
+    <nd ref="1134" />
+    <nd ref="1135" />
+    <nd ref="1136" />
+    <nd ref="1137" />
+    <nd ref="1138" />
+    <nd ref="1139" />
+    <nd ref="1140" />
+    <nd ref="1141" />
+    <nd ref="1142" />
+    <nd ref="1143" />
+    <nd ref="1144" />
+    <nd ref="1145" />
+    <nd ref="1146" />
+    <nd ref="1147" />
+    <nd ref="1148" />
+    <nd ref="1149" />
+    <nd ref="1150" />
+    <nd ref="1151" />
+    <nd ref="1152" />
+    <nd ref="1153" />
+    <nd ref="1154" />
+    <nd ref="1155" />
+    <nd ref="1156" />
+    <nd ref="1157" />
+    <nd ref="1158" />
+    <nd ref="1159" />
+    <nd ref="1160" />
+    <nd ref="1161" />
+    <nd ref="1162" />
+    <nd ref="1163" />
+    <nd ref="1164" />
+    <nd ref="1165" />
+    <nd ref="1166" />
+    <nd ref="1167" />
+    <nd ref="1168" />
+    <nd ref="1169" />
+    <nd ref="1170" />
+    <nd ref="1171" />
+    <nd ref="1172" />
+    <nd ref="1173" />
+    <nd ref="1174" />
+    <nd ref="1175" />
+    <nd ref="1176" />
+    <nd ref="1177" />
+    <nd ref="1178" />
+    <nd ref="1179" />
+    <nd ref="1180" />
+    <nd ref="1181" />
+    <nd ref="1182" />
+    <nd ref="1183" />
+    <nd ref="1184" />
+    <nd ref="1185" />
+    <nd ref="1186" />
+    <nd ref="1187" />
+    <nd ref="1188" />
+    <nd ref="1189" />
+    <nd ref="1190" />
+    <nd ref="1191" />
+    <nd ref="1192" />
+    <nd ref="1193" />
+    <nd ref="1194" />
+    <nd ref="1195" />
+    <nd ref="1196" />
+    <nd ref="1197" />
+    <nd ref="1198" />
+    <nd ref="1199" />
+    <nd ref="1200" />
+    <nd ref="1201" />
+    <nd ref="1202" />
+    <nd ref="1203" />
+    <nd ref="1204" />
+    <nd ref="1205" />
+    <nd ref="1206" />
+    <nd ref="1207" />
+    <nd ref="1208" />
+    <nd ref="1209" />
+    <nd ref="1210" />
+    <nd ref="1211" />
+    <nd ref="1212" />
+    <nd ref="1213" />
+    <nd ref="1214" />
+    <nd ref="1215" />
+    <nd ref="1216" />
+    <nd ref="1217" />
+    <nd ref="1218" />
+    <nd ref="1219" />
+    <nd ref="1220" />
+    <nd ref="1221" />
+    <nd ref="1222" />
+    <nd ref="1223" />
+    <nd ref="1224" />
+    <nd ref="1225" />
+    <nd ref="1226" />
+    <nd ref="1227" />
+    <nd ref="1228" />
+    <nd ref="1229" />
+    <nd ref="1230" />
+    <nd ref="1231" />
+    <nd ref="1232" />
+    <nd ref="1233" />
+    <nd ref="1234" />
+    <nd ref="1235" />
+    <nd ref="1236" />
+    <nd ref="1237" />
+    <nd ref="1238" />
+    <nd ref="1239" />
+    <nd ref="1240" />
+    <nd ref="1241" />
+    <nd ref="1242" />
+    <nd ref="1243" />
+    <nd ref="1244" />
+    <nd ref="1245" />
+    <nd ref="1246" />
+    <nd ref="1247" />
+    <nd ref="1248" />
+    <nd ref="1249" />
+    <nd ref="1250" />
+    <nd ref="1251" />
+    <nd ref="1252" />
+    <nd ref="1253" />
+    <nd ref="1254" />
+    <nd ref="1255" />
+    <nd ref="1256" />
+    <nd ref="1257" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0240416305603" id="1258" lat="20.9537926" lon="105.970991" version="1" />
+  <node deviation="0.0212132034356" id="1259" lat="20.9537925" lon="105.9709915" version="1" />
+  <node deviation="0.0212132034356" id="1260" lat="20.9537927" lon="105.9709917" version="1" />
+  <node deviation="0.022627416998" id="1261" lat="20.9538103" lon="105.9709829" version="1" />
+  <node deviation="0.0254558441227" id="1262" lat="20.9538543" lon="105.9709603" version="1" />
+  <node deviation="0.0254558441227" id="1263" lat="20.9539201" lon="105.9709287" version="1" />
+  <node deviation="0.0268700576851" id="1264" lat="20.9539969" lon="105.9708918" version="1" />
+  <node deviation="0.0268700576851" id="1265" lat="20.9540783" lon="105.9708534" version="1" />
+  <node deviation="0.0268700576851" id="1266" lat="20.9541626" lon="105.9708125" version="1" />
+  <node deviation="0.0268700576851" id="1267" lat="20.9542476" lon="105.9707715" version="1" />
+  <node deviation="0.0254558441227" id="1268" lat="20.9543334" lon="105.9707297" version="1" />
+  <node deviation="0.0268700576851" id="1269" lat="20.9544211" lon="105.9706878" version="1" />
+  <node deviation="0.0268700576851" id="1270" lat="20.9545093" lon="105.9706437" version="1" />
+  <node deviation="0.0268700576851" id="1271" lat="20.9545997" lon="105.9706017" version="1" />
+  <node deviation="0.0268700576851" id="1272" lat="20.9546891" lon="105.9705594" version="1" />
+  <node deviation="0.0268700576851" id="1273" lat="20.9547781" lon="105.9705165" version="1" />
+  <node deviation="0.0240416305603" id="1274" lat="20.9548669" lon="105.9704732" version="1" />
+  <node deviation="0.0268700576851" id="1275" lat="20.9549564" lon="105.9704293" version="1" />
+  <node deviation="0.0240416305603" id="1276" lat="20.9550495" lon="105.970385" version="1" />
+  <node deviation="0.0296984848098" id="1277" lat="20.9551457" lon="105.970338" version="1" />
+  <node deviation="0.0240416305603" id="1278" lat="20.9552443" lon="105.9702901" version="1" />
+  <node deviation="0.0282842712475" id="1279" lat="20.9553454" lon="105.9702413" version="1" />
+  <node deviation="0.0268700576851" id="1280" lat="20.9554484" lon="105.9701924" version="1" />
+  <node deviation="0.0268700576851" id="1281" lat="20.9555508" lon="105.9701416" version="1" />
+  <node deviation="0.0268700576851" id="1282" lat="20.9556487" lon="105.9700954" version="1" />
+  <node deviation="0.022627416998" id="1283" lat="20.9557347" lon="105.9700523" version="1" />
+  <node deviation="0.0240416305603" id="1284" lat="20.9558017" lon="105.9700174" version="1" />
+  <node deviation="0.0197989898732" id="1285" lat="20.9558506" lon="105.9699763" version="1" />
+  <node deviation="0.022627416998" id="1286" lat="20.9558713" lon="105.9699149" version="1" />
+  <node deviation="0.0197989898732" id="1287" lat="20.9558495" lon="105.9698394" version="1" />
+  <node deviation="0.0240416305603" id="1288" lat="20.9557914" lon="105.9697037" version="1" />
+  <node deviation="0.0212132034356" id="1289" lat="20.9557486" lon="105.9696041" version="1" />
+  <node deviation="0.0197989898732" id="1290" lat="20.955706" lon="105.9695044" version="1" />
+  <node deviation="0.0268700576851" id="1291" lat="20.9556641" lon="105.9694059" version="1" />
+  <node deviation="0.0240416305603" id="1292" lat="20.9556259" lon="105.9693155" version="1" />
+  <node deviation="0.022627416998" id="1293" lat="20.9555906" lon="105.9692324" version="1" />
+  <way id="25" version="1" visible="true">
+    <nd ref="1258" />
+    <nd ref="1259" />
+    <nd ref="1260" />
+    <nd ref="1261" />
+    <nd ref="1262" />
+    <nd ref="1263" />
+    <nd ref="1264" />
+    <nd ref="1265" />
+    <nd ref="1266" />
+    <nd ref="1267" />
+    <nd ref="1268" />
+    <nd ref="1269" />
+    <nd ref="1270" />
+    <nd ref="1271" />
+    <nd ref="1272" />
+    <nd ref="1273" />
+    <nd ref="1274" />
+    <nd ref="1275" />
+    <nd ref="1276" />
+    <nd ref="1277" />
+    <nd ref="1278" />
+    <nd ref="1279" />
+    <nd ref="1280" />
+    <nd ref="1281" />
+    <nd ref="1282" />
+    <nd ref="1283" />
+    <nd ref="1284" />
+    <nd ref="1285" />
+    <nd ref="1286" />
+    <nd ref="1287" />
+    <nd ref="1288" />
+    <nd ref="1289" />
+    <nd ref="1290" />
+    <nd ref="1291" />
+    <nd ref="1292" />
+    <nd ref="1293" />
+    <tag k="highway" v="service" />
+  </way>
+  <node deviation="0.0197989898732" id="1294" lat="20.9557113" lon="105.9696079" version="1" />
+  <node deviation="0.0197989898732" id="1295" lat="20.9557111" lon="105.9696083" version="1" />
+  <node deviation="0.0197989898732" id="1296" lat="20.9557107" lon="105.9696081" version="1" />
+  <node deviation="0.0197989898732" id="1297" lat="20.9556977" lon="105.9696142" version="1" />
+  <node deviation="0.0197989898732" id="1298" lat="20.9556631" lon="105.969632" version="1" />
+  <node deviation="0.0254558441227" id="1299" lat="20.9556092" lon="105.9696574" version="1" />
+  <node deviation="0.0268700576851" id="1300" lat="20.9555429" lon="105.9696894" version="1" />
+  <node deviation="0.0282842712475" id="1301" lat="20.9554699" lon="105.9697242" version="1" />
+  <node deviation="0.0282842712475" id="1302" lat="20.9553924" lon="105.9697611" version="1" />
+  <node deviation="0.0311126983722" id="1303" lat="20.9553103" lon="105.9698005" version="1" />
+  <node deviation="0.0296984848098" id="1304" lat="20.9552246" lon="105.969842" version="1" />
+  <node deviation="0.0282842712475" id="1305" lat="20.9551358" lon="105.969884" version="1" />
+  <node deviation="0.0353553390593" id="1306" lat="20.9550449" lon="105.9699282" version="1" />
+  <node deviation="0.0367695526217" id="1307" lat="20.9549528" lon="105.9699735" version="1" />
+  <node deviation="0.0367695526217" id="1308" lat="20.9548618" lon="105.9700176" version="1" />
+  <node deviation="0.033941125497" id="1309" lat="20.9547704" lon="105.9700621" version="1" />
+  <node deviation="0.033941125497" id="1310" lat="20.954678" lon="105.9701061" version="1" />
+  <node deviation="0.0325269119346" id="1311" lat="20.9545853" lon="105.9701506" version="1" />
+  <node deviation="0.0367695526217" id="1312" lat="20.954493" lon="105.9701943" version="1" />
+  <node deviation="0.0311126983722" id="1313" lat="20.954403" lon="105.9702384" version="1" />
+  <node deviation="0.0395979797464" id="1314" lat="20.9543145" lon="105.9702812" version="1" />
+  <node deviation="0.0325269119346" id="1315" lat="20.9542265" lon="105.970324" version="1" />
+  <node deviation="0.0424264068712" id="1316" lat="20.9541389" lon="105.9703657" version="1" />
+  <node deviation="0.0367695526217" id="1317" lat="20.9540062" lon="105.970429" version="1" />
+  <node deviation="0.0353553390593" id="1318" lat="20.9539182" lon="105.9704732" version="1" />
+  <node deviation="0.0537401153702" id="1319" lat="20.9538314" lon="105.9705141" version="1" />
+  <node deviation="0.0480832611207" id="1320" lat="20.953757" lon="105.9705494" version="1" />
+  <node deviation="0.0282842712475" id="1321" lat="20.9536993" lon="105.9705771" version="1" />
+  <node deviation="0.0282842712475" id="1322" lat="20.953659" lon="105.9705973" version="1" />
+  <node deviation="0.0254558441227" id="1323" lat="20.9536371" lon="105.9706065" version="1" />
+  <node deviation="0.0296984848098" id="1324" lat="20.9536316" lon="105.9706091" version="1" />
+  <way id="26" version="1" visible="true">
+    <nd ref="1294" />
+    <nd ref="1295" />
+    <nd ref="1296" />
+    <nd ref="1297" />
+    <nd ref="1298" />
+    <nd ref="1299" />
+    <nd ref="1300" />
+    <nd ref="1301" />
+    <nd ref="1302" />
+    <nd ref="1303" />
+    <nd ref="1304" />
+    <nd ref="1305" />
+    <nd ref="1306" />
+    <nd ref="1307" />
+    <nd ref="1308" />
+    <nd ref="1309" />
+    <nd ref="1310" />
+    <nd ref="1311" />
+    <nd ref="1312" />
+    <nd ref="1313" />
+    <nd ref="1314" />
+    <nd ref="1315" />
+    <nd ref="1316" />
+    <nd ref="1317" />
+    <nd ref="1318" />
+    <nd ref="1319" />
+    <nd ref="1320" />
+    <nd ref="1321" />
+    <nd ref="1322" />
+    <nd ref="1323" />
+    <nd ref="1324" />
+    <tag k="highway" v="service" />
+  </way>
+</osm>

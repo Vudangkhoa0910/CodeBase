@@ -1,0 +1,16 @@
+std_msgs/Header header
+cargobot_msgs/MotionControl motion_control
+float32 ai_linear_x
+float32 ai_angular_z
+float32 ap_linear_x
+float32 ap_angular_z
+float32 joy_linear_x
+float32 joy_angular_z 
+float32 cmd_linear_x
+float32 cmd_angular_z
+float32 threshold_linear_above 
+float32 threshold_linear_below 
+float32 threshold_angular_above 
+float32 threshold_angular_below 
+bool linear_limit_flag
+bool angular_limit_flag

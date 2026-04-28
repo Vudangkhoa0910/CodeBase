@@ -1,0 +1,63 @@
+mqtt_bridge_bulldog:
+  ros__parameters:
+    mqtt:
+      client:
+        protocol: 4      # MQTTv311
+      account:
+        username: "alphaasimov2024"
+        password: "gvB3DtGfus6U"
+      connection:
+        host: 103.81.84.43
+        port: 1883
+        keepalive: 60
+    private_path: device/001
+    serializer: msgpack:dumps
+    deserializer: msgpack:loads
+    bridge:
+      # RECEIVE FROM SERVER
+      - factory: mqtt_bridge.bridge:MqttToRosBridge
+        msg_type: cargobot_msgs.msg:ServerCommand
+        topic_from: server_cmd
+        topic_to: /server_cmd
+      - factory: mqtt_bridge.bridge:MqttToRosBridge
+        msg_type: cargobot_msgs.msg:JoystickControl
+        topic_from: joystick_control
+        topic_to: /joystick_control    
+      # SEND TO SERVER
+      - factory: mqtt_bridge.bridge:RosToMqttBridge
+        msg_type: cargobot_msgs.msg:RobotStatus
+        topic_from: /robot_status
+        topic_to: robot_status
+        frequency: "1"          # native 2Hz → cap at 1Hz; status changes rarely
+        will:
+          payload:
+            robot_name: "bulldog01_5f899b_ros2"
+            version_name: "embedded_test"
+            status: "0"
+          qos: "0"
+          retain: "true"
+      - factory: mqtt_bridge.bridge:RosToMqttBridge
+        msg_type: sensor_msgs.msg:CompressedImage
+        topic_from: /routed_map/compressed
+        topic_to: routed_map
+        frequency: "3"
+      - factory: mqtt_bridge.bridge:RosToMqttBridge
+        msg_type: cargobot_msgs.msg:GlobalPath
+        topic_from: /global_path_gps
+        topic_to: global_path_gps
+        frequency: "1"
+      - factory: mqtt_bridge.bridge:RosToMqttBridge
+        msg_type: cargobot_msgs.msg:Safety
+        topic_from: /safety_limit_speed
+        topic_to: safety
+        frequency: "2"        # reduced from 10Hz; tele display only needs ~2Hz refresh
+      - factory: mqtt_bridge.bridge:RosToMqttBridge
+        msg_type: cargobot_msgs.msg:LaneFollowing
+        topic_from: /lane_follow_cmd
+        topic_to: lane_follow_cmd
+        frequency: "1"
+      - factory: mqtt_bridge.bridge:RosToMqttBridge
+        msg_type: sensor_msgs.msg:LaserScan
+        topic_from: /scan_multi
+        topic_to: scan_multi
+        frequency: "1"    # reduced from 2Hz — LaserScan 360 beams×4B=~1.5KB/msg; 1Hz = ~130MB/day vs 10Hz ROS1=~1.3GB/day

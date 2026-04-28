@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>  <!-- ← Thêm schema validation cho ROS2 -->
+<package format="3">  <!-- ← Thay đổi từ format="2" (ROS1) sang format="3" (ROS2) -->
+  <name>sensor_fusion</name>  <!-- ← Đổi tên từ sensor_fusion để phân biệt với package ROS1 gốc -->
+  <version>0.0.0</version>  <!-- ← Giữ nguyên version -->
+  <description>The sensor_fusion package converted to ROS2</description>  <!-- ← Cập nhật mô tả để chỉ rõ đây là version ROS2 -->
+    <!-- One maintainer tag required, multiple allowed, one person per tag -->
+  <maintainer email="doanmanhtran1995@gmail.com">Tran Doan Manh</maintainer>  <!-- ← Cập nhật từ loq@todo.todo sang thông tin thực tế -->
+
+    <!-- One license tag required, multiple allowed, one license per tag -->
+  <license>MIT</license>  <!-- ← Thay đổi từ TODO sang MIT license cụ thể -->
+
+    <!-- Build tool dependencies -->
+  <buildtool_depend>ament_cmake</buildtool_depend>        <!-- ← Thay thế catkin trong ROS1 -->
+  <buildtool_depend>ament_cmake_python</buildtool_depend>  <!-- ← Thêm để hỗ trợ Python node (tương đương catkin_python_setup() trong ROS1) -->
+
+    <!-- ROS2 dependencies (converted from ROS1) -->
+  <depend>rclcpp</depend>              <!-- ← Thay thế roscpp trong ROS1 (C++ client library) -->
+  <depend>rclpy</depend>               <!-- ← Thay thế rospy trong ROS1 (Python client library) -->
+  <depend>sensor_msgs</depend>         <!-- ← Giữ nguyên từ ROS1 (message types không thay đổi) -->
+  <depend>nav_msgs</depend>            <!-- ← Giữ nguyên từ ROS1 (message types không thay đổi) -->
+  <depend>geometry_msgs</depend>       <!-- ← Giữ nguyên từ ROS1 (message types không thay đổi) -->
+  <depend>std_msgs</depend>            <!-- ← Giữ nguyên từ ROS1 (message types không thay đổi) -->
+  <depend>tf2</depend>                 <!-- ← Thay thế tf trong ROS1 (TF2 core library) -->
+  <depend>tf2_ros</depend>             <!-- ← Thay thế tf trong ROS1 (TF2 ROS integration) -->
+  <depend>tf2_geometry_msgs</depend>   <!-- ← Thay thế tf trong ROS1 (TF2 geometry message support) -->
+
+  <!-- System dependencies (unchanged from ROS1) -->
+  <build_depend>libeigen3-dev</build_depend>  <!-- ← Giữ nguyên từ ROS1 (system library, không phụ thuộc ROS) -->
+  <exec_depend>libeigen3-dev</exec_depend>    <!-- ← Giữ nguyên từ ROS1 (system library, không phụ thuộc ROS) -->
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <!-- The export tag contains other, unspecified, tags -->
+  <export>
+    <!-- Other tools can request additional information be placed here -->
+    <build_type>ament_cmake</build_type>  <!-- ← Thay thế catkin trong ROS1 (chỉ định build system) -->
+  </export>
+</package>
+

@@ -1,0 +1,10 @@
+safety_directly:
+  ros__parameters:
+    channel: can0
+    sonar:
+      A: left
+      B: front_left
+      C: front_up
+      D: front_right
+      E: right
+      F: back

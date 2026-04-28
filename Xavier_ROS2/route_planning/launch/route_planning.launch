@@ -1,0 +1,5 @@
+<launch>
+<node name = "route_planning" pkg = "route_planning" type="route_planner_v2.py" output="screen">
+<param name="file_osm" value="$(find route_planning)/osm/map.osm" />
+</node>
+</launch>

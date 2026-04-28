@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>lane_keep_assist</name>
+  <version>1.0.0</version>
+  <description>
+    Lane Keep Assist (LKA) — correction-only offset layer fused on top of SUMTN
+    behaviour-cloning AI. Provides right-edge lateral tracking via EgoLanesLite
+    + bulldog overlay, with guarded fusion (deadband / confidence / turn-aware
+    mask / EMA / slew-rate limit) so the servo never fights the primary AI.
+  </description>
+
+  <maintainer email="khoa.vu@alphaasimov.com">khoavd</maintainer>
+  <license>MIT</license>
+
+  <!-- Build tool -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <!-- Build dependencies -->
+  <build_depend>rclpy</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>geometry_msgs</build_depend>
+  <build_depend>cargobot_msgs</build_depend>
+
+  <!-- Exec dependencies -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>cargobot_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <!-- onnxruntime is installed system-wide on Xavier (not apt-managed) → no rosdep -->
+  <exec_depend>ros2launch</exec_depend>
+  <exec_depend>behaviour_cloning_ros2</exec_depend>
+
+  <!-- Test dependencies -->
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+  <test_depend>ament_cmake_pytest</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

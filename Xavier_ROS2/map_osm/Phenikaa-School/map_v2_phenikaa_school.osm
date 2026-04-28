@@ -1,0 +1,1412 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version='0.6' generator='JOSM'>
+  <bounds minlat='21.0461347' minlon='105.7280445' maxlat='21.050981' maxlon='105.7330227' origin='CGImap 0.8.8 (2645260 spike-08.openstreetmap.org)' />
+  <node id='-138477' action='modify' visible='true' lat='21.04795959183' lon='105.72986304492' />
+  <node id='-138488' action='modify' visible='true' lat='21.04810478665' lon='105.72986101973' />
+  <node id='-138489' action='modify' visible='true' lat='21.0488432373' lon='105.72966992587' />
+  <node id='-138490' action='modify' visible='true' lat='21.04895838618' lon='105.7295599553' />
+  <node id='-138491' action='modify' visible='true' lat='21.04899343147' lon='105.72881161898' />
+  <node id='-138492' action='modify' visible='true' lat='21.04892834735' lon='105.72874992818' />
+  <node id='-138493' action='modify' visible='true' lat='21.04843520902' lon='105.7287579748' />
+  <node id='-138523' action='modify' visible='true' lat='21.0480897609' lon='105.72949558228' />
+  <node id='-138546' action='modify' visible='true' lat='21.04822994284' lon='105.72915494174' />
+  <node id='-138586' action='modify' visible='true' lat='21.04857038416' lon='105.7287874791' />
+  <node id='-138613' action='modify' visible='true' lat='21.04870055269' lon='105.72876333922' />
+  <node id='-138654' action='modify' visible='true' lat='21.04859791982' lon='105.72971284121' />
+  <node id='-138706' action='modify' visible='true' lat='21.048522828' lon='105.7298613926' />
+  <node id='-138707' action='modify' visible='true' lat='21.04853033228' lon='105.72999715537' />
+  <node id='-138708' action='modify' visible='true' lat='21.04861293927' lon='105.72999447316' />
+  <node id='-138709' action='modify' visible='true' lat='21.04887077291' lon='105.72998642653' />
+  <node id='-138710' action='modify' visible='true' lat='21.048988425' lon='105.73005616397' />
+  <node id='-138711' action='modify' visible='true' lat='21.04895588294' lon='105.7306301567' />
+  <node id='-138712' action='modify' visible='true' lat='21.04885575348' lon='105.73080450028' />
+  <node id='-138713' action='modify' visible='true' lat='21.04865299112' lon='105.73096543283' />
+  <node id='-138714' action='modify' visible='true' lat='21.04847526093' lon='105.73106735677' />
+  <node id='-138715' action='modify' visible='true' lat='21.04799213411' lon='105.73134362429' />
+  <node id='-138716' action='modify' visible='true' lat='21.04788199099' lon='105.73124170035' />
+  <node id='-138717' action='modify' visible='true' lat='21.04825998181' lon='105.72999715537' />
+  <node id='-138718' action='modify' visible='true' lat='21.04814232914' lon='105.73012858361' />
+  <node id='-138719' action='modify' visible='true' lat='21.04809852227' lon='105.73024928302' />
+  <node id='-138720' action='modify' visible='true' lat='21.04788324136' lon='105.7303203629' />
+  <node id='-138769' action='modify' visible='true' lat='21.04794331944' lon='105.73026671872' />
+  <node id='-138774' action='modify' visible='true' lat='21.04782441614' lon='105.73062211007' />
+  <node id='-138775' action='modify' visible='true' lat='21.04782942265' lon='105.73094933957' />
+  <node id='-138776' action='modify' visible='true' lat='21.04813481939' lon='105.73095470399' />
+  <node id='-138777' action='modify' visible='true' lat='21.04825497532' lon='105.73095470399' />
+  <node id='-138778' action='modify' visible='true' lat='21.04827780279' lon='105.73118026982' />
+  <node id='-138792' action='modify' visible='true' lat='21.04899217985' lon='105.73038339347' />
+  <node id='-138834' action='modify' visible='true' lat='21.04818488437' lon='105.7300373885' />
+  <node id='-138861' action='modify' visible='true' lat='21.04800214712' lon='105.73094933957' />
+  <node id='-138876' action='modify' visible='true' lat='21.04843520902' lon='105.72999983758' />
+  <node id='-138898' action='modify' visible='true' lat='21.04874060452' lon='105.72999179095' />
+  <node id='848467149' timestamp='2018-11-19T13:33:33Z' uid='625303' user='TuanIfan' visible='true' version='3' changeset='64657338' lat='21.0400592' lon='105.7233247' />
+  <node id='4908786965' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0505435' lon='105.7315664' />
+  <node id='4908786966' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0504572' lon='105.7315181' />
+  <node id='4908786967' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0500078' lon='105.7310903' />
+  <node id='4908786968' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0496011' lon='105.7307188' />
+  <node id='4908786969' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0494033' lon='105.7306142' />
+  <node id='4908786970' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.049561' lon='105.7302494' />
+  <node id='4908786971' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0497757' lon='105.7298994' />
+  <node id='4908786972' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0499333' lon='105.7297206' />
+  <node id='4908786973' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732' lat='21.0505236' lon='105.729303' />
+  <node id='4908786974' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732' lat='21.0513258' lon='105.7292959' />
+  <node id='4908786975' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0513859' lon='105.7297133' />
+  <node id='4908786976' action='delete' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0490796' lon='105.7287329' />
+  <node id='4908786977' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0494746' lon='105.7297519' />
+  <node id='4908786978' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0498521' lon='105.7297175' />
+  <node id='4908786979' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0498713' lon='105.7287278' />
+  <node id='4908786980' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732' lat='21.0501919' lon='105.7297151' />
+  <node id='4908786981' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732' lat='21.0501967' lon='105.7287164' />
+  <node id='4908786982' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732' lat='21.0505173' lon='105.7297213' />
+  <node id='4908786983' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732' lat='21.050521' lon='105.7291363' />
+  <node id='4908786984' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732' lat='21.0513483' lon='105.7291324' />
+  <node id='4908786985' timestamp='2018-06-19T07:33:17Z' uid='7795594' user='apurva2' visible='true' version='2' changeset='59967826' lat='21.0513445' lon='105.7287139' />
+  <node id='4908786986' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0495773' lon='105.7297224' />
+  <node id='4908786987' timestamp='2017-06-11T11:19:55Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0490917' lon='105.7298619' />
+  <node id='4908786988' action='delete' timestamp='2017-06-11T11:19:56Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0490766' lon='105.728451' />
+  <node id='4908786989' action='delete' timestamp='2017-06-11T11:19:56Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0491768' lon='105.7283598' />
+  <node id='4908786990' action='delete' timestamp='2017-06-11T11:19:56Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0494872' lon='105.7284349' />
+  <node id='4908786991' timestamp='2017-06-11T11:19:56Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0495072' lon='105.7287353' />
+  <node id='4908786992' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732' lat='21.0505122' lon='105.7287152' />
+  <node id='4908786993' timestamp='2017-06-11T11:19:56Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0507488' lon='105.7283974' />
+  <node id='4908786994' timestamp='2017-06-11T11:19:56Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0509791' lon='105.7282633' />
+  <node id='4908786995' timestamp='2017-06-11T11:19:56Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.0513445' lon='105.7283974' />
+  <node id='4908786998' timestamp='2017-06-11T11:19:56Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142' lat='21.051705' lon='105.7297117' />
+  <node id='4908787101' timestamp='2018-11-19T13:33:33Z' uid='625303' user='TuanIfan' visible='true' version='2' changeset='64657338' lat='21.0400156' lon='105.7238692' />
+  <node id='5295138345' timestamp='2021-02-25T06:23:19Z' uid='11691953' user='ItsLouisAnderson' visible='true' version='3' changeset='99949681' lat='21.0432189' lon='105.7298556' />
+  <node id='5301676616' timestamp='2018-06-27T00:59:16Z' uid='7795594' user='apurva2' visible='true' version='2' changeset='60197113' lat='21.0443457' lon='105.7298665' />
+  <node id='5301687229' timestamp='2017-12-24T06:34:55Z' uid='7297944' user='TMT51' visible='true' version='1' changeset='54878757' lat='21.0460245' lon='105.7284438' />
+  <node id='5301687231' timestamp='2017-12-24T06:34:55Z' uid='7297944' user='TMT51' visible='true' version='1' changeset='54878757' lat='21.0462228' lon='105.7286014' />
+  <node id='5301687232' timestamp='2017-12-24T06:34:55Z' uid='7297944' user='TMT51' visible='true' version='1' changeset='54878757' lat='21.0462228' lon='105.7298582' />
+  <node id='5301687234' timestamp='2017-12-24T06:34:55Z' uid='7297944' user='TMT51' visible='true' version='1' changeset='54878757' lat='21.0457546' lon='105.7298578' />
+  <node id='5301687235' timestamp='2017-12-24T06:34:55Z' uid='7297944' user='TMT51' visible='true' version='1' changeset='54878757' lat='21.0452825' lon='105.7303815' />
+  <node id='5301687236' timestamp='2017-12-24T06:34:55Z' uid='7297944' user='TMT51' visible='true' version='1' changeset='54878757' lat='21.0457546' lon='105.7303826' />
+  <node id='5689916900' timestamp='2018-06-19T07:47:57Z' uid='7795594' user='apurva2' visible='true' version='2' changeset='59968275' lat='21.0489183' lon='105.7339025' />
+  <node id='5689916904' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.04989' lon='105.7337836' />
+  <node id='5689916912' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.0506781' lon='105.7334411' />
+  <node id='5689916913' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.0505369' lon='105.732916' />
+  <node id='5689916915' timestamp='2022-10-17T17:00:45Z' uid='474183' user='ratrun' visible='true' version='2' changeset='127683958' lat='21.0508705' lon='105.7321223' />
+  <node id='5689916916' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.0510738' lon='105.7326733' />
+  <node id='5689916918' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.0506105' lon='105.7328778' />
+  <node id='5689916919' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.0503777' lon='105.7329985' />
+  <node id='5689916920' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.0503677' lon='105.7331997' />
+  <node id='5689917021' timestamp='2018-06-19T07:33:17Z' uid='7795594' user='apurva2' visible='true' version='2' changeset='59967826' lat='21.0501024' lon='105.7333928' />
+  <node id='5689917022' timestamp='2018-06-19T07:33:17Z' uid='7795594' user='apurva2' visible='true' version='2' changeset='59967826' lat='21.0498373' lon='105.7334079' />
+  <node id='5689917023' timestamp='2018-06-19T07:47:57Z' uid='7795594' user='apurva2' visible='true' version='2' changeset='59968275' lat='21.0490485' lon='105.7328751' />
+  <node id='5689917024' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.0496618' lon='105.7331353' />
+  <node id='5689917025' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.0497469' lon='105.7332909' />
+  <node id='5689917026' timestamp='2019-04-21T07:26:42Z' uid='4240913' user='Corban8' visible='true' version='2' changeset='69417958' lat='21.0500794' lon='105.734771' />
+  <node id='5689917027' timestamp='2018-06-14T07:56:13Z' uid='7671600' user='Ramanyam' visible='true' version='1' changeset='59835551' lat='21.0498596' lon='105.7334599' />
+  <node id='5701340352' timestamp='2022-05-04T08:08:54Z' uid='14519322' user='GrabVN_Ngaan' visible='true' version='4' changeset='120529991' lat='21.0536836' lon='105.7302148'>
+    <tag k='access' v='no' />
+    <tag k='barrier' v='gate' />
+  </node>
+  <node id='5701488103' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503602' lon='105.7311773' />
+  <node id='5701488104' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503414' lon='105.7310808' />
+  <node id='5701488105' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503302' lon='105.7309923' />
+  <node id='5701488106' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503777' lon='105.7309467' />
+  <node id='5701488107' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503537' lon='105.7308524' />
+  <node id='5701488108' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0504728' lon='105.730779' />
+  <node id='5701488109' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503865' lon='105.7308286' />
+  <node id='5701488110' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0502238' lon='105.7309467' />
+  <node id='5701488111' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0502188' lon='105.7310365' />
+  <node id='5701488112' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0500739' lon='105.7311533' />
+  <node id='5701488113' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0495191' lon='105.7320209' />
+  <node id='5701488114' timestamp='2018-06-19T07:33:10Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0497532' lon='105.7318291' />
+  <node id='5701499029' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0512889' lon='105.7287687' />
+  <node id='5701499030' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732' lat='21.0505176' lon='105.7287956' />
+  <node id='5701499053' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.050036' lon='105.730079' />
+  <node id='5701499054' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0499684' lon='105.7300186' />
+  <node id='5701499055' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.050802' lon='105.7305631' />
+  <node id='5701499056' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0509422' lon='105.7306959' />
+  <node id='5701499057' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0508173' lon='105.7308354' />
+  <node id='5701499058' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0506919' lon='105.7310928' />
+  <node id='5701499059' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0506756' lon='105.7309131' />
+  <node id='5701499060' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0507569' lon='105.7310151' />
+  <node id='5701499061' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0506931' lon='105.7307093' />
+  <node id='5701499062' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0509084' lon='105.7309279' />
+  <node id='5701499063' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0508371' lon='105.7310405' />
+  <node id='5701499064' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0496518' lon='105.7307651' />
+  <node id='5701499065' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0499371' lon='105.7303297' />
+  <node id='5701499066' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0500523' lon='105.7301165' />
+  <node id='5701499067' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.049813' lon='105.7309123' />
+  <node id='5701499068' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0501274' lon='105.7305041' />
+  <node id='5701499069' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503527' lon='105.7301179' />
+  <node id='5701499070' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0497419' lon='105.73118' />
+  <node id='5701499071' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.04991' lon='105.7310009' />
+  <node id='5701499072' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0498283' lon='105.7317835' />
+  <node id='5701499073' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0499134' lon='105.7316762' />
+  <node id='5701499074' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0499709' lon='105.7316239' />
+  <node id='5701499075' timestamp='2018-06-19T07:33:11Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0502138' lon='105.7319994' />
+  <node id='5701499076' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0504015' lon='105.7322864' />
+  <node id='5701499077' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503865' lon='105.7324393' />
+  <node id='5701499078' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503059' lon='105.7325402' />
+  <node id='5701499079' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0508058' lon='105.7329489' />
+  <node id='5701499080' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0508058' lon='105.7331313' />
+  <node id='5701499081' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0508859' lon='105.7333137' />
+  <node id='5701499082' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0508729' lon='105.7333846' />
+  <node id='5701499088' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0506717' lon='105.7334174' />
+  <node id='5701499100' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0510333' lon='105.7325636' />
+  <node id='5701499226' timestamp='2018-06-19T07:33:12Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0501687' lon='105.7323012' />
+  <node id='5701499227' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0502939' lon='105.7324755' />
+  <node id='5701499228' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503014' lon='105.7325238' />
+  <node id='5701499229' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0503402' lon='105.7326646' />
+  <node id='5701499230' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0504402' lon='105.7329661' />
+  <node id='5701499231' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.050623' lon='105.7324594' />
+  <node id='5701499232' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0509489' lon='105.7323347' />
+  <node id='5701499238' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0512501' lon='105.7310848' />
+  <node id='5701499252' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0513114' lon='105.7299703' />
+  <node id='5701499253' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0508733' lon='105.7303995' />
+  <node id='5701499260' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0513602' lon='105.7312229' />
+  <node id='5701499261' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0511612' lon='105.7310513' />
+  <node id='5701499262' timestamp='2018-06-19T07:33:13Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826' lat='21.0509434' lon='105.7311881' />
+  <node id='5701545856' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0452841' lon='105.7298574' />
+  <node id='5701545858' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0465349' lon='105.7335103' />
+  <node id='5701545859' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0473813' lon='105.7318667' />
+  <node id='5701545860' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0476611' lon='105.7321525' />
+  <node id='5701545861' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0463236' lon='105.7337647' />
+  <node id='5701545862' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0461347' lon='105.728184' />
+  <node id='5701545864' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0462574' lon='105.7304044' />
+  <node id='5701545865' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0462273' lon='105.7318184' />
+  <node id='5701545866' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0461898' lon='105.7318506' />
+  <node id='5701545867' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0457509' lon='105.7318469' />
+  <node id='5701545868' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0467279' lon='105.7298728' />
+  <node id='5701545869' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0466884' lon='105.730423' />
+  <node id='5701545870' timestamp='2018-06-19T07:47:53Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0470727' lon='105.7298827' />
+  <node id='5701545871' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0494127' lon='105.7301608' />
+  <node id='5701545872' action='delete' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0492262' lon='105.7303727' />
+  <node id='5701545873' action='delete' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0491511' lon='105.7303995' />
+  <node id='5701545874' action='delete' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0489384' lon='105.7304504' />
+  <node id='5701545875' action='delete' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0490835' lon='105.7305631' />
+  <node id='5701545876' action='delete' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0492657' lon='105.730677' />
+  <node id='5701545877' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0496881' lon='105.731129' />
+  <node id='5701545878' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0498592' lon='105.7309545' />
+  <node id='5701545879' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0498182' lon='105.731471' />
+  <node id='5701545880' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0497632' lon='105.7313959' />
+  <node id='5701545881' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.049663' lon='105.7313101' />
+  <node id='5701545882' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0495679' lon='105.7312109' />
+  <node id='5701545883' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0495003' lon='105.7310902' />
+  <node id='5701545884' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0494327' lon='105.7310553' />
+  <node id='5701545885' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0493176' lon='105.7310164' />
+  <node id='5701545886' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0492838' lon='105.7309695' />
+  <node id='5701545887' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0493639' lon='105.7307361' />
+  <node id='5701545888' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0494249' lon='105.7306256' />
+  <node id='5701545889' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0496205' lon='105.7316843' />
+  <node id='5701545890' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0497782' lon='105.731589' />
+  <node id='5701545891' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.049837' lon='105.7315421' />
+  <node id='5701545892' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0498433' lon='105.7322824' />
+  <node id='5701545893' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0496718' lon='105.7320745' />
+  <node id='5701545894' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0495869' lon='105.7319653' />
+  <node id='5701545895' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0497732' lon='105.7324339' />
+  <node id='5701545896' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0498783' lon='105.732324' />
+  <node id='5701545897' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0494465' lon='105.732383' />
+  <node id='5701545898' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0497532' lon='105.7326794' />
+  <node id='5701545899' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0489734' lon='105.7317848' />
+  <node id='5701545900' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0492929' lon='105.7321937' />
+  <node id='5701545901' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0491962' lon='105.7322811' />
+  <node id='5701545902' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0493802' lon='105.7321148' />
+  <node id='5701545903' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0486683' lon='105.7336393' />
+  <node id='5701545909' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0485868' lon='105.7335535' />
+  <node id='5701545912' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0489119' lon='105.7334083' />
+  <node id='5701545913' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0474364' lon='105.7327652' />
+  <node id='5701545914' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0472719' lon='105.7330511' />
+  <node id='5701545915' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0481148' lon='105.7323763' />
+  <node id='5701545916' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.048212' lon='105.7325973' />
+  <node id='5701545917' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0480497' lon='105.7322972' />
+  <node id='5701545918' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0480247' lon='105.7321617' />
+  <node id='5701545919' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0479671' lon='105.732045' />
+  <node id='5701545920' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0478995' lon='105.7319659' />
+  <node id='5701546821' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0478279' lon='105.7319451' />
+  <node id='5701546822' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0482475' lon='105.7319739' />
+  <node id='5701546823' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0482049' lon='105.731872' />
+  <node id='5701546824' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0481098' lon='105.7317755' />
+  <node id='5701546825' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0479738' lon='105.7316918' />
+  <node id='5701546826' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0487794' lon='105.7316266' />
+  <node id='5701546827' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.048892' lon='105.7315582' />
+  <node id='5701546828' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0489659' lon='105.7314925' />
+  <node id='5701546829' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0489308' lon='105.7314268' />
+  <node id='5701546830' timestamp='2018-06-19T07:47:54Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0488683' lon='105.7314013' />
+  <node id='5701546831' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.048832' lon='105.7313597' />
+  <node id='5701546832' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0487318' lon='105.7311639' />
+  <node id='5701546833' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0487869' lon='105.7330763' />
+  <node id='5701546834' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.048842' lon='105.7332171' />
+  <node id='5701546835' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0489008' lon='105.7333566' />
+  <node id='5701546836' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0489271' lon='105.7334787' />
+  <node id='5701546837' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0489797' lon='105.7334813' />
+  <node id='5701546838' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0491411' lon='105.7334451' />
+  <node id='5701546839' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0491086' lon='105.7331192' />
+  <node id='5701546840' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0490939' lon='105.7328944' />
+  <node id='5701546841' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0476254' lon='105.7326646' />
+  <node id='5701546842' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0477409' lon='105.732544' />
+  <node id='5701546843' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='2' changeset='90234326' lat='21.0474612' lon='105.7331539' />
+  <node id='5701546844' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='2' changeset='90234326' lat='21.0473751' lon='105.7331219' />
+  <node id='5701546845' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0473087' lon='105.7330737' />
+  <node id='5701546846' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0471861' lon='105.7329985' />
+  <node id='5701546847' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0470486' lon='105.7328918' />
+  <node id='5701546849' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='2' changeset='90234326' lat='21.047524' lon='105.733083' />
+  <node id='5701546850' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='2' changeset='90234326' lat='21.0476091' lon='105.73302' />
+  <node id='5701546851' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0476605' lon='105.7329838' />
+  <node id='5701546852' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0477769' lon='105.7329047' />
+  <node id='5701546853' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0480712' lon='105.7327028' />
+  <node id='5701546854' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0479058' lon='105.7328108' />
+  <node id='5701546855' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0478732' lon='105.7327491' />
+  <node id='5701546856' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0478244' lon='105.732666' />
+  <node id='5701546857' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0475581' lon='105.7322769' />
+  <node id='5701546858' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.047663' lon='105.7324246' />
+  <node id='5701546859' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0477531' lon='105.7325627' />
+  <node id='5701546860' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0479301' lon='105.7324306' />
+  <node id='5701546864' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0471761' lon='105.7327384' />
+  <node id='5701546865' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0484978' lon='105.7334599' />
+  <node id='5701546866' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0481498' lon='105.7328671' />
+  <node id='5701546867' action='delete' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0491687' lon='105.7307214' />
+  <node id='5701546868' action='delete' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0489559' lon='105.7309601' />
+  <node id='5701546869' action='delete' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0486405' lon='105.7312471' />
+  <node id='5701546870' action='delete' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0482925' lon='105.7314214' />
+  <node id='5701546871' action='delete' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0480522' lon='105.7315555' />
+  <node id='5701546872' action='delete' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0478144' lon='105.7319686' />
+  <node id='5701546873' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0476867' lon='105.7321215' />
+  <node id='5701546874' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.047872' lon='105.7323199' />
+  <node id='5701546875' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0480522' lon='105.7326633' />
+  <node id='5701546876' timestamp='2021-06-11T11:16:41Z' uid='11659057' user='boll_shetty' visible='true' version='2' changeset='106210355' lat='21.0486717' lon='105.7324259' />
+  <node id='5701546877' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275' lat='21.0487431' lon='105.7326204' />
+  <node id='5701559465' action='modify' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359' lat='21.04830500066' lon='105.72878478651' />
+  <node id='5701559466' action='modify' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359' lat='21.04824247795' lon='105.72893772454' />
+  <node id='5701559467' action='modify' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359' lat='21.04811984225' lon='105.72929446442' />
+  <node id='5701559468' action='modify' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359' lat='21.04810732925' lon='105.72972352454' />
+  <node id='5701559469' action='delete' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359' lat='21.0482575' lon='105.7293346' />
+  <node id='5701559470' action='delete' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359' lat='21.0483977' lon='105.7293829' />
+  <node id='5701559471' action='delete' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359' lat='21.048658' lon='105.7294098' />
+  <node id='5701559472' action='delete' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359' lat='21.0488658' lon='105.72956' />
+  <node id='5701559473' action='delete' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359' lat='21.0490898' lon='105.7296885' />
+  <node id='5721473941' timestamp='2018-06-27T00:59:16Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='60197113' lat='21.0437854' lon='105.729856' />
+  <node id='5831317568' timestamp='2018-08-14T04:06:48Z' uid='7795534' user='marupally' visible='true' version='1' changeset='61644208' lat='21.0448105' lon='105.7298765' />
+  <node id='6065695782' timestamp='2018-11-19T13:33:35Z' uid='625303' user='TuanIfan' visible='true' version='2' changeset='64657338' lat='21.040024' lon='105.7236659' />
+  <node id='6073357128' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0469007' lon='105.7294875' />
+  <node id='6073357155' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.046713' lon='105.7290396' />
+  <node id='6073357156' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0464877' lon='105.7286614' />
+  <node id='6073357157' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0460045' lon='105.728015' />
+  <node id='6073357158' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.045579' lon='105.7276288' />
+  <node id='6073357159' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0451584' lon='105.7273391' />
+  <node id='6073357160' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0446352' lon='105.7270145' />
+  <node id='6073357161' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0442497' lon='105.7268697' />
+  <node id='6073357162' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0440745' lon='105.7268053' />
+  <node id='6073357163' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.043734' lon='105.7267302' />
+  <node id='6073357164' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0434674' lon='105.7266712' />
+  <node id='6073357165' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0431908' lon='105.7266457' />
+  <node id='6073357166' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0430669' lon='105.726631' />
+  <node id='6073357167' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0428404' lon='105.7265492' />
+  <node id='6073357168' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0401643' lon='105.7252885' />
+  <node id='6073357169' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0401968' lon='105.7252134' />
+  <node id='6073357170' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0402506' lon='105.7250579' />
+  <node id='6073357171' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0402694' lon='105.724972' />
+  <node id='6073357172' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0402819' lon='105.7248473' />
+  <node id='6073357173' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0402669' lon='105.7247239' />
+  <node id='6073357174' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0402469' lon='105.7246086' />
+  <node id='6073357175' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0401743' lon='105.7244369' />
+  <node id='6073357176' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0400825' lon='105.7242714' />
+  <node id='6073357178' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0401242' lon='105.7231334' />
+  <node id='6073357179' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0396799' lon='105.7231642' />
+  <node id='6073357180' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0396799' lon='105.7231911' />
+  <node id='6073357181' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0393394' lon='105.7232112' />
+  <node id='6073357182' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0393344' lon='105.723183' />
+  <node id='6073357183' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0383881' lon='105.7232152' />
+  <node id='6073357184' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.037796' lon='105.7214731' />
+  <node id='6073357185' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.03704' lon='105.7216716' />
+  <node id='6073357186' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0368648' lon='105.7216796' />
+  <node id='6073357187' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0355555' lon='105.7211995' />
+  <node id='6073357188' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0346817' lon='105.7205531' />
+  <node id='6073357189' timestamp='2018-11-19T13:33:23Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.034469' lon='105.7203466' />
+  <node id='6073357190' timestamp='2018-11-19T13:33:24Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0341986' lon='105.7201293' />
+  <node id='6073357191' timestamp='2018-11-19T13:33:24Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0341735' lon='105.720073' />
+  <node id='6073357192' timestamp='2018-11-19T13:33:24Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0341685' lon='105.7200435' />
+  <node id='6073357193' timestamp='2018-11-19T13:33:24Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0341886' lon='105.7199818' />
+  <node id='6073357194' timestamp='2018-11-19T13:33:24Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0344614' lon='105.7197994' />
+  <node id='6073357195' timestamp='2018-11-19T13:33:24Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0340384' lon='105.7190564' />
+  <node id='6073357196' timestamp='2018-11-19T13:33:24Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0340734' lon='105.718976' />
+  <node id='6073357197' timestamp='2018-11-19T13:33:24Z' uid='625303' user='TuanIfan' visible='true' version='1' changeset='64657338' lat='21.0341335' lon='105.7187507' />
+  <node id='6073357466' timestamp='2019-03-22T23:09:06Z' uid='201359' user='wambacher' visible='true' version='2' changeset='68430356' lat='21.0548916' lon='105.7281113' />
+  <node id='6352370464' timestamp='2019-03-21T14:23:38Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0349884' lon='105.7390137' />
+  <node id='6352370468' timestamp='2019-03-21T14:23:38Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.050539' lon='105.7286835' />
+  <node id='6352370472' timestamp='2019-03-21T14:23:38Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0431805' lon='105.733551' />
+  <node id='6352370487' timestamp='2019-03-21T14:23:38Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0407181' lon='105.734108' />
+  <node id='6352370495' action='modify' timestamp='2019-03-21T14:23:38Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0476758989' lon='105.72879895019' />
+  <node id='6352370512' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0368385' lon='105.7350006' />
+  <node id='6352370516' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0484161' lon='105.7279511' />
+  <node id='6352370519' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0464668' lon='105.7316132' />
+  <node id='6352370531' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0382366' lon='105.7335892' />
+  <node id='6352370535' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.035574' lon='105.7382584' />
+  <node id='6352370539' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0469074' lon='105.7297745' />
+  <node id='6352370543' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0446873' lon='105.7320786' />
+  <node id='6352370557' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0365067' lon='105.738472' />
+  <node id='6352370563' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0453548' lon='105.7326126' />
+  <node id='6352370571' timestamp='2019-03-21T14:23:39Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='68375320' lat='21.0529614' lon='105.7265625' />
+  <node id='7864331453' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326' lat='21.0488132' lon='105.7351041' />
+  <node id='7864331454' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326' lat='21.0480823' lon='105.7353455' />
+  <node id='7864331455' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326' lat='21.0473914' lon='105.7356244' />
+  <node id='7864331456' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326' lat='21.0473663' lon='105.7335591' />
+  <node id='7864331457' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326' lat='21.0476867' lon='105.733189' />
+  <node id='7864331458' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326' lat='21.0481023' lon='105.7329315' />
+  <node id='7864331459' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326' lat='21.0487481' lon='105.7339829' />
+  <node id='7864331460' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326' lat='21.0491236' lon='105.7350719' />
+  <node id='7864355853' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326' lat='21.0461547' lon='105.7339776' />
+  <node id='8118567732' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0552999' lon='105.7286735' />
+  <node id='8118567733' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0547087' lon='105.7301706' />
+  <node id='8118567734' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0544378' lon='105.7297352' />
+  <node id='8118567735' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.054015' lon='105.7297883' />
+  <node id='8118567736' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0538895' lon='105.7301033' />
+  <node id='8118567737' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0539061' lon='105.7301281' />
+  <node id='8118567738' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0537074' lon='105.7302318' />
+  <node id='8118567739' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0536549' lon='105.7301942' />
+  <node id='8118567740' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0536323' lon='105.7302291' />
+  <node id='8118567741' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0535773' lon='105.7301755' />
+  <node id='8118567742' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0534321' lon='105.7303203' />
+  <node id='8118567743' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.052647' lon='105.7297083' />
+  <node id='8118567744' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0526925' lon='105.7296188' />
+  <node id='8118567745' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.052666' lon='105.7295416' />
+  <node id='8118567746' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.051892' lon='105.728944' />
+  <node id='8118567747' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0519223' lon='105.7288464' />
+  <node id='8118567748' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0517175' lon='105.7286878' />
+  <node id='8118567749' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0512394' lon='105.7282244' />
+  <node id='8118567750' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0508183' lon='105.7281837' />
+  <node id='8118567751' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0505451' lon='105.7286431' />
+  <node id='8118567752' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0491716' lon='105.7281715' />
+  <node id='8118567753' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0496838' lon='105.727021' />
+  <node id='8118567754' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0503895' lon='105.7256469' />
+  <node id='8118567755' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0514822' lon='105.7263786' />
+  <node id='8118567756' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0515998' lon='105.7264721' />
+  <node id='8118567757' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0520741' lon='105.7268909' />
+  <node id='8118567758' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0519072' lon='105.7271511' />
+  <node id='8118567759' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0520248' lon='105.7272405' />
+  <node id='8118567760' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0521765' lon='105.7270494' />
+  <node id='8118567761' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0522107' lon='105.7270494' />
+  <node id='8118567762' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0525294' lon='105.7266226' />
+  <node id='8118567763' timestamp='2020-11-14T14:09:23Z' uid='11196308' user='vietnam321' visible='true' version='1' changeset='94107621' lat='21.0527381' lon='105.7266063' />
+  <node id='8314424416' timestamp='2021-01-12T09:26:22Z' uid='12125212' user='GrabVN_Nha' visible='true' version='1' changeset='97359918' lat='21.050214' lon='105.7312866' />
+  <node id='8314433218' timestamp='2021-01-12T09:26:22Z' uid='12125212' user='GrabVN_Nha' visible='true' version='1' changeset='97359918' lat='21.0504694' lon='105.7310744' />
+  <node id='8314433220' timestamp='2021-01-12T09:26:22Z' uid='12125212' user='GrabVN_Nha' visible='true' version='1' changeset='97359918' lat='21.0512059' lon='105.7318352' />
+  <node id='8314433221' timestamp='2021-01-12T09:26:22Z' uid='12125212' user='GrabVN_Nha' visible='true' version='1' changeset='97359918' lat='21.0513271' lon='105.7319769' />
+  <node id='8344050171' timestamp='2021-01-21T05:06:56Z' uid='11829880' user='Rahul_123' visible='true' version='1' changeset='97873686' lat='21.0400274' lon='105.7239401' />
+  <node id='8824119641' timestamp='2021-06-11T11:16:41Z' uid='11659057' user='boll_shetty' visible='true' version='1' changeset='106210355' lat='21.0486242' lon='105.7321201' />
+  <node id='8824119642' timestamp='2021-06-11T11:16:41Z' uid='11659057' user='boll_shetty' visible='true' version='1' changeset='106210355' lat='21.0485892' lon='105.7320316' />
+  <node id='8824119643' timestamp='2021-06-11T11:16:41Z' uid='11659057' user='boll_shetty' visible='true' version='1' changeset='106210355' lat='21.0486405' lon='105.7322207' />
+  <node id='8824119644' timestamp='2021-06-11T11:16:41Z' uid='11659057' user='boll_shetty' visible='true' version='1' changeset='106210355' lat='21.048504' lon='105.7318465' />
+  <node id='9702557401' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='1' changeset='120339732' lat='21.050188' lon='105.7291389' />
+  <node id='9702557402' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='1' changeset='120339732' lat='21.0505206' lon='105.7290222' />
+  <way id='-105474' action='modify' visible='true'>
+    <nd ref='4908786987' />
+    <nd ref='-138706' />
+    <nd ref='-138488' />
+    <nd ref='-138477' />
+  </way>
+  <way id='-105484' action='modify' visible='true'>
+    <nd ref='5701559468' />
+    <nd ref='-138654' />
+    <nd ref='-138489' />
+    <nd ref='-138490' />
+    <nd ref='-138491' />
+    <nd ref='-138492' />
+    <nd ref='-138613' />
+    <nd ref='-138586' />
+    <nd ref='-138493' />
+    <nd ref='5701559465' />
+    <tag k='highway' v='service' />
+    <tag k='width' v='4' />
+  </way>
+  <way id='-105703' action='modify' visible='true'>
+    <nd ref='-138706' />
+    <nd ref='-138707' />
+    <nd ref='-138708' />
+    <nd ref='-138898' />
+    <nd ref='-138709' />
+    <nd ref='-138710' />
+    <nd ref='-138792' />
+    <nd ref='-138711' />
+    <nd ref='-138712' />
+    <nd ref='-138713' />
+    <nd ref='-138714' />
+    <nd ref='-138778' />
+    <nd ref='-138715' />
+    <nd ref='-138716' />
+    <tag k='highway' v='service' />
+    <tag k='width' v='4' />
+  </way>
+  <way id='-105715' action='modify' visible='true'>
+    <nd ref='-138707' />
+    <nd ref='-138876' />
+    <nd ref='-138717' />
+    <nd ref='-138834' />
+    <nd ref='-138718' />
+    <nd ref='-138719' />
+    <nd ref='-138769' />
+    <nd ref='-138720' />
+    <tag k='highway' v='service' />
+    <tag k='width' v='4' />
+  </way>
+  <way id='-105723' action='modify' visible='true'>
+    <nd ref='-138713' />
+    <nd ref='-138777' />
+  </way>
+  <way id='-105742' action='modify' visible='true'>
+    <nd ref='-138774' />
+    <nd ref='-138775' />
+    <nd ref='-138861' />
+    <nd ref='-138776' />
+    <nd ref='-138777' />
+    <nd ref='-138778' />
+    <tag k='highway' v='service' />
+    <tag k='width' v='4' />
+  </way>
+  <way id='499625327' timestamp='2021-04-28T15:50:05Z' uid='474183' user='ratrun' visible='true' version='4' changeset='103788260'>
+    <nd ref='4908786972' />
+    <nd ref='4908786971' />
+    <nd ref='4908786970' />
+    <nd ref='4908786969' />
+    <nd ref='5701545888' />
+    <nd ref='4908786968' />
+    <nd ref='5701499064' />
+    <nd ref='5701499067' />
+    <nd ref='5701545878' />
+    <nd ref='5701499071' />
+    <nd ref='4908786967' />
+    <nd ref='5701488112' />
+    <nd ref='8314424416' />
+    <nd ref='4908786966' />
+    <nd ref='4908786965' />
+    <tag k='highway' v='service' />
+    <tag k='service' v='alley' />
+  </way>
+  <way id='499625330' action='delete' timestamp='2019-03-08T21:05:04Z' uid='3742941' user='Te-Ika' visible='true' version='2' changeset='67940260'>
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='499625331' timestamp='2017-06-11T11:20:02Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='49440142'>
+    <nd ref='4908786979' />
+    <nd ref='4908786978' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='499625332' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='2' changeset='120339732'>
+    <nd ref='4908786981' />
+    <nd ref='9702557401' />
+    <nd ref='4908786980' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='499625333' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='3' changeset='120339732'>
+    <nd ref='4908786992' />
+    <nd ref='5701499030' />
+    <nd ref='9702557402' />
+    <nd ref='4908786983' />
+    <nd ref='4908786973' />
+    <nd ref='4908786982' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='499625335' timestamp='2019-03-08T21:05:04Z' uid='3742941' user='Te-Ika' visible='true' version='4' changeset='67940260'>
+    <nd ref='4908786985' />
+    <nd ref='4908786995' />
+    <nd ref='4908786994' />
+    <nd ref='4908786993' />
+    <nd ref='4908786992' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='548806741' timestamp='2018-08-14T04:06:49Z' uid='7795534' user='marupally' visible='true' version='4' changeset='61644208'>
+    <nd ref='5295138345' />
+    <nd ref='5721473941' />
+    <nd ref='5301676616' />
+    <nd ref='5831317568' />
+    <nd ref='5701545856' />
+    <nd ref='5301687234' />
+    <nd ref='5301687232' />
+    <nd ref='5701545868' />
+    <nd ref='5701545870' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='548806742' timestamp='2017-12-24T06:34:56Z' uid='7297944' user='TMT51' visible='true' version='1' changeset='54878757'>
+    <nd ref='5301687229' />
+    <nd ref='5301687231' />
+    <nd ref='5301687232' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='548806744' timestamp='2018-06-19T07:47:57Z' uid='7795594' user='apurva2' visible='true' version='2' changeset='59968275'>
+    <nd ref='5701545868' />
+    <nd ref='5701545869' />
+    <nd ref='5701545864' />
+    <nd ref='5301687236' />
+    <nd ref='5301687235' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='548806745' timestamp='2019-03-08T21:05:05Z' uid='3742941' user='Te-Ika' visible='true' version='3' changeset='67940260'>
+    <nd ref='5701545867' />
+    <nd ref='5701545866' />
+    <nd ref='5701545865' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='597663082' timestamp='2018-06-19T07:33:18Z' uid='7795594' user='apurva2' visible='true' version='2' changeset='59967826'>
+    <nd ref='5689916913' />
+    <nd ref='5701499088' />
+    <nd ref='5689916912' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='597663085' timestamp='2019-03-08T23:28:26Z' uid='3742941' user='Te-Ika' visible='true' version='4' changeset='67944308'>
+    <nd ref='5689917022' />
+    <nd ref='5689917021' />
+    <nd ref='5689916920' />
+    <nd ref='5689916919' />
+    <nd ref='5701499230' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='597663086' timestamp='2019-03-08T21:29:39Z' uid='3742941' user='Te-Ika' visible='true' version='4' changeset='67941065'>
+    <nd ref='5701546875' />
+    <nd ref='5701545916' />
+    <nd ref='5701546876' />
+    <nd ref='5701546877' />
+    <nd ref='5689917023' />
+    <nd ref='5701546840' />
+    <nd ref='5689917024' />
+    <nd ref='5689917025' />
+    <nd ref='5689917022' />
+    <nd ref='5689917027' />
+    <nd ref='5689916904' />
+    <nd ref='5689917026' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202851' timestamp='2018-06-19T07:33:14Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701488107' />
+    <nd ref='5701488106' />
+    <nd ref='5701488105' />
+    <nd ref='5701488104' />
+    <nd ref='5701488103' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202853' timestamp='2018-06-19T07:33:14Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701488112' />
+    <nd ref='5701488111' />
+    <nd ref='5701488110' />
+    <nd ref='5701488107' />
+    <nd ref='5701488109' />
+    <nd ref='5701488108' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202860' timestamp='2018-06-19T07:33:14Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499030' />
+    <nd ref='5701499029' />
+    <nd ref='4908786985' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202867' timestamp='2018-06-19T07:33:15Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499054' />
+    <nd ref='5701499053' />
+    <nd ref='5701499066' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202868' timestamp='2018-06-19T07:33:15Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499057' />
+    <nd ref='5701499056' />
+    <nd ref='5701499055' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202869' timestamp='2018-06-19T07:33:15Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499060' />
+    <nd ref='5701499058' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202870' timestamp='2018-06-19T07:33:15Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499063' />
+    <nd ref='5701499060' />
+    <nd ref='5701499059' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202871' timestamp='2019-03-08T21:05:09Z' uid='3742941' user='Te-Ika' visible='true' version='2' changeset='67940260'>
+    <nd ref='5701499061' />
+    <nd ref='5701499057' />
+    <nd ref='5701499062' />
+    <nd ref='5701499063' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202872' timestamp='2018-06-19T07:33:15Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499066' />
+    <nd ref='5701499065' />
+    <nd ref='5701499064' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202873' timestamp='2018-06-19T07:33:15Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499069' />
+    <nd ref='5701499068' />
+    <nd ref='5701499067' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202874' timestamp='2018-06-19T07:33:15Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499071' />
+    <nd ref='5701499070' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202875' timestamp='2019-03-08T21:05:09Z' uid='3742941' user='Te-Ika' visible='true' version='3' changeset='67940260'>
+    <nd ref='5701499074' />
+    <nd ref='5701499073' />
+    <nd ref='5701499072' />
+    <nd ref='5701488114' />
+    <nd ref='5701545894' />
+    <nd ref='5701488113' />
+    <nd ref='5701545902' />
+    <nd ref='5701545900' />
+    <nd ref='5701545901' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202876' timestamp='2018-06-19T07:33:15Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499082' />
+    <nd ref='5701499081' />
+    <nd ref='5701499080' />
+    <nd ref='5701499079' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202885' timestamp='2018-06-19T07:33:16Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499230' />
+    <nd ref='5701499229' />
+    <nd ref='5701499078' />
+    <nd ref='5701499228' />
+    <nd ref='5701499227' />
+    <nd ref='5701499226' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202886' timestamp='2018-06-19T07:33:16Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499232' />
+    <nd ref='5701499231' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599202893' timestamp='2018-06-19T07:33:16Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59967826'>
+    <nd ref='5701499253' />
+    <nd ref='5701499252' />
+    <nd ref='4908786975' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212767' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545860' />
+    <nd ref='5701545859' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212768' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5301687229' />
+    <nd ref='5701545862' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212770' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545865' />
+    <nd ref='5701545864' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212771' timestamp='2018-06-19T07:47:55Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='4908786970' />
+    <nd ref='5701545871' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212772' action='delete' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212773' action='delete' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212774' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545878' />
+    <nd ref='5701545877' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212775' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545888' />
+    <nd ref='5701545887' />
+    <nd ref='5701545886' />
+    <nd ref='5701545885' />
+    <nd ref='5701545884' />
+    <nd ref='5701545883' />
+    <nd ref='5701545882' />
+    <nd ref='5701545881' />
+    <nd ref='5701545880' />
+    <nd ref='5701545879' />
+    <nd ref='5701545891' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212776' timestamp='2019-03-08T21:05:10Z' uid='3742941' user='Te-Ika' visible='true' version='2' changeset='67940260'>
+    <nd ref='5701545891' />
+    <nd ref='5701545890' />
+    <nd ref='5701545889' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212777' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545894' />
+    <nd ref='5701545893' />
+    <nd ref='5701545892' />
+    <nd ref='5701545896' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212778' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545896' />
+    <nd ref='5701545895' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212779' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545898' />
+    <nd ref='5701545897' />
+    <nd ref='5701545900' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212780' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545900' />
+    <nd ref='5701545899' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212783' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545914' />
+    <nd ref='5701545913' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212784' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701545916' />
+    <nd ref='5701545915' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212785' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701546821' />
+    <nd ref='5701545920' />
+    <nd ref='5701545919' />
+    <nd ref='5701545918' />
+    <nd ref='5701545917' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212786' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701546825' />
+    <nd ref='5701546824' />
+    <nd ref='5701546823' />
+    <nd ref='5701546822' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212787' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701546832' />
+    <nd ref='5701546831' />
+    <nd ref='5701546830' />
+    <nd ref='5701546829' />
+    <nd ref='5701546828' />
+    <nd ref='5701546827' />
+    <nd ref='5701546826' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212788' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701546840' />
+    <nd ref='5701546839' />
+    <nd ref='5701546838' />
+    <nd ref='5701546837' />
+    <nd ref='5701546836' />
+    <nd ref='5701545912' />
+    <nd ref='5701546835' />
+    <nd ref='5701546834' />
+    <nd ref='5701546833' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212789' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701546842' />
+    <nd ref='5701546841' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212790' timestamp='2018-06-19T07:47:56Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701546847' />
+    <nd ref='5701546846' />
+    <nd ref='5701545914' />
+    <nd ref='5701546845' />
+    <nd ref='5701546844' />
+    <nd ref='5701546843' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212791' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='2' changeset='90234326'>
+    <nd ref='5701546854' />
+    <nd ref='5701546852' />
+    <nd ref='5701546851' />
+    <nd ref='5701546850' />
+    <nd ref='5701546849' />
+    <nd ref='5701546843' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212792' timestamp='2019-03-08T23:28:28Z' uid='3742941' user='Te-Ika' visible='true' version='2' changeset='67944308'>
+    <nd ref='5701546859' />
+    <nd ref='5701546856' />
+    <nd ref='5701546855' />
+    <nd ref='5701546854' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212793' timestamp='2018-06-19T07:47:57Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968275'>
+    <nd ref='5701546860' />
+    <nd ref='5701546859' />
+    <nd ref='5701546842' />
+    <nd ref='5701546858' />
+    <nd ref='5701546857' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212794' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='5' changeset='90234326'>
+    <nd ref='5701546873' />
+    <nd ref='5701545860' />
+    <nd ref='5701546857' />
+    <nd ref='5701546864' />
+    <nd ref='5701546847' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='599212795' timestamp='2021-05-31T13:20:34Z' uid='12625748' user='neha_ravi' visible='true' version='2' changeset='105626699'>
+    <nd ref='5701546875' />
+    <nd ref='5701546853' />
+    <nd ref='5701546866' />
+    <nd ref='5701546865' />
+    <nd ref='5701545909' />
+    <nd ref='5701545903' />
+    <nd ref='5689916900' />
+    <tag k='highway' v='residential' />
+    <tag k='name' v='Ngách 80/1 Đường Xuân Phương' />
+  </way>
+  <way id='599216135' action='modify' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359'>
+    <nd ref='-138488' />
+    <nd ref='5701559468' />
+    <nd ref='-138523' />
+    <nd ref='5701559467' />
+    <nd ref='-138546' />
+    <nd ref='5701559466' />
+    <nd ref='5701559465' />
+    <tag k='highway' v='service' />
+    <tag k='width' v='4' />
+  </way>
+  <way id='599216136' action='delete' timestamp='2018-06-19T07:50:48Z' uid='7795594' user='apurva2' visible='true' version='1' changeset='59968359'>
+    <tag k='highway' v='track' />
+  </way>
+  <way id='646377990' timestamp='2021-01-21T05:06:56Z' uid='11829880' user='Rahul_123' visible='true' version='5' changeset='97873686'>
+    <nd ref='6352370539' />
+    <nd ref='6073357128' />
+    <nd ref='6073357155' />
+    <nd ref='6073357156' />
+    <nd ref='6073357157' />
+    <nd ref='6073357158' />
+    <nd ref='6073357159' />
+    <nd ref='6073357160' />
+    <nd ref='6073357161' />
+    <nd ref='6073357162' />
+    <nd ref='6073357163' />
+    <nd ref='6073357164' />
+    <nd ref='6073357165' />
+    <nd ref='6073357166' />
+    <nd ref='6073357167' />
+    <nd ref='6073357168' />
+    <nd ref='6073357169' />
+    <nd ref='6073357170' />
+    <nd ref='6073357171' />
+    <nd ref='6073357172' />
+    <nd ref='6073357173' />
+    <nd ref='6073357174' />
+    <nd ref='6073357175' />
+    <nd ref='6073357176' />
+    <nd ref='8344050171' />
+    <nd ref='4908787101' />
+    <nd ref='6065695782' />
+    <nd ref='848467149' />
+    <nd ref='6073357178' />
+    <nd ref='6073357179' />
+    <nd ref='6073357180' />
+    <nd ref='6073357181' />
+    <nd ref='6073357182' />
+    <nd ref='6073357183' />
+    <nd ref='6073357184' />
+    <nd ref='6073357185' />
+    <nd ref='6073357186' />
+    <nd ref='6073357187' />
+    <nd ref='6073357188' />
+    <nd ref='6073357189' />
+    <nd ref='6073357190' />
+    <nd ref='6073357191' />
+    <nd ref='6073357192' />
+    <nd ref='6073357193' />
+    <nd ref='6073357194' />
+    <nd ref='6073357195' />
+    <nd ref='6073357196' />
+    <nd ref='6073357197' />
+  </way>
+  <way id='675532089' timestamp='2019-03-08T21:04:56Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='4908786992' />
+    <nd ref='4908786981' />
+    <nd ref='4908786979' />
+    <nd ref='4908786991' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532090' action='delete' timestamp='2019-03-08T21:04:56Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532091' timestamp='2019-03-08T21:04:56Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='4908786991' />
+    <nd ref='4908786977' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532092' action='delete' timestamp='2019-03-08T21:04:56Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532093' timestamp='2019-03-08T21:04:57Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='4908786984' />
+    <nd ref='4908786983' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532094' timestamp='2019-03-08T21:04:57Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='4908786974' />
+    <nd ref='4908786973' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532095' timestamp='2019-03-08T21:04:57Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='4908786987' />
+    <nd ref='4908786977' />
+    <nd ref='4908786986' />
+    <nd ref='4908786978' />
+    <nd ref='4908786972' />
+    <nd ref='4908786980' />
+    <nd ref='4908786982' />
+    <nd ref='4908786975' />
+    <nd ref='4908786998' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532097' timestamp='2019-03-08T21:04:57Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='4908786965' />
+    <nd ref='5701499262' />
+    <nd ref='5701499261' />
+    <nd ref='5701499238' />
+    <nd ref='5701499260' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532099' timestamp='2019-03-08T21:04:57Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='5689916916' />
+    <nd ref='5701499100' />
+    <nd ref='5701499232' />
+    <nd ref='5689916915' />
+    <nd ref='4908786965' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532102' timestamp='2019-03-08T21:04:57Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='5701499063' />
+    <nd ref='5701499262' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532103' timestamp='2019-03-08T21:04:57Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='5701499073' />
+    <nd ref='5701545891' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532104' timestamp='2019-03-08T21:04:57Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <nd ref='5701499078' />
+    <nd ref='5701499077' />
+    <nd ref='5701499076' />
+    <nd ref='5701499075' />
+    <nd ref='5701499074' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675532105' action='delete' timestamp='2019-03-08T21:04:57Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67940260'>
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675537688' timestamp='2019-03-08T21:29:36Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67941065'>
+    <nd ref='5701546873' />
+    <nd ref='5701546874' />
+    <nd ref='5701546860' />
+    <nd ref='5701546875' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675558599' timestamp='2019-03-08T23:28:03Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67944308'>
+    <nd ref='5701499230' />
+    <nd ref='5689916913' />
+    <nd ref='5689916918' />
+    <nd ref='5689916916' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='675558600' timestamp='2019-03-08T23:28:03Z' uid='3742941' user='Te-Ika' visible='true' version='1' changeset='67944308'>
+    <nd ref='5701546854' />
+    <nd ref='5701546853' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='678799141' timestamp='2019-07-18T15:12:13Z' uid='2678766' user='hieuvan' visible='true' version='2' changeset='72395935'>
+    <nd ref='6352370539' />
+    <nd ref='6352370495' />
+    <nd ref='6352370516' />
+    <nd ref='6352370468' />
+    <nd ref='6352370571' />
+    <nd ref='6073357466' />
+  </way>
+  <way id='832454944' timestamp='2020-07-31T05:56:45Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='88763205'>
+    <nd ref='6352370464' />
+    <nd ref='6352370535' />
+    <nd ref='6352370557' />
+    <nd ref='6352370512' />
+    <nd ref='6352370531' />
+    <nd ref='6352370487' />
+    <nd ref='6352370472' />
+    <nd ref='6352370543' />
+    <nd ref='6352370563' />
+    <nd ref='6352370519' />
+    <nd ref='6352370539' />
+  </way>
+  <way id='843039970' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326'>
+    <nd ref='7864331460' />
+    <nd ref='7864331459' />
+    <nd ref='7864331458' />
+    <nd ref='7864331457' />
+    <nd ref='7864331456' />
+    <nd ref='7864331455' />
+    <nd ref='7864331454' />
+    <nd ref='7864331453' />
+    <nd ref='7864331460' />
+    <tag k='landuse' v='residential' />
+    <tag k='name' v='Hateco Apollo' />
+  </way>
+  <way id='843039976' timestamp='2020-09-01T09:20:49Z' uid='2678766' user='hieuvan' visible='true' version='1' changeset='90234326'>
+    <nd ref='5701546847' />
+    <nd ref='5701545858' />
+    <nd ref='5701545861' />
+    <nd ref='7864355853' />
+    <tag k='highway' v='path' />
+  </way>
+  <way id='871618669' timestamp='2022-01-20T10:08:38Z' uid='11196308' user='vietnam321' visible='true' version='2' changeset='116377877'>
+    <nd ref='8118567732' />
+    <nd ref='8118567733' />
+    <nd ref='8118567734' />
+    <nd ref='8118567735' />
+    <nd ref='8118567736' />
+    <nd ref='8118567737' />
+    <nd ref='8118567738' />
+    <nd ref='5701340352' />
+    <nd ref='8118567739' />
+    <nd ref='8118567740' />
+    <nd ref='8118567741' />
+    <nd ref='8118567742' />
+    <nd ref='8118567743' />
+    <nd ref='8118567744' />
+    <nd ref='8118567745' />
+    <nd ref='8118567746' />
+    <nd ref='8118567747' />
+    <nd ref='8118567748' />
+    <nd ref='8118567749' />
+    <nd ref='8118567750' />
+    <nd ref='8118567751' />
+    <nd ref='8118567752' />
+    <nd ref='8118567753' />
+    <nd ref='8118567754' />
+    <nd ref='8118567755' />
+    <nd ref='8118567756' />
+    <nd ref='8118567757' />
+    <nd ref='8118567758' />
+    <nd ref='8118567759' />
+    <nd ref='8118567760' />
+    <nd ref='8118567761' />
+    <nd ref='8118567762' />
+    <nd ref='8118567763' />
+    <nd ref='8118567732' />
+    <tag k='leisure' v='sports_centre' />
+    <tag k='name' v='Trung tâm Huấn luyện Thể thao Quốc gia Hà Nội' />
+    <tag k='name:en' v='Hanoi National Sports Training Center' />
+  </way>
+  <way id='894523473' timestamp='2021-04-28T15:50:05Z' uid='474183' user='ratrun' visible='true' version='2' changeset='103788260'>
+    <nd ref='8314433218' />
+    <nd ref='5701488103' />
+    <nd ref='8314424416' />
+    <tag k='highway' v='residential' />
+    <tag k='motorcar' v='no' />
+    <tag k='motorcycle' v='yes' />
+  </way>
+  <way id='894523474' timestamp='2022-10-17T17:00:45Z' uid='474183' user='ratrun' visible='true' version='2' changeset='127683958'>
+    <nd ref='8314433221' />
+    <nd ref='8314433220' />
+    <nd ref='5689916915' />
+    <tag k='highway' v='residential' />
+    <tag k='motorcar' v='no' />
+    <tag k='motorcycle' v='yes' />
+  </way>
+  <way id='953339950' timestamp='2021-06-11T11:16:41Z' uid='11659057' user='boll_shetty' visible='true' version='1' changeset='106210355'>
+    <nd ref='8824119644' />
+    <nd ref='8824119642' />
+    <nd ref='8824119641' />
+    <nd ref='8824119643' />
+    <nd ref='5701546876' />
+    <tag k='highway' v='residential' />
+  </way>
+  <way id='1055932405' timestamp='2022-04-29T09:27:14Z' uid='14936252' user='pinnam_22' visible='true' version='1' changeset='120339732'>
+    <nd ref='4908786983' />
+    <nd ref='9702557401' />
+    <tag k='highway' v='residential' />
+  </way>
+  <relation id='1903516' timestamp='2023-02-01T06:27:00Z' uid='14538650' user='CactiStaccingCrane' visible='true' version='80' changeset='131948470'>
+    <member type='node' ref='74132064' role='label' />
+    <member type='way' ref='483149600' role='outer' />
+    <member type='way' ref='484561938' role='outer' />
+    <member type='way' ref='483150861' role='outer' />
+    <member type='way' ref='660919764' role='outer' />
+    <member type='way' ref='1067561896' role='outer' />
+    <member type='way' ref='484563275' role='outer' />
+    <member type='way' ref='1067561904' role='outer' />
+    <member type='way' ref='1033198076' role='outer' />
+    <member type='way' ref='484551783' role='outer' />
+    <member type='way' ref='140210322' role='outer' />
+    <member type='way' ref='1033198073' role='outer' />
+    <member type='way' ref='1033173766' role='outer' />
+    <member type='way' ref='484463626' role='outer' />
+    <member type='way' ref='1033173768' role='outer' />
+    <member type='way' ref='1033173759' role='outer' />
+    <member type='way' ref='483232111' role='outer' />
+    <member type='way' ref='1033173760' role='outer' />
+    <member type='way' ref='1032879040' role='outer' />
+    <member type='way' ref='1032879037' role='outer' />
+    <member type='way' ref='1032879034' role='outer' />
+    <member type='way' ref='483226562' role='outer' />
+    <member type='way' ref='484464066' role='outer' />
+    <member type='way' ref='483226558' role='outer' />
+    <member type='way' ref='484461490' role='outer' />
+    <member type='way' ref='140210321' role='outer' />
+    <member type='way' ref='483220090' role='outer' />
+    <member type='way' ref='483720005' role='outer' />
+    <member type='way' ref='483196192' role='outer' />
+    <member type='way' ref='140210320' role='outer' />
+    <member type='way' ref='140210317' role='outer' />
+    <member type='way' ref='483632310' role='outer' />
+    <member type='way' ref='903384225' role='outer' />
+    <member type='way' ref='762882413' role='outer' />
+    <member type='way' ref='764373558' role='outer' />
+    <member type='way' ref='483192219' role='outer' />
+    <member type='way' ref='483184832' role='outer' />
+    <member type='way' ref='483171836' role='outer' />
+    <member type='way' ref='848070517' role='outer' />
+    <member type='way' ref='848070516' role='outer' />
+    <member type='way' ref='483648706' role='outer' />
+    <member type='way' ref='483170689' role='outer' />
+    <member type='way' ref='483170705' role='outer' />
+    <member type='way' ref='483387436' role='outer' />
+    <member type='way' ref='483388676' role='outer' />
+    <member type='way' ref='483396974' role='outer' />
+    <member type='way' ref='140210315' role='outer' />
+    <member type='way' ref='483151676' role='outer' />
+    <member type='way' ref='483151673' role='outer' />
+    <member type='way' ref='483509946' role='outer' />
+    <member type='way' ref='1051758140' role='outer' />
+    <member type='way' ref='483151239' role='outer' />
+    <member type='way' ref='1051758141' role='outer' />
+    <member type='way' ref='1051758142' role='outer' />
+    <member type='way' ref='483513679' role='outer' />
+    <member type='way' ref='483525471' role='outer' />
+    <member type='way' ref='483149602' role='outer' />
+    <member type='way' ref='540401458' role='outer' />
+    <member type='way' ref='140498999' role='outer' />
+    <member type='way' ref='140210319' role='outer' />
+    <member type='way' ref='1136905481' role='outer' />
+    <member type='way' ref='140210318' role='outer' />
+    <member type='relation' ref='7115003' role='subarea' />
+    <member type='relation' ref='7115367' role='subarea' />
+    <member type='relation' ref='7115780' role='subarea' />
+    <member type='relation' ref='7114815' role='subarea' />
+    <member type='relation' ref='7115759' role='subarea' />
+    <member type='relation' ref='7115795' role='subarea' />
+    <member type='relation' ref='7115863' role='subarea' />
+    <member type='relation' ref='7114823' role='subarea' />
+    <member type='relation' ref='7115398' role='subarea' />
+    <member type='relation' ref='7115635' role='subarea' />
+    <member type='relation' ref='7114829' role='subarea' />
+    <member type='relation' ref='7115194' role='subarea' />
+    <member type='relation' ref='7114806' role='subarea' />
+    <member type='relation' ref='7114847' role='subarea' />
+    <member type='relation' ref='7115008' role='subarea' />
+    <member type='relation' ref='7115593' role='subarea' />
+    <member type='relation' ref='7115709' role='subarea' />
+    <member type='relation' ref='7115632' role='subarea' />
+    <member type='relation' ref='7115580' role='subarea' />
+    <member type='relation' ref='9421131' role='subarea' />
+    <member type='relation' ref='9421134' role='subarea' />
+    <member type='relation' ref='9421133' role='subarea' />
+    <member type='relation' ref='9421130' role='subarea' />
+    <member type='relation' ref='9424587' role='subarea' />
+    <member type='relation' ref='9421137' role='subarea' />
+    <member type='relation' ref='9421132' role='subarea' />
+    <member type='relation' ref='9421138' role='subarea' />
+    <member type='relation' ref='9421139' role='subarea' />
+    <member type='relation' ref='9421136' role='subarea' />
+    <member type='relation' ref='9421135' role='subarea' />
+    <tag k='ISO3166-2' v='VN-HN' />
+    <tag k='admin_level' v='4' />
+    <tag k='boundary' v='administrative' />
+    <tag k='is_in:country_code' v='VN' />
+    <tag k='name' v='Thành phố Hà Nội' />
+    <tag k='name:ar' v='هانوي' />
+    <tag k='name:bn' v='হ্যানয়' />
+    <tag k='name:de' v='Hanoi' />
+    <tag k='name:en' v='Hanoi' />
+    <tag k='name:he' v='האנוי' />
+    <tag k='name:hi' v='हनोई' />
+    <tag k='name:ja' v='ハノイ' />
+    <tag k='name:ko' v='하노이' />
+    <tag k='name:nl' v='Hanoi' />
+    <tag k='name:th' v='ฮานอย' />
+    <tag k='name:vi-Hani' v='河內' />
+    <tag k='name:zh' v='河内市' />
+    <tag k='name:zh-Hans' v='河内市' />
+    <tag k='name:zh-Hant' v='河內市' />
+    <tag k='official_name' v='Thành phố Hà Nội' />
+    <tag k='population' v='7587800' />
+    <tag k='type' v='boundary' />
+    <tag k='wikidata' v='Q1858' />
+    <tag k='wikipedia' v='vi:Hà Nội' />
+    <tag k='wikivoyage' v='en:Hanoi' />
+  </relation>
+  <relation id='7115795' timestamp='2022-09-26T23:11:06Z' uid='13707170' user='Hoàng Tuấn Việt' visible='true' version='21' changeset='126674577'>
+    <member type='node' ref='369490947' role='admin_centre' />
+    <member type='way' ref='678774579' role='outer' />
+    <member type='way' ref='678774174' role='outer' />
+    <member type='way' ref='678774580' role='outer' />
+    <member type='way' ref='642181142' role='outer' />
+    <member type='way' ref='645290035' role='outer' />
+    <member type='way' ref='483236496' role='outer' />
+    <member type='way' ref='832454934' role='outer' />
+    <member type='way' ref='832454933' role='outer' />
+    <member type='way' ref='483235221' role='outer' />
+    <member type='way' ref='1051758150' role='outer' />
+    <member type='way' ref='832454932' role='outer' />
+    <member type='way' ref='832454931' role='outer' />
+    <member type='way' ref='832454928' role='outer' />
+    <member type='way' ref='832454927' role='outer' />
+    <member type='way' ref='832454926' role='outer' />
+    <member type='way' ref='832454925' role='outer' />
+    <member type='way' ref='483184833' role='outer' />
+    <member type='way' ref='832454923' role='outer' />
+    <member type='way' ref='832454924' role='outer' />
+    <member type='way' ref='832454922' role='outer' />
+    <member type='way' ref='1098119870' role='outer' />
+    <member type='way' ref='1000425979' role='outer' />
+    <member type='way' ref='1000425980' role='outer' />
+    <member type='way' ref='832454916' role='outer' />
+    <member type='way' ref='678799138' role='outer' />
+    <member type='way' ref='832454935' role='outer' />
+    <member type='way' ref='832454944' role='outer' />
+    <member type='way' ref='678799141' role='outer' />
+    <member type='relation' ref='8902059' role='subarea' />
+    <member type='relation' ref='8966192' role='subarea' />
+    <tag k='admin_level' v='6' />
+    <tag k='boundary' v='administrative' />
+    <tag k='name' v='Huyện Hoài Đức' />
+    <tag k='name:en' v='Hoai Duc District' />
+    <tag k='name:ko' v='호아이득현' />
+    <tag k='type' v='boundary' />
+    <tag k='wikidata' v='Q864794' />
+    <tag k='wikipedia' v='vi:Hoài Đức' />
+  </relation>
+  <relation id='8991480' timestamp='2022-06-08T08:57:45Z' uid='13899044' user='GrabVN_Kien' visible='true' version='6' changeset='122106844'>
+    <member type='way' ref='646377995' role='outer' />
+    <member type='way' ref='832454917' role='outer' />
+    <member type='way' ref='646377990' role='outer' />
+    <member type='way' ref='678799141' role='outer' />
+    <member type='way' ref='646377998' role='outer' />
+    <member type='way' ref='646377997' role='outer' />
+    <member type='way' ref='646377996' role='outer' />
+    <tag k='admin_level' v='8' />
+    <tag k='boundary' v='administrative' />
+    <tag k='name' v='Xã Di Trạch' />
+    <tag k='name:en' v='Di Trach Commune' />
+    <tag k='type' v='boundary' />
+    <tag k='wikidata' v='Q10755040' />
+  </relation>
+  <relation id='9421137' timestamp='2022-09-26T23:11:06Z' uid='13707170' user='Hoàng Tuấn Việt' visible='true' version='19' changeset='126674577'>
+    <member type='way' ref='705491700' role='outer' />
+    <member type='way' ref='705491699' role='outer' />
+    <member type='way' ref='678774579' role='outer' />
+    <member type='way' ref='678799141' role='outer' />
+    <member type='way' ref='832454944' role='outer' />
+    <member type='way' ref='832454935' role='outer' />
+    <member type='way' ref='678799138' role='outer' />
+    <member type='way' ref='832454916' role='outer' />
+    <member type='way' ref='832454936' role='outer' />
+    <member type='way' ref='1098119869' role='outer' />
+    <member type='way' ref='1098119874' role='outer' />
+    <member type='way' ref='925499500' role='outer' />
+    <member type='way' ref='1098119914' role='outer' />
+    <member type='way' ref='832454937' role='outer' />
+    <member type='way' ref='1098119922' role='outer' />
+    <member type='way' ref='678539325' role='outer' />
+    <member type='way' ref='1000188132' role='outer' />
+    <member type='way' ref='832454940' role='outer' />
+    <member type='way' ref='832454939' role='outer' />
+    <member type='way' ref='678539333' role='outer' />
+    <member type='way' ref='896794950' role='outer' />
+    <member type='way' ref='896794949' role='outer' />
+    <member type='way' ref='832454943' role='outer' />
+    <member type='way' ref='678539335' role='outer' />
+    <member type='relation' ref='11367524' role='subarea' />
+    <member type='relation' ref='11367519' role='subarea' />
+    <member type='relation' ref='11367520' role='subarea' />
+    <member type='relation' ref='11367521' role='subarea' />
+    <member type='relation' ref='11367522' role='subarea' />
+    <member type='relation' ref='11367523' role='subarea' />
+    <tag k='admin_level' v='6' />
+    <tag k='boundary' v='administrative' />
+    <tag k='name' v='Quận Nam Từ Liêm' />
+    <tag k='name:en' v='Nam Tu Liem District' />
+    <tag k='name:ko' v='남뜨리엠' />
+    <tag k='type' v='boundary' />
+    <tag k='wikidata' v='Q16479957' />
+  </relation>
+  <relation id='9421138' timestamp='2022-06-02T04:14:11Z' uid='13899044' user='GrabVN_Kien' visible='true' version='20' changeset='121833371'>
+    <member type='way' ref='705491700' role='outer' />
+    <member type='way' ref='705491699' role='outer' />
+    <member type='way' ref='678774174' role='outer' />
+    <member type='way' ref='678774580' role='outer' />
+    <member type='way' ref='678418321' role='outer' />
+    <member type='way' ref='705491702' role='outer' />
+    <member type='way' ref='705491711' role='outer' />
+    <member type='way' ref='678539316' role='outer' />
+    <member type='way' ref='705491710' role='outer' />
+    <member type='way' ref='705491709' role='outer' />
+    <member type='way' ref='897378389' role='outer' />
+    <member type='way' ref='705491685' role='outer' />
+    <member type='way' ref='705212238' role='outer' />
+    <member type='way' ref='705212239' role='outer' />
+    <member type='way' ref='678539334' role='outer' />
+    <member type='way' ref='832454941' role='outer' />
+    <member type='way' ref='896794949' role='outer' />
+    <member type='way' ref='832454943' role='outer' />
+    <member type='way' ref='678539335' role='outer' />
+    <member type='way' ref='705212244' role='outer' />
+    <member type='relation' ref='9728555' role='subarea' />
+    <member type='relation' ref='12212270' role='subarea' />
+    <member type='relation' ref='9812303' role='subarea' />
+    <member type='relation' ref='9812304' role='subarea' />
+    <member type='relation' ref='9806918' role='subarea' />
+    <member type='relation' ref='9806919' role='subarea' />
+    <member type='relation' ref='11367525' role='subarea' />
+    <member type='relation' ref='9812308' role='subarea' />
+    <member type='relation' ref='9812309' role='subarea' />
+    <member type='relation' ref='9812310' role='subarea' />
+    <member type='relation' ref='9812307' role='subarea' />
+    <member type='relation' ref='9812306' role='subarea' />
+    <member type='relation' ref='9812305' role='subarea' />
+    <member type='relation' ref='11367526' role='subarea' />
+    <tag k='admin_level' v='6' />
+    <tag k='boundary' v='administrative' />
+    <tag k='name' v='Quận Bắc Từ Liêm' />
+    <tag k='name:en' v='Bac Tu Liem District' />
+    <tag k='name:ko' v='박뜨리엠군' />
+    <tag k='type' v='boundary' />
+    <tag k='wikidata' v='Q16480194' />
+  </relation>
+  <relation id='11367504' timestamp='2021-04-29T12:27:45Z' uid='1772368' user='pizzaiolo' visible='true' version='2' changeset='103845020'>
+    <member type='way' ref='646377990' role='outer' />
+    <member type='way' ref='832454944' role='outer' />
+    <member type='way' ref='832454935' role='outer' />
+    <member type='way' ref='678799138' role='outer' />
+    <member type='way' ref='832455038' role='outer' />
+    <member type='way' ref='832455081' role='outer' />
+    <tag k='admin_level' v='8' />
+    <tag k='boundary' v='administrative' />
+    <tag k='name' v='Xã Vân Canh' />
+    <tag k='type' v='boundary' />
+    <tag k='wikidata' v='Q10833113' />
+  </relation>
+  <relation id='11367526' timestamp='2022-12-10T14:46:44Z' uid='16014056' user='Trần Thanh Tuấn' visible='true' version='2' changeset='129935955'>
+    <member type='node' ref='10250797357' role='label' />
+    <member type='way' ref='678539335' role='outer' />
+    <member type='way' ref='832455099' role='outer' />
+    <member type='way' ref='832455016' role='outer' />
+    <member type='way' ref='832454944' role='outer' />
+    <member type='way' ref='678799141' role='outer' />
+    <member type='way' ref='678774579' role='outer' />
+    <member type='way' ref='705491699' role='outer' />
+    <member type='way' ref='705491700' role='outer' />
+    <tag k='admin_level' v='8' />
+    <tag k='boundary' v='administrative' />
+    <tag k='name' v='Phường Xuân Phương' />
+    <tag k='source' v='GADM' />
+    <tag k='type' v='boundary' />
+  </relation>
+</osm>

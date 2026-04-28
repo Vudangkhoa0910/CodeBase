@@ -1,0 +1,1023 @@
+#!/usr/bin/python3
+
+from os.path import expanduser
+import rclpy, sys, os, logging, time
+from rclpy.node import Node as RclpyNode
+import math 
+import xml.etree.ElementTree as ET
+from PIL import Image
+from threading import Thread
+import numpy as np
+import utm
+import osmnx as ox
+import networkx as nx
+from sensor_msgs.msg import NavSatFix
+from sensor_msgs.msg import Imu
+from geometry_msgs.msg import Vector3
+from nav_msgs.msg import Odometry
+from cargobot_msgs.msg import RoutePlanningNew
+from cargobot_msgs.msg import ServerCommand
+from cargobot_msgs.msg import DeliveryState
+from cargobot_msgs.msg import CruiseState
+from cargobot_msgs.msg import OperationState, CollectData, GlobalPath, Node, MapStatus
+from std_msgs.msg import Int8
+
+# Define constant variables:
+ROBOT_RADIUS = 0.4
+
+GPS_ACCEPTABLE_THRES = 2.0      # in meter
+
+THRESHOLD_DISTANCE_NODE_AVAILABLE = 100.0     # radius (in meter) in that location is considered as available
+THRESHOLD_DISTANCE_NODE_REACH = 10.0       # in meter
+
+
+DEACTIVATE = 0
+CRUISE     = 1
+DEVELOPER  = 2
+DELIVERY   = 3
+
+FILE_PATH = None
+MAP = None
+TREE = None
+ROOT = None
+
+# Coordinates in UTM
+zone_number = 48
+zone_letter = 'Q'
+
+# ---------------------------LOG-----------------------------------
+current_path = os.path.dirname(os.path.realpath(__file__))
+
+
+# ----------------------------------------------------------------------------------------------------------------
+# --------------------------------------------- INDEPENDENT FUNCTION ---------------------------------------------
+# ----------------------------------------------------------------------------------------------------------------
+
+def getDistance(A_utm, B_utm):
+    """
+    Get distance in meter from point A to point B
+    """
+    distance = np.sqrt((A_utm['x'] - B_utm['x']) ** 2 + (A_utm['y'] - B_utm['y']) ** 2)
+    return distance
+    
+def getAngle(A_utm, B_utm):
+    """
+    Get angle of the vector (from point A to point B) with respect to x-axis ( -Pi  to Pi)
+    """
+    delta_y = np.float32(B_utm['y'] - A_utm['y'])
+    delta_x = np.float32(B_utm['x'] - A_utm['x'])
+    return np.arctan2(delta_y, delta_x)
+
+def getValidAngle(angle):
+        """
+        Return angle in range -pi to pi radians
+        """
+        return np.arctan2(np.sin(angle), np.cos(angle))
+
+
+def gpsToUtm(gps):
+    """
+    Convert from GPS to UTM coordinate
+    """
+    
+    __location_utm = utm.from_latlon(gps['lat'], gps['long'])
+    location_utm = {'x': __location_utm[0], 'y': __location_utm[1]}
+    return location_utm
+
+def utm_to_gps(easting, northing, zone_number, zone_letter):
+    # Define the UTM projection
+    #utm_proj = Proj(proj='utm', zone=zone_number, ellps='WGS84', datum='WGS84', units='m')
+    try:
+        lat, lon = utm.to_latlon(easting, northing, zone_number, zone_letter)
+
+        # Convert UTM to GPS coordinates
+        #lon, lat = utm_proj(easting, northing, inverse=True)
+
+        return lat, lon
+    except Exception as E:
+        print(E)
+        print("easting, northing", easting, northing)
+
+def euler_from_quaternion(x, y, z, w):
+    """
+    Convert a quaternion into euler angles (roll, pitch, yaw)
+    roll is rotation around x in radians (counterclockwise)
+    pitch is rotation around y in radians (counterclockwise)
+    yaw is rotation around z in radians (counterclockwise)
+    """
+    t0 = +2.0 * (w * x + y * z)
+    t1 = +1.0 - 2.0 * (x * x + y * y)
+    roll_x = np.arctan2(t0, t1)
+    
+    t2 = +2.0 * (w * y - z * x)
+    t2 = +1.0 if t2 > +1.0 else t2
+    t2 = -1.0 if t2 < -1.0 else t2
+    pitch_y = np.arcsin(t2)
+    
+    t3 = +2.0 * (w * z + x * y)
+    t4 = +1.0 - 2.0 * (y * y + z * z)
+    yaw_z = np.arctan2(t3, t4)
+    
+    return roll_x, pitch_y, yaw_z  # in radians
+
+
+# ----------------------------------------------------------------------------------------------------------------
+# ------------------------------------------------ SENSOR CALLBACK -----------------------------------------------
+# ----------------------------------------------------------------------------------------------------------------
+
+class GnssReceiver:
+    """
+    Class for GNSS device
+    Convert from (lat, long) coordinate to UTM coordinate
+    """
+    def __init__(self, node):
+        self.lat = 0
+        self.long = 0
+        self.error = 0.0
+
+        self.utm_zone = '48Q'
+        self.utm_east = 0
+        self.utm_north = 0
+        self.current_gps = {'lat': 20.9608839, 'long': 105.7452849}
+        self.current_utm = {'x': 0.0, 'y': 0.0}
+        # Subscribe to GNSS data
+        self.gnss_sub = node.create_subscription(NavSatFix, '/ublox/fix', self.gnss_callback, 10)
+
+    def gnss_callback(self, data):
+        """ 
+        Receive GNSS data from ublox_node
+        """
+        # NavSatFix
+        self.lat = data.latitude
+        self.long = data.longitude
+        self.error = (data.position_covariance[0] + data.position_covariance[4]) * 0.5
+
+        self.current_gps = {'lat': self.lat, 'long': self.long}
+        # print("Current location: ", self.lat, self.long)
+        utm_conversion = utm.from_latlon(self.lat, self.long)
+        utm_east = utm_conversion[0]
+        utm_north = utm_conversion[1]
+        self.current_utm = {'x': utm_east, 'y': utm_north}
+
+class ImuReceiver:
+    def __init__(self, node):
+        self.w = 0.0
+        self.x = 0.0
+        self.y = 0.0
+        self.z = 0.0
+        self.robot_orient_degree = 0.0    
+        self.yaw = 0.0
+        self.imu_sub = node.create_subscription(Imu, '/imu/data', self.imu_callback, 10)
+
+    def imu_callback(self, data):
+        """
+        Topic "/imu/mag" return orientation in vector with:
+            x: to the North
+            y: to the East
+        Conversion is needed to transform magnetic-orientation to "earth coordinate"
+        Return angle from -180 to 180 degree 
+        lane_follow_cmd
+        """
+        self.w = data.orientation.w
+        self.x = data.orientation.x
+        self.y = data.orientation.y
+        self.z = data.orientation.z
+        self.robot_orient_degree = euler_from_quaternion(self.x, self.y, self.z, self.w)[2]
+        self.yaw = euler_from_quaternion(data.orientation.x, data.orientation.y, data.orientation.z, data.orientation.w)[2]
+
+        # print("robot_orient_degree: ", self.robot_orient_degree)
+        
+
+# ----------------------------------------------------------------------------------------------------------------
+# ------------------------------------------------ OPEN STREET MAP -----------------------------------------------
+# ----------------------------------------------------------------------------------------------------------------
+
+# Class for OpenStreetMap
+# Generate route(node id array) from current node to destination node
+#
+class OsmPlanner:
+    def __init__(self, node):
+        self.current_gps = {'lat': 105.7452849, 'long': 105.7452849}
+        self.current_utm = {'x': 0.0, 'y': 0.0}
+
+        self.store_location = Vector3()
+        self.store_gps = {'lat': 0.0, 'long': 0.0}
+        self.store_utm = {'x': 0.0, 'y': 0.0}
+
+        self.customer_location = Vector3()
+        self.customer_gps = {'lat': 0.0, 'long': 0.0}
+        self.customer_utm = {'x': 0.0, 'y': 0.0}
+
+        self.is_node_near_robot = 0
+        self.is_node_near_store = 0
+        self.is_node_near_customer = 0
+
+        self.path_from_robot_to_store = []
+        self.path_from_store_to_customer = []
+        self.path_from_robot_to_customer = []
+        self.path_from_customer_to_store = []
+
+        self.is_path_to_store = 0
+        self.is_path_to_customer = 0
+        self.route_check = 0
+        self.delivery_state = 1
+        self.map_old = None
+        self.file_path = None
+        self.osm = None
+        self.map_name = None
+
+        self.server_cmd_sub = node.create_subscription(ServerCommand, '/server_cmd', self.server_command_callback, 10)
+    
+    # Get customer location
+
+    def get_map_name(self):
+        return self.map_name
+
+    def server_command_callback(self, data):
+        # if self.delivery_state == 1:
+        __store_gps = data.store_location
+        if __store_gps.x != 0. and __store_gps.y != 0. :
+            self.store_gps = {'lat': __store_gps.x, 'long': __store_gps.y}
+        self.store_utm = gpsToUtm(self.store_gps)
+        print("store_utm: ", self.store_utm)
+
+        __customer_gps = data.customer_location
+        if __customer_gps.x != 0. and __customer_gps.x != 0. :
+            self.customer_gps = {'lat': __customer_gps.x, 'long': __customer_gps.y}
+        self.customer_utm = gpsToUtm(self.customer_gps)
+        print("customer_utm: ", self.customer_utm)
+
+        map_emb = data.emb_map 
+        if map_emb == "":
+            print("server do not send map")
+            
+        else:
+            if self.map_old == map_emb:
+              pass
+            else:
+                global FILE_PATH
+                global MAP
+                global TREE
+                global ROOT
+                FILE_PATH = expanduser("~") + '/robot_ws/src/dev/map_osm/' + map_emb + '/map.osm'
+                MAP = ox.graph_from_xml(FILE_PATH, simplify=False)
+                TREE = ET.parse(FILE_PATH)
+                ROOT = TREE.getroot()
+                self.map_name = map_emb
+                print("load map complate")
+                
+        self.map_old = map_emb 
+
+
+    # Get shortest path from current node to destination node
+    def checkRouteDelivery(self, current_gps):
+        if MAP:
+            route_check_robot_to_store, self.path_from_robot_to_store = self.checkRoute(current_gps, self.store_gps)
+            route_check_store_to_customer, self.path_from_store_to_customer = self.checkRoute(self.store_gps, self.customer_gps)
+            print("route_check_robot_to_store: ", route_check_robot_to_store)
+            print("route_check_store_to_customer: ", route_check_store_to_customer)
+            self.route_check = 1 + np.uint8(route_check_robot_to_store > 1 and route_check_store_to_customer > 1)
+            return self.route_check
+            
+    def checkRouteCruise(self, current_gps):
+        if MAP:
+            route_check_robot_to_store, self.path_from_robot_to_store = self.checkRoute(current_gps, self.store_gps)
+            self.route_check = 1 + np.uint8(route_check_robot_to_store > 1)
+            return self.route_check
+    
+    def checkRouteStore(self, current_gps):
+        if MAP:
+            route_check_robot_to_store, self.path_from_robot_to_store = self.checkRoute(current_gps, self.store_gps)
+            self.route_check = 1 + np.uint8(route_check_robot_to_store > 1)
+            return self.route_check
+    
+    def checkRouteCustomer(self, current_gps):
+        if MAP:
+            route_check_robot_to_customer, self.path_from_robot_to_customer = self.checkRoute(current_gps, self.customer_gps)
+            self.route_check = 1 + np.uint8(route_check_robot_to_customer > 1)
+            return self.route_check
+
+    def checkRoute(self, A, B):
+        A_node = ox.nearest_nodes(MAP, A['long'], A['lat'])
+        A_utm = gpsToUtm(A)
+        A_node_gps = {'lat': MAP.nodes[A_node]['y'], 'long': MAP.nodes[A_node]['x']}
+        A_node_utm = gpsToUtm(A_node_gps)
+        A2node_dist = getDistance(A_utm, A_node_utm)
+
+        B_node = ox.nearest_nodes(MAP, B['long'], B['lat'])
+        B_utm = gpsToUtm(B)
+        B_node_gps = {'lat': MAP.nodes[B_node]['y'], 'long': MAP.nodes[B_node]['x']}
+        B_node_utm = gpsToUtm(B_node_gps)
+        B2node_dist = getDistance(B_utm, B_node_utm)
+        try:
+            path_from_A_to_B = nx.shortest_path(MAP, A_node, B_node, weight='length')   
+        except Exception as E:
+            print(E)
+            return 1, []
+
+
+        is_node_near_A = np.uint8(A2node_dist < THRESHOLD_DISTANCE_NODE_AVAILABLE)
+        is_node_near_B = np.uint8(B2node_dist < THRESHOLD_DISTANCE_NODE_AVAILABLE)
+        is_path_A_to_B = np.uint8(np.size(path_from_A_to_B) > 0)
+        
+        return 1 + np.uint8(is_node_near_A and is_node_near_B and is_path_A_to_B), path_from_A_to_B
+
+# ----------------------------------------------------------------------------------------------------------------
+# ------------------------------------------------- ROUTE PLANNER ------------------------------------------------
+# ----------------------------------------------------------------------------------------------------------------
+
+class RoutePlanner(RclpyNode):
+    """
+    Main class for planning route and navigate Robot
+    The reference coordinate is UTM as 'earth' frame (x: to-the-East, y: to-the-North)
+      - Get current position
+      - Get next Node location as destination to go
+      - Create 'destination_vector' from current position to destination position
+          --> Determine positive 'angle_to_next_node' from x-axis to 'destination_vector'
+      - Create 'orientation_vector' of robot
+          --> Determine positive 'current_orient' from x-axis to 'orientation_vector'
+      - Compare (current_orient - angle_to_next_node) with THRESHOLD_ANGLE
+          --> If exceed, stop robot and change direction
+    
+    """
+    def __init__(self):
+        super().__init__('route_planner_node')
+        self.osm_planner = OsmPlanner(self)
+        self.gnss_receiver = GnssReceiver(self)
+        self.imu_receiver = ImuReceiver(self)
+        self.high_cmd_msg = Int8()
+        self.global_path_gps_msg = GlobalPath()
+        self.map_status_msg = MapStatus()
+        # Create Route planner node
+        
+        self.collect_data_gps_msg = CollectData()
+        self.route_planner_msg = RoutePlanningNew()
+        self.collect_data_gps_msg = CollectData()
+        self.route_plan_publisher = self.create_publisher(RoutePlanningNew, 'route_planner', 10)
+        self.delivery_state_sub = self.create_subscription(DeliveryState, '/delivery_state', self.delivery_state_callback, 10)
+        self.cruise_state_sub = self.create_subscription(CruiseState, '/cruise_state', self.cruise_state_callback, 10)
+        self.operation_state_sub = self.create_subscription(OperationState, '/operation_state', self.operation_mode_callback, 10)
+
+        self.pub_map_status = self.create_publisher(MapStatus, 'map_status', 10)
+        self.pub_global_path_gps = self.create_publisher(GlobalPath, 'global_path_gps', 10)
+        self.reset_flag = True
+        
+        self.operation_mode = DEACTIVATE
+        self.path_to_goal = []
+        self.path_offset_to_goal = []
+        self.global_path_gps = []
+        self.waypoints_offset = []
+        self.waypoints_gps = []
+        self.width_paths = []
+        self.reset_variables()
+        
+        # Create timers for periodic execution
+        self.main_timer = self.create_timer(0.1, self.planRoute)  # 10Hz
+        
+    def points_utm_new(self, path):
+        points = []
+
+        for i in range(len(path)):
+            __utm = utm.from_latlon(MAP.nodes[path[i]]['y'], MAP.nodes[path[i]]['x'])
+            points.append({'x': __utm[0], 'y': __utm[1]})
+        return points
+
+
+    def reset_variables(self):
+        self.delivery_state = 0
+        self.cruise_state = 0
+        self.destination = 0    # None,   1: Store,   2: Customer,   3: Gara
+        self.moving_state = 0   # 0: None,   1: Coming,   2: Arrived
+        self.return_package = False
+        self.high_cmd = 0  
+
+        self.gps_error = 0.
+        self.gps_inaccurate = 0
+
+        self.velocity_angular_z = 0.
+        self.velocity_linear_x = 0.
+
+        # Current location
+        self.current_utm = 0.
+        self.current_orient = 0.
+
+        # Navigation information
+        self.next_node_utm = 0.
+        self.angle_to_next_node = 0.
+        self.angle_to_path = 0.
+        self.distance_to_next_node = 0.
+        self.distance_to_current_path = 0.
+        self.current_path_angle = 0.
+        self.stanley_angle_left = 0.
+        self.stanley_angle_right = 0.
+
+        # Current localization signals
+        self.osm_planner.route_check = 1
+        self.route_plan_ready = 1
+        self.is_reached_node = 0
+        self.enable_route_change_direct = 0
+        self.is_wrong_direct = 0
+        self.service = 0
+        self.width = 0
+
+
+    def delivery_state_callback(self, data):
+        """
+        Delivery state:
+          0: Undefined state
+          1: Order Waiting
+          2: Order Received
+          3: Route Available
+          4: Store Coming
+          5: Store Arrived
+          6: Package Sent
+          7: Customer Coming
+          8: Customer Arrived
+          9: Customer Encountered
+          10: Package Delivered
+          101: Route Unavailable
+        
+        """
+        self.delivery_state = data.delivery_state_monitor
+        self.osm_planner.delivery_state = data.delivery_state_monitor
+    
+    def cruise_state_callback(self, data):
+        """
+        Delivery state:
+          0: Undefined state
+          1: Order Waiting
+          2: Order Received
+          3: Route Available
+          4: Store Coming
+          5: Store Arrived
+          101: Route Unavailable
+        
+        """
+        self.cruise_state = data.cruise_state_monitor
+    
+    def operation_mode_callback(self, msg):
+        self.operation_mode = msg.operation_mode_state
+
+
+    def check_road_service(self, pre_node_id, target_node_id):
+        """
+        Check service of road
+        """
+        service = 0
+        edge = MAP.edges[pre_node_id, target_node_id, 0]
+        if 'service' in edge:
+            if len(edge['service']) <= 1:
+                service = int(edge['service'])
+        return service
+
+    
+    def width_of_path(self, pre_node_id, target_node_id):
+        """
+        Return Width of Path
+        """
+        edge = MAP.edges[pre_node_id, target_node_id, 0]
+        width = 0 
+        if 'width' in edge :
+            try:
+                width = float(edge['width'])
+            except Exception as e:
+                width = 4.0
+        return width
+    
+    
+    def nextnode_in_front_of_robot(self, next_node, next_node_orient, robot_position):
+        """ Check Next node in front of Robot or Not """
+        angle_next_node_to_robot = getAngle(next_node, robot_position)
+        # print(" Front _robot: ", np.rad2deg(abs(angle_next_node_to_robot - next_node_orient)))
+        if abs(angle_next_node_to_robot - next_node_orient) > math.pi/2:
+            return True
+        return False
+    
+    def calc_nearest_node(self, robot_pos, waypoint, index):
+        """return index of point nearest"""
+        if len(waypoint) == 0:
+            return 0
+        dx = [robot_pos['x'] - point['x'] for point in waypoint]
+        dy = [robot_pos['y'] - point['y'] for point in waypoint]
+        d = [dx_i **2 + dy_i**2 for (dx_i, dy_i) in zip(dx, dy)]
+        min_d = min(d)
+        nearest_index = d.index(min_d)
+        return nearest_index
+    
+    def calc_target_point(self, robot_pos, waypoint, index):
+
+        len_waypoint = len(waypoint)
+        nearest_index = self.calc_nearest_node(robot_pos, waypoint, index)
+        target_index = nearest_index + 2
+        if target_index >= len_waypoint:
+            target_index = len_waypoint - 1
+        return target_index, nearest_index
+
+    def is_goal(self, robot_pos, goal, width):
+        d = np.sqrt((robot_pos['x'] - goal['x'])**2 + (robot_pos['y'] - goal['y'])**2)
+        if width/2.0 < THRESHOLD_DISTANCE_NODE_REACH:
+            r = THRESHOLD_DISTANCE_NODE_REACH
+        else:
+            r = width/2
+        if d < r:
+            return True
+        return False
+    def offset(self, list, widths):
+        x_l = []
+        y_l = []
+        x_r = []
+        y_r = []
+        x = []
+        y = []
+        points_right = []
+        l = len(list)
+        widths.insert(0, widths[0])
+      
+        for i in range(l):
+            
+            offset = widths[i] / 2
+          
+            alpha1 = 0.0
+            alpha2 = 0.0
+            alpha_r_of = 0.0
+            alpha_l_of = 0.0
+            l = len(list)
+            if i == 0:
+                alpha2 = math.atan2(list[i+1][1] - list[i][1], list[i+1][0] - list[i][0])
+                alpha1 = alpha2
+            elif i == l - 1:
+                alpha1 = math.atan2(list[i][1] - list[i-1][1], list[i][0] - list[i-1][0])
+                alpha2 = alpha1
+            else:
+                alpha1 = math.atan2(list[i][1] - list[i-1][1], list[i][0] - list[i-1][0])
+                alpha2 = math.atan2(list[i+1][1] - list[i][1], list[i+1][0] - list[i][0])
+            
+            alpha_r_of = (alpha1 + alpha2) / 2 + math.pi / 2
+            alpha_l_of = (alpha1 + alpha2) / 2 - math.pi / 2
+            if widths[i]:
+                x1_r = list[i][0] + offset / math.cos((alpha2 - alpha1) / 2) * math.cos(alpha_r_of)
+                y1_r = list[i][1] + offset / math.cos((alpha2 - alpha1) / 2) * math.sin(alpha_r_of)
+
+                x1_l = list[i][0] + offset / math.cos((alpha2 - alpha1) / 2) * math.cos(alpha_l_of)
+                y1_l = list[i][1] + offset / math.cos((alpha2 - alpha1) / 2) * math.sin(alpha_l_of)
+            else:
+               
+                x1_r = list[i][0] 
+                y1_r = list[i][1] 
+
+                x1_l = list[i][0]
+                y1_l = list[i][1] 
+            if x1_l and y1_l:
+                points_right.append([x1_l , y1_l])
+            else:
+                pass 
+            if  1:
+                x.append(list[i][0])
+                y.append(list[i][1])
+            x_r.append(x1_r)
+            y_r.append(y1_r)
+            x_l.append(x1_l)
+            y_l.append(y1_l)
+        
+
+        #self.plot(x_l,y_l,x,y)
+        #return(points_right)
+        return points_right
+
+    def service_of_path(self, pre_node_id, target_node_id):
+        """
+        Return Width of Path
+        """
+        edge = MAP.edges[pre_node_id, target_node_id, 0]
+        service = 0 
+        if 'service' in edge :
+                service = float(edge['service'])
+        return  service
+    
+    def divide_into_spaced_segments(self, path, widths, services):
+        path_divided = []
+        width_divided = []
+        service_divided = []
+
+        # Calculate the length of the line segment AB
+        for cout in range(len(path) - 1):
+            
+            point_A = np.array([path[cout][0], path[cout][1]])  # [x, y] coordinates of point A
+            point_B = np.array([path[cout+1][0], path[cout+1][1]])  # [x, y] coordinates of point B
+            line_length = np.linalg.norm(point_B - point_A)
+
+            # Calculate the direction vector of the line segment AB
+            direction_vector = (point_B - point_A) / line_length
+
+            # Subdivide the line into equal segments 1 meter apart
+            segment_length = 1
+
+            num_segments = int(line_length / segment_length)
+
+            # Create the coordinates for the line segments
+            if num_segments < 50:
+                for i in range(num_segments + 1):
+                    if (point_A[0] + i * direction_vector[0] * segment_length) > 0 and (point_A[1] + i * direction_vector[1] * segment_length) > 0:
+                        path_divided.append([point_A[0] + i * direction_vector[0] * segment_length, point_A[1] + i * direction_vector[1] * segment_length])
+            else:
+                
+                if point_A[0] > 0 and point_A[1] > 0:
+                    path_divided.append([point_A[0], point_A[1]])
+        return path_divided
+    
+    def calculate_distance(self, point1, point2):
+        # Calculate Euclidean distance between two points
+        return math.sqrt((point2[0] - point1[0])**2 + (point2[1] - point1[1])**2)
+
+    def calculate_distance_v1(self, point1, point2):
+        # Calculate Euclidean distance between two points
+        return math.sqrt((point2[0] - point1[0])**2 + (point2[1] - point1[1])**2)
+
+    def find_nearest_point(self, target_point, point_list):
+        nearest_distance = float('inf')  # Set initial distance to infinity
+        nearest_point = None
+        nearest_index = None
+
+        for index, point in enumerate(point_list):
+            distance = self.calculate_distance(target_point, point)
+            if distance < nearest_distance:
+                nearest_distance = distance
+                nearest_point = point
+                nearest_index = index
+
+        return nearest_point, nearest_distance, nearest_index
+
+    def check_point_near(self, points):
+        target_point = self.gnss_receiver.current_utm
+        a, b, c = self.find_nearest_point(target_point, points)
+        return a, c, b
+
+    def points_utm(self, gps):
+        points = []
+        for i in range(len(gps)):
+            __utm = utm.from_latlon(gps[i][0], gps[i][1])
+            point = [__utm[0], __utm[1]]
+            if __utm[0] > 0 and __utm[1] > 0:
+                points.append(point)
+            else:
+                pass
+        return points
+            
+    def list_points(self, path):
+        # print(path)
+        coords = []
+        widths = []
+        services = []
+        i = 0
+        node_old = 0
+        for node in path:
+            node_coords_gps = (MAP.nodes[node]['y'], MAP.nodes[node]['x'])   
+            coords.append(node_coords_gps)
+            if i:
+                width = self.width_of_path(node_old, node)
+                if width == None:
+                    widths.append(0)
+                else:
+                    widths.append(width)
+            i = i + 1
+            node_old = node 
+
+        coords_utm = self.points_utm(coords) 
+        points_utm_offset = self.offset(coords_utm, widths)
+        points_utm_offset_return = []
+        for coord in points_utm_offset:
+            if coord[0] > 0 and coord[1] > 0:
+                points_utm_offset_return.append({"x": coord[0], "y": coord[1]})
+
+        return points_utm_offset_return, widths
+    
+    def calculate_distance(self, point1, point2):
+        # Calculate Euclidean distance between two points
+        return math.sqrt((point2['x'] - point1['x'])**2 + (point2['y'] - point1['y'])**2)
+
+    def find_nearest_point(self, target_point, point_list):
+        nearest_distance = float('inf')  # Set initial distance to infinity
+        nearest_point = None
+        nearest_index = None
+
+        for index, point in enumerate(point_list):
+            distance = self.calculate_distance(target_point, point)
+            if distance < nearest_distance:
+                nearest_distance = distance
+                nearest_point = point
+                nearest_index = index
+        
+        return nearest_point, nearest_distance, nearest_index
+
+    
+    def publish_global_path_gps(self, global_path_utm):
+        self.global_path_gps = [utm_to_gps(node_utm['x'], node_utm['y'], zone_number, zone_letter) for node_utm in global_path_utm]
+        self.global_path_gps_msg.routes = []
+        if len(self.global_path_gps):
+            x = []
+            y = []
+            for point_gloal_path_gps in self.global_path_gps:
+                self.global_path_gps_msg.routes.append(Node(longitude = point_gloal_path_gps[1], latitude = point_gloal_path_gps[0] ))
+            map_name = self.osm_planner.get_map_name()
+            self.global_path_gps_msg.map_name =  map_name
+            self.pub_global_path_gps.publish(self.global_path_gps_msg)
+
+    def check_point_near(self, points):
+        target_point = self.gnss_receiver.current_utm
+        a, b, c = self.find_nearest_point(target_point, points)
+        return a, c, b
+    
+
+    def distance_to_goal(self, robot_pos, goal):
+        return np.sqrt((robot_pos['x'] - goal['x'])**2 + (robot_pos['y'] - goal['y'])**2)
+        
+    def navigation(self, path_to_destination, state, operation_mode):
+        """
+        In certain route, navigate robot from node to node
+        """ 
+        if len(path_to_destination) < 2:
+            return
+        self.waypoints_offset, self.width_paths = self.list_points(path_to_destination)
+        robot_pos = self.gnss_receiver.current_utm
+        waypoints = self.points_utm_new(path_to_destination)
+        nearest_index = self.calc_nearest_node(robot_pos, waypoints, 0)
+        goal = waypoints[-1]
+        goal_index = len(waypoints) - 1
+        width_path = 0.0
+
+        # Create a timer for navigation loop instead of while loop
+        navigation_timer = self.create_timer(1.0, lambda: self.navigation_step(
+            path_to_destination, waypoints, goal, goal_index, state, operation_mode
+        ))
+
+    def navigation_step(self, path_to_destination, waypoints, goal, goal_index, state, operation_mode):
+        """
+        Single step of navigation loop
+        """
+        robot_pos = self.gnss_receiver.current_utm
+        nearest_index = self.calc_nearest_node(robot_pos, waypoints, 0)
+        target_index, nearest_index = self.calc_target_point(robot_pos, waypoints, nearest_index)
+
+        if len(waypoints) > 1 :
+            goal_orient = getAngle(waypoints[-2], goal)
+            if not self.nextnode_in_front_of_robot(goal, goal_orient, robot_pos) and (nearest_index == goal_index) and (self.distance_to_goal(robot_pos, goal) < THRESHOLD_DISTANCE_NODE_REACH) :
+                return
+        else:
+            return
+
+        if self.operation_mode != operation_mode and self.operation_mode != DEACTIVATE and self.operation_mode != DEVELOPER:
+            return
+        if (self.delivery_state != state and self.operation_mode == DELIVERY):
+            return
+        if (self.cruise_state != state and self.operation_mode == CRUISE):
+            return
+
+        width_path = 0.0
+        if (self.is_goal(robot_pos, goal, width_path)):
+            return
+
+        next_node = waypoints[target_index]
+        
+        if target_index == 0 :
+            upcoming_node = waypoints[target_index+1]
+            next_node_orient = getAngle(next_node, upcoming_node)
+        else :
+            pre_node = waypoints[target_index-1]
+            next_node_orient = getAngle( pre_node, next_node)
+        
+        nearest_node = waypoints[nearest_index]
+        if nearest_index == 0 :
+            upcoming_node = waypoints[nearest_index+1]
+            self.service = self.check_road_service(path_to_destination[nearest_index], path_to_destination[nearest_index+1])
+            nearest_node_orient = getAngle(nearest_node, upcoming_node)
+            width_path = self.width_of_path(path_to_destination[nearest_index], path_to_destination[nearest_index+1])
+        else :
+            pre_node = waypoints[nearest_index-1]
+            self.service = self.check_road_service(path_to_destination[nearest_index-1], path_to_destination[nearest_index])
+            nearest_node_orient = getAngle( pre_node, nearest_node)
+            width_path = self.width_of_path(path_to_destination[nearest_index-1], path_to_destination[nearest_index])
+        
+        self.width = width_path
+        self.high_cmd = self.check_high_cmd(self.service, waypoints, path_to_destination, nearest_index, nearest_node_orient)
+        self.publish_map_status(self.high_cmd, self.service, width_path)
+        self.publishRouteCommand() 
+        self.publish_global_path_gps(self.waypoints_offset)
+
+    def find_element_by_id(self, pre_node_id, target_node_id):
+        edge = MAP.edges[pre_node_id, target_node_id, 0]
+        element_id = int(edge["osmid"])
+        # Find the element with the specified ID using XPath
+        xpath_expression = f".//*[@id='{element_id}']"
+        target_element = ROOT.find(xpath_expression)
+        if target_element is not None:
+            # Search for the 'layer' attribute within the element
+            layer_tag = target_element.find("./tag[@k='layer']")
+            if layer_tag is not None:
+                layer_value = layer_tag.attrib['v']
+                #print(f"Value of 'layer' tag for element with ID {element_id}: {layer_value}")
+            else:
+                layer_value = 0
+                #print(f"No 'layer' tag found for element with ID {element_id}.")
+        else:
+            layer_value = 0
+            #print(f"No element found with ID {element_id}.")
+    
+        return int(layer_value)
+
+    def publish_map_status(self, high_cmd, service, width_path):
+        try:
+            self.map_status_msg.service = service 
+            self.map_status_msg.high_cmd = high_cmd 
+            self.map_status_msg.width_of_path = width_path
+
+            self.pub_map_status.publish(self.map_status_msg)
+            
+        except Exception as E:
+            print("1348 error", E)
+            return 0
+
+    def check_high_cmd(self, service, waypoints, path_to_destination, nearest_index, nearest_node_orient):
+        try:
+            if service == 1 :
+                for i in range(nearest_index, len(waypoints) - 1):
+                    service_of_path = self.check_road_service(path_to_destination[i], path_to_destination[i+1])
+                    high_cmd = self.find_element_by_id(path_to_destination[i], path_to_destination[i+1])
+                    if high_cmd == None:
+                        pass
+                    else:
+                        if  service_of_path == 1:
+                            if high_cmd == 0:
+                                pass
+                            else:
+                                return high_cmd   
+                        else:
+                            return high_cmd
+                return 0 # 
+            else:
+                return 0
+            
+        except Exception as E:
+            print("1348 error", E)
+            return 0
+                
+    def publishRouteCommand(self):
+        """ 
+        Publish velocity of Route planner 
+        """
+        self.route_planner_msg.gps_inaccurate = self.gps_inaccurate
+        self.route_planner_msg.gps_error = self.gnss_receiver.error
+
+        self.route_planner_msg.distance_to_next_node = self.distance_to_next_node
+        self.route_planner_msg.angle_to_next_node = self.angle_to_next_node
+        self.route_planner_msg.angle_to_path = self.angle_to_path
+        self.route_planner_msg.too_wrong_direct = self.is_wrong_direct
+        self.route_planner_msg.enable_route_change_direct = self.enable_route_change_direct
+        self.route_planner_msg.route_plan_ready = self.route_plan_ready
+
+        self.route_planner_msg.route_check = self.osm_planner.route_check
+        self.route_planner_msg.destination = self.destination
+        self.route_planner_msg.moving_state = self.moving_state
+        self.route_planner_msg.return_package = self.return_package 
+
+        self.route_planner_msg.angular_velocity_left = self.stanley_angle_left
+        self.route_planner_msg.angular_velocity_right = self.stanley_angle_right
+        self.route_planner_msg.service = self.service
+        self.route_planner_msg.width = self.width
+        self.route_planner_msg.distance_to_path = self.distance_to_current_path  #0# self.distance_to_path
+        self.route_plan_publisher.publish(self.route_planner_msg)
+            
+    def deliveryMode(self):
+        if (self.delivery_state == 1):          # Waiting order
+            if self.reset_flag :
+                self.reset_variables()
+                self.reset_flag = False
+            self.publishRouteCommand()   
+        elif (self.delivery_state == 2):        # Received order
+            self.reset_flag = True
+            self.osm_planner.checkRouteDelivery(self.gnss_receiver.current_gps)
+            self.publishRouteCommand()
+        
+        elif (self.delivery_state == 3):        # Route available
+            self.reset_flag = True
+            self.destination = 1                # Store
+            self.moving_state = 1               # Moving
+            self.publishRouteCommand()   
+
+        elif (self.delivery_state == 4):        # Store coming
+            self.osm_planner.checkRouteStore(self.gnss_receiver.current_gps)
+            self.reset_flag = True
+            if self.return_package :
+                self.return_package = True
+                path = self.osm_planner.path_from_customer_to_store
+            else:
+                path = self.osm_planner.path_from_robot_to_store  
+            self.moving_state = 1
+            self.navigation(path, self.delivery_state, self.operation_mode)
+            self.destination = 1
+            self.moving_state = 2
+            self.publishRouteCommand()
+
+        elif (self.delivery_state == 5):        # Store arrived
+            self.reset_flag = True
+            self.publishRouteCommand()
+
+        elif (self.delivery_state == 6):        # Package sent
+            self.reset_flag = True
+            self.destination = 2                # Customer
+            self.moving_state = 1               # Moving
+            self.publishRouteCommand()                  
+
+        elif (self.delivery_state == 7):        # Customer coming
+            self.osm_planner.checkRouteCustomer(self.gnss_receiver.current_gps)
+            self.reset_flag = True
+            path = self.osm_planner.path_from_robot_to_customer   
+            self.moving_state = 1
+            self.navigation(path, self.delivery_state, self.operation_mode)
+            self.destination = 2
+            self.moving_state = 2
+            self.publishRouteCommand()
+            
+        elif (self.delivery_state == 8):        # Customer arrived
+            # print("Customer arrived")
+            self.publishRouteCommand()
+
+        elif (self.delivery_state == 102):       # Customer don't receive
+            self.reset_flag = True
+            self.return_package = True
+            self.destination = 1                # Store
+            self.moving_state = 1               # Moving
+            self.publishRouteCommand()   
+        
+        elif (self.delivery_state == 9):        # Customer encountered confirmed
+            self.reset_flag = True
+            # print("Customer encountered")
+            self.publishRouteCommand()
+            
+        elif (self.delivery_state == 10):        # Package delivered comfirmed
+            self.reset_flag = True
+            # print("Package delivered")
+            self.publishRouteCommand()
+
+        elif (self.delivery_state == 101):        # Package delivered comfirmed
+            self.reset_flag = True
+            # print("Can not find route")
+            # ThangND insert 
+            self.osm_planner.checkRouteDelivery(self.gnss_receiver.current_gps)
+            self.publishRouteCommand()
+            
+    def cruiseMode(self):
+        if (self.cruise_state == 1):          # Waiting order
+            if self.reset_flag :
+                self.reset_variables()
+                self.reset_flag = False
+            self.publishRouteCommand()   
+        elif (self.cruise_state == 2):        # Received order
+            self.reset_flag = True
+            self.osm_planner.checkRouteCruise(self.gnss_receiver.current_gps)
+            self.publishRouteCommand()
+        
+        elif (self.cruise_state == 3):        # Route available
+            self.reset_flag = True
+            self.destination = 1                # Store
+            self.moving_state = 1               # Moving
+            self.publishRouteCommand()   
+
+        elif (self.cruise_state == 4):        # Check point coming
+            self.reset_flag = True
+            path = self.osm_planner.path_from_robot_to_store  
+            self.navigation(path, self.cruise_state, self.operation_mode)
+            self.destination = 1
+            self.moving_state = 2
+            self.publishRouteCommand()
+        
+        elif (self.cruise_state == 101):        # Package delivered comfirmed
+            self.reset_flag = True
+            # print("Can not find route")
+            # ThangND insert 
+            self.osm_planner.checkRouteCruise(self.gnss_receiver.current_gps)
+            self.publishRouteCommand()
+
+    def planRoute(self):
+        """
+        Get route plan depend on Delivery state, including:
+          - Route from current location to store
+          - Route from store to customer
+        """
+        if self.operation_mode == DELIVERY :
+            self.deliveryMode()
+        elif self.operation_mode == CRUISE:
+            self.cruiseMode()            
+            # ThangND insert
+
+def main(args=None):
+    rclpy.init(args=args)
+    route_planner = RoutePlanner()
+    rclpy.spin(route_planner)
+    route_planner.destroy_node()
+    rclpy.shutdown()
+
+if __name__ == '__main__':
+    try:
+        main()
+    except rclpy.exceptions.ROSInterruptException:
+        pass

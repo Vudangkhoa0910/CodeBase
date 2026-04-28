@@ -1,0 +1,12 @@
+cargobot_msgs/ApControl ap_control
+cargobot_msgs/DeliveryState delivery_state
+cargobot_msgs/DriveState drive_state
+cargobot_msgs/Safety safety_status
+cargobot_msgs/ServerCommand server_command
+sensor_msgs/NavSatFix gps
+float32 contermet_all
+float32 contermet_rotate
+float32 contermet_today
+float32 contermet_delivery
+int32[] error
+

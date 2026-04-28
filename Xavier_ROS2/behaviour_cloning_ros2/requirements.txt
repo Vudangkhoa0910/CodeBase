@@ -1,0 +1,5 @@
+# Python dependencies for behaviour_cloning_ros2
+numpy>=1.19.0
+opencv-python>=4.5.0
+onnxruntime-gpu>=1.10.0
+PyYAML>=5.4

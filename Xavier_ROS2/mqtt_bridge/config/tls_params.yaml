@@ -1,0 +1,9 @@
+mqtt:
+  tls:
+    ca_certs: null 
+    certfile: null 
+    keyfile: null  
+    cert_reqs: CERT_REQUIRED  
+    tls_version: PROTOCOL_TLS 
+    ciphers: null  
+    tls_insecure: false  

@@ -1,0 +1,40 @@
+# Sonar configuration for Bulldog01
+# Port từ ROS1: ldlidar_stl_ros/config/sonar.yaml
+#
+# Hardware: Serial port /dev/ttySENSOR_HUB @ 1Mbps
+# Sonar data được parse trong ldlidar_stl_ros2 driver
+#
+# Sonar ID mapping:
+#   id_0 = back
+#   id_1 = left
+#   id_2 = right
+#   id_3 = front_down
+
+sonar_params:
+  id_0:
+    name: 'back'
+    min_range: 0.28
+    max_range: 4.5
+    field_of_view: 0.67
+    
+  id_1:
+    name: 'left'
+    min_range: 0.03
+    max_range: 4.5
+    field_of_view: 1.04
+    
+  id_2:
+    name: 'right'
+    min_range: 0.03
+    max_range: 4.5
+    field_of_view: 1.04
+    
+  id_3:
+    name: 'front_down'
+    min_range: 0.03
+    max_range: 4.5
+    field_of_view: 1.04
+
+# Note: Các sonar khác (front_upL, front_upR, front_downL, front_downR)
+# không được sử dụng trên bulldog01 hardware hiện tại
+# Chỉ có 4 sonar: back, left, right, front_down
